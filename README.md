@@ -163,4 +163,4 @@ Repository hiện chưa có LICENSE ở root. Không mặc định toàn bộ n�
 
 ### Cấu hình Muse Image
 
-`muse-image` dùng chung `MUSE_ENDPOINT_URL` và `MUSE_API_KEY` với `muse-chat`, đọc từ biến môi trường hoặc `.env`. Endpoint chấp nhận URL host, `/v1` hoặc `/v1/chat/completions`. Hai biến cũ `MUSEAI_IMAGE_ENDPOINT_URL` / `MUSEAI_IMAGE_API_KEY` vẫn được hỗ trợ làm dự phòng. Xem [hướng dẫn Muse Image](skills/muse-image/SKILL.md).
+`muse-image` dùng chung `MUSE_ENDPOINT_URL` và `MUSE_API_KEY` với `muse-chat`, đọc từ biến môi trường hoặc `.env`. Endpoint chấp nhận URL host, `/v1` hoặc `/v1/chat/completions`. Hai biến cũ `MUSEAI_IMAGE_ENDPOINT_URL` / `MUSEAI_IMAGE_API_KEY` vẫn được hỗ trợ làm dự phòng. Xem [hướng dẫn Muse Image](skills/muse-image/SKILL.md). Khi upstream timeout, ghi lại `thread_id` và lập tức dùng `muse-chat` trong đúng thread để xin gửi lại ảnh vừa tạo theo prompt gốc; không tạo lại ảnh.

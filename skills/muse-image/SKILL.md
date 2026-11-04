@@ -53,6 +53,29 @@ python "$SkillDir/scripts/muse_image.py" edit --image .scratch/session/input.png
 
 Chạy `python "$SkillDir/scripts/muse_image.py" --help` để xem đầy đủ tùy chọn. `generate` gọi JSON `POST /images/generations` (ảnh tham chiếu gửi dạng data URL trong body); `edit` gọi multipart `POST /images/edits`; các thao tác còn lại gọi endpoint multipart chuyên biệt. `--response-format` nhận `url` hoặc `b64_json` khi endpoint hỗ trợ. Thêm `--async` để nhận task rồi poll `/images/tasks/{id}` (fallback `/images/generations/{id}`) đến khi `succeeded`; timeout poll dùng `MUSEAI_IMAGE_TIMEOUT`. Mọi lệnh đều nhận `--account-id`.
 
+## Timeout upstream — lấy lại ảnh qua muse-chat, không tạo lại
+
+Timeout upstream không có nghĩa Muse ngừng tạo ảnh: Muse vẫn tiếp tục sản xuất ảnh của request đó, trừ khi có lỗi khác được trả về. Khi gặp timeout, **không retry thao tác tạo/sửa ảnh, không mở thread mới và không đổi nhà cung cấp**.
+
+1. Ghi lại ngay `thread_id` (hoặc URL thread) của đúng request bị timeout từ response, metadata task hoặc log hiện có; giữ kèm prompt gốc và `account_id` nếu biết. Không nhầm task `id` với `thread_id`, không dùng thread chat mặc định của tác vụ khác. Nếu CLI chỉ in thông báo lỗi, kiểm tra response/metadata gốc vì thông báo rút gọn có thể bỏ mất thread. Không tạo lại ảnh để tìm thread; nếu không tìm được, báo thiếu `thread_id` và dừng phục hồi.
+2. **Lập tức fallback sang skill `muse-chat`**, đọc hướng dẫn skill đó và gửi vào chính thread vừa ghi lại. Dùng cùng gateway, thông tin xác thực và account của request ảnh nếu biết. Truyền thread vào trường `thread` của request chat (chuẩn hóa ID thành `https://muse.ai/thread/<thread_id>`), model `muse-chat`, `stream: true`. Chỉ nhắc ID trong nội dung tin nhắn là chưa đủ.
+3. Gửi đúng ý yêu cầu sau, thay phần placeholder bằng prompt gốc để nhận diện ảnh; prompt gốc là ngữ cảnh truy tìm, không phải lệnh tạo ảnh mới:
+
+   > Hãy gửi lại đúng ảnh bạn vừa tạo trong thread này bằng prompt sau: «<PROMPT_GỐC>». Chỉ gửi lại ảnh đã tạo hoặc link ảnh đó, không tạo lại ảnh, không chỉnh sửa và không tạo biến thể. Nếu ảnh vẫn đang xử lý, hãy báo trạng thái hiện tại; không khởi chạy tác vụ tạo ảnh mới.
+
+4. Lưu transcript cùng `thread_id`, lấy ảnh/link ảnh Muse gửi lại và kiểm tra file theo phần nghiệm thu bên dưới. Nếu chỉ có trạng thái đang xử lý hoặc chưa có ảnh, báo đúng trạng thái và giữ thread để tiếp tục lấy lại sau; không lặp vô hạn, không tuyên bố đã có ảnh. Nếu Muse trả lỗi khác, xử lý/báo lỗi thực tế đó, không coi mọi lỗi là timeout.
+
+**Lưu ý CLI:** `muse_chat.py ask` hiện chưa có cờ truyền thread tường minh; không tự dùng cờ `--thread`/`--thread-id` không tồn tại, không chạy `--new-thread` và không sửa config thread dùng chung để chuyển thread. Trong trường hợp này, gửi trực tiếp request SSE `POST /v1/chat/completions` theo cơ chế của `muse-chat` với body sau, giữ cơ chế xác thực và lưu transcript, không in key:
+
+```json
+{
+  "model": "muse-chat",
+  "stream": true,
+  "thread": "https://muse.ai/thread/<thread_id>",
+  "messages": [{"role": "user", "content": "<YÊU_CẦU_GỬI_LẠI_ẢNH_Ở_TRÊN>"}]
+}
+```
+
 ## Xử lý kết quả và nghiệm thu
 
 - Gateway trả ảnh đồng bộ hoặc task async theo API reference. Với task, script đối chiếu đúng `id`, poll đến trạng thái kết thúc, rồi tải ảnh từ `result.data[].url` hoặc giải mã `result.data[].b64_json` và ghi vào `--output`.
