@@ -1,0 +1,17 @@
+{
+ "title": "Nếu bạn kẹt dưới hầm với bạn cùng lớp (mẫu)",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toi",
+ "captions": false,
+ "bars": null,
+ "fadeIn": 0.4,
+ "fadeOut": 0.8,
+ "pack": "giaosubut",
+ "lang": "vi",
+ "music": { "enabled": true, "gainDb": -13 },
+ "sfx": { "enabled": true, "gainDb": -5 },
+ "loudness": -14,
+ "channel": ""
+}

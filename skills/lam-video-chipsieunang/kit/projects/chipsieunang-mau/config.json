@@ -1,0 +1,18 @@
+{
+ "title": "Nếu bạn thấy được sợi chỉ của mọi người (mẫu)",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "phim",
+ "captions": true,
+ "captionStyle": "karaoke",
+ "bars": "none",
+ "fadeIn": 0.4,
+ "fadeOut": 0.8,
+ "pack": "chipsieunang",
+ "lang": "vi",
+ "music": { "enabled": true, "gainDb": -17 },
+ "sfx": { "enabled": true, "gainDb": -4 },
+ "loudness": -14,
+ "channel": "TÊN KÊNH"
+}

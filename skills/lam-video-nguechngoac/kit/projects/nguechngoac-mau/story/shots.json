@@ -1,0 +1,272 @@
+{
+ "duration": 37,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 4,
+   "tpl": "canh",
+   "args": {
+    "set": "phohoang",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.3,
+      "walk": {
+       "to": 0.6
+      },
+      "face": "vui"
+     }
+    ],
+    "cam": {
+     "from": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.55,
+      0.5,
+      1.04
+     ]
+    }
+   },
+   "line": "Một buổi chiều bình thường."
+  },
+  {
+   "id": "s002",
+   "start": 4,
+   "end": 8,
+   "tpl": "dongholon",
+   "args": {
+    "quet": {
+     "tu": 0,
+     "den": 15,
+     "at": 0.4,
+     "dur": 1.6
+    },
+    "chu": "250 ms",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.78,
+      "face": "to",
+      "h": 0.4
+     }
+    ],
+    "hud": {
+     "nhan": "PHẢN XẠ",
+     "so": "250 ms",
+     "phu": "THẾ GIỚI ×1",
+     "kim": 0.7
+    }
+   },
+   "line": "Hai trăm năm mươi mili giây."
+  },
+  {
+   "id": "s003",
+   "start": 8,
+   "end": 13,
+   "tpl": "sodo",
+   "args": {
+    "tieude": "MỘT LẦN PHẢN XẠ",
+    "nut": [
+     {
+      "icon": "mat",
+      "x": 0.15,
+      "y": 0.5,
+      "nhan": "Mắt"
+     },
+     {
+      "icon": "nao",
+      "x": 0.38,
+      "y": 0.36,
+      "nhan": "Não nhìn"
+     },
+     {
+      "icon": "nao",
+      "x": 0.6,
+      "y": 0.5,
+      "nhan": "Quyết định"
+     },
+     {
+      "icon": "tia",
+      "x": 0.83,
+      "y": 0.38,
+      "nhan": "Cơ bắp"
+     }
+    ],
+    "xung": {
+     "at": 0.8,
+     "dur": 3
+    }
+   },
+   "line": "Một cuộc chạy tiếp sức bên trong cơ thể bạn."
+  },
+  {
+   "id": "s004",
+   "start": 13,
+   "end": 17,
+   "tpl": "thuocroi",
+   "args": {
+    "roi": 25,
+    "at": 0.8,
+    "nhan": "≈ 25 cm"
+   },
+   "line": "Thước rơi càng xa, phản xạ càng chậm."
+  },
+  {
+   "id": "s005",
+   "start": 17,
+   "end": 21,
+   "tpl": "canh",
+   "args": {
+    "set": "bancong",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.3,
+      "face": "ngac"
+     }
+    ],
+    "texts": [
+     {
+      "kind": "vienthuoc",
+      "t": "≈ 50 lần đập cánh / giây",
+      "x": 0.68,
+      "y": 0.2
+     }
+    ]
+   },
+   "line": "Bạn nhìn thấy cánh chim ruồi."
+  },
+  {
+   "id": "s006",
+   "start": 21,
+   "end": 25,
+   "tpl": "canh",
+   "args": {
+    "set": "duongdua",
+    "actors": [
+     {
+      "who": "vdv1",
+      "x": 0.25,
+      "pose": "crouch"
+     },
+     {
+      "who": "ban",
+      "x": 0.45,
+      "pose": "crouch",
+      "face": "tuTin"
+     },
+     {
+      "who": "vdv2",
+      "x": 0.65,
+      "pose": "crouch"
+     },
+     {
+      "who": "trongtai",
+      "x": 0.88,
+      "pose": "pointUp",
+      "facing": -1
+     }
+    ]
+   },
+   "line": "Vạch xuất phát."
+  },
+  {
+   "id": "s007",
+   "start": 25,
+   "end": 29,
+   "tpl": "canh",
+   "args": {
+    "set": "duongxe",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.7,
+      "face": "soc",
+      "pose": "push"
+     }
+    ],
+    "texts": [
+     {
+      "kind": "vach",
+      "x1": 0.05,
+      "y1": 0.95,
+      "x2": 0.95,
+      "y2": 0.92,
+      "t": "20 m, phanh"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "toc",
+      "dir": 1
+     }
+    ]
+   },
+   "line": "Hai mươi mét. Phanh."
+  },
+  {
+   "id": "s008",
+   "start": 29,
+   "end": 33,
+   "tpl": "canh",
+   "args": {
+    "set": "thanhpho",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.4,
+      "face": "buon",
+      "h": 0.5
+     }
+    ],
+    "cam": {
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.5,
+      0.5,
+      1.06
+     ]
+    }
+   },
+   "line": "Chậm hơn chim ruồi, nhưng có lẽ chậm vừa đủ."
+  },
+  {
+   "id": "s009",
+   "start": 33,
+   "end": 37,
+   "tpl": "canh",
+   "args": {
+    "set": "bephoang",
+    "actors": [
+     {
+      "who": "me",
+      "x": 0.35,
+      "face": "vui",
+      "talk": true
+     },
+     {
+      "who": "ban",
+      "x": 0.62,
+      "face": "vui",
+      "facing": -1
+     }
+    ],
+    "hud": {
+     "nhan": "PHẢN XẠ",
+     "so": "250 ms",
+     "phu": "BÌNH THƯỜNG",
+     "kim": 0.7
+    }
+   },
+   "line": "Bạn đang thật sự nhìn họ."
+  }
+ ]
+}

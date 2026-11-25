@@ -280,7 +280,7 @@ def main() -> int:
     }
 
     req = urllib.request.Request(
-        "https://api.vbee.vn/api/v1/tts",
+        "https://vbee.vn/api/v1/tts",
         data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
         headers={
             "Content-Type": "application/json",

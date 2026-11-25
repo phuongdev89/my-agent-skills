@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capsule Prompt Crew"
+  short_description: "Ask target video model, call multi-agent crew to craft first/last frame and character-referenced video prompts for all shots"
+  default_prompt: "Use $capsule-prompt-crew as the next step after capsule-cinema to choose the video model, select a KOC character reference, and run the multi-agent crew to produce first/last frame and video prompts for every shot."

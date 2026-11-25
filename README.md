@@ -71,6 +71,35 @@ Bấm vào tên để đọc quy trình, điều kiện chạy và các tài ngu
 | [video-edit](skills/video-edit/SKILL.md) | Cắt, ghép, resize, overlay, đổi tốc độ video | FFmpeg/ffprobe |
 | [ffmpeg](skills/ffmpeg/SKILL.md) | Chuyển đổi, nén và xử lý video/audio | FFmpeg |
 | [export-conversation](skills/export-conversation/SKILL.md) | Xuất toàn bộ hội thoại, lịch sử chạy lệnh, task và subagent ra MD/JSON | Python (thư viện chuẩn, zero dependency) |
+| [math-reviewer](.agents/skills/math-reviewer/SKILL.md) | Kiểm định độc lập lời giải toán, sư phạm và lộ đáp án guided trước khi phát hành | Project-local (`.agents/skills/`), kèm agent cho Codex/Claude/Zcode; xem bên dưới |
+
+### Skill math-reviewer (kiểm định toán) — project-local
+
+`math-reviewer` không nằm trong danh mục cài qua `skills/` mà là bộ tùy biến
+project-local: skill nguồn chuẩn ở `.agents/skills/math-reviewer/`, bản Claude
+đồng bộ ở `.claude/skills/math-reviewer/`, định nghĩa agent ở
+`.agents/agents/math-reviewer.toml` + `.codex/agents/math-reviewer.toml`
+(Codex), `.claude/agents/math-reviewer.md` (Claude Code) và
+`.zcode/agents/math-reviewer.md` (Zcode). File mới cần mở lại phiên của từng
+host mới được đăng ký; trong mọi host đều có thể gọi bằng cách giao việc cho
+một agent generic kèm đường dẫn SKILL.md.
+
+Gọi trực tiếp (tham số do agent diễn giải, không phải CLI):
+
+```text
+/math-reviewer --problem "<file>" --solution "<file>" --script "<file>" --grade "4" --mode guided --output "<task>/review/"
+```
+
+Kết quả là `review-report.md` với trạng thái `pass`/`fail`/`uncertain`/
+`unverified`; chỉ tiếp tục sản xuất khi `pass`. Đồng bộ bản sau khi sửa:
+
+```bash
+bash scripts/sync-math-reviewer.sh
+```
+
+Kiểm thử hành vi 6 ca và bằng chứng: [tests/math-reviewer](tests/math-reviewer/),
+[docs/reports/math-reviewer-report.md](docs/reports/math-reviewer-report.md).
+Mẫu giao việc từ pipeline khác: [docs/math-reviewer-dispatch-template.md](docs/math-reviewer-dispatch-template.md).
 
 ## Sử dụng sau khi cài
 
@@ -112,15 +141,22 @@ my-agent-skills/
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── docs/
-│   └── COMPATIBILITY.md
+│   ├── COMPATIBILITY.md
+│   ├── reports/                  # Báo cáo nghiệm thu
+│   └── math-reviewer-dispatch-template.md
 ├── scripts/
-│   └── validate_skills.py
-└── skills/
-    └── <skill-name>/
-        ├── SKILL.md
-        ├── scripts/           # Nếu skill có script
-        ├── references/        # Nếu có tài liệu bổ sung
-        └── agents/            # Metadata riêng cho agent, nếu có
+│   ├── validate_skills.py
+│   └── sync-math-reviewer.sh     # Đồng bộ bản Claude của math-reviewer
+├── skills/                       # Danh mục skill cài qua Skills CLI
+│   └── <skill-name>/...
+├── .agents/
+│   ├── skills/math-reviewer/     # Nguồn chuẩn skill math-reviewer
+│   └── agents/*.toml             # Định nghĩa agent Codex
+├── .claude/                      # Bản agent + skill cho Claude Code
+├── .codex/agents/                # Bản agent cho runtime Codex
+├── .zcode/agents/                # Định nghĩa agent Zcode
+├── tests/                        # Fixtures và ca kiểm thử
+└── tasks/                        # Thư mục task; .work/ bên trong bị gitignore
 ```
 
 ## Phát triển và đóng góp

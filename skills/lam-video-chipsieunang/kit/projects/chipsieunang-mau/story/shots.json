@@ -1,0 +1,372 @@
+{
+ "duration": 32.0,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 2.5,
+   "tpl": "canh",
+   "args": {
+    "set": "phongmay",
+    "actors": [
+     {
+      "who": "me",
+      "x": 0.42,
+      "pose": "sit",
+      "face": "lim"
+     },
+     {
+      "who": "ban",
+      "x": 0.7,
+      "face": "thuong",
+      "facing": -1
+     }
+    ]
+   },
+   "line": "Mẹ đang ngồi máy may ở phòng ngoài."
+  },
+  {
+   "id": "s002",
+   "start": 2.5,
+   "end": 5.0,
+   "tpl": "canh",
+   "args": {
+    "set": "hemsang",
+    "actors": [
+     {
+      "who": "cobanxoi",
+      "x": 0.36,
+      "face": "vui"
+     },
+     {
+      "who": "ban",
+      "x": 0.6,
+      "face": "to",
+      "facing": -1
+     }
+    ],
+    "fx": [
+     {
+      "kind": "soi",
+      "tu": "cobanxoi",
+      "den": [
+       "ban"
+      ],
+      "day": 2,
+      "at": 0.4
+     }
+    ]
+   },
+   "line": "Từ ngực cô bán xôi có một sợi chỉ đỏ."
+  },
+  {
+   "id": "s003",
+   "start": 5.0,
+   "end": 7.0,
+   "tpl": "mat",
+   "args": {
+    "who": "ban",
+    "set": "hemsang",
+    "face": "soc"
+   },
+   "line": "Bạn đứng khựng."
+  },
+  {
+   "id": "s004",
+   "start": 7.0,
+   "end": 9.5,
+   "tpl": "canh",
+   "args": {
+    "set": "phoxedap",
+    "actors": [
+     {
+      "who": "ban",
+      "x": 0.3,
+      "face": "to"
+     },
+     {
+      "who": "banthan",
+      "x": 0.66,
+      "face": "vui",
+      "facing": -1
+     }
+    ],
+    "fx": [
+     {
+      "kind": "soi",
+      "tu": "banthan",
+      "den": [
+       "ban"
+      ],
+      "day": 7,
+      "at": 0.3
+     }
+    ],
+    "texts": [
+     {
+      "kind": "socam",
+      "t": "TO NHƯ DÂY THỪNG",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 1,
+      "size": 56
+     }
+    ]
+   },
+   "line": "Sợi chỉ từ Hiếu to như sợi dây thừng."
+  },
+  {
+   "id": "s005",
+   "start": 9.5,
+   "end": 12.5,
+   "tpl": "giaykedong",
+   "args": {
+    "nguoi": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "mau": "xam"
+     },
+     {
+      "id": "b",
+      "x": 0.7,
+      "mau": "cam"
+     }
+    ],
+    "soi": [
+     {
+      "tu": "a",
+      "den": "b",
+      "day": 3,
+      "at": 0.4
+     }
+    ],
+    "nhan": [
+     {
+      "t": "Có nối từ ngực",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 0.9
+     }
+    ]
+   },
+   "line": "Ai đang thích bạn thì có một sợi chỉ đỏ."
+  },
+  {
+   "id": "s006",
+   "start": 12.5,
+   "end": 15.5,
+   "tpl": "giaykedong",
+   "args": {
+    "nguoi": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "y": 0.4,
+      "mau": "xam",
+      "h": 0.12
+     },
+     {
+      "id": "b",
+      "x": 0.8,
+      "y": 0.4,
+      "mau": "cam",
+      "h": 0.12
+     },
+     {
+      "id": "c",
+      "x": 0.2,
+      "y": 0.6,
+      "mau": "xam",
+      "h": 0.12
+     },
+     {
+      "id": "d",
+      "x": 0.8,
+      "y": 0.6,
+      "mau": "cam",
+      "h": 0.12
+     },
+     {
+      "id": "e",
+      "x": 0.2,
+      "y": 0.8,
+      "mau": "xam",
+      "h": 0.12
+     },
+     {
+      "id": "f",
+      "x": 0.8,
+      "y": 0.8,
+      "mau": "cam",
+      "h": 0.12
+     }
+    ],
+    "soi": [
+     {
+      "tu": "a",
+      "den": "b",
+      "day": 2
+     },
+     {
+      "tu": "c",
+      "den": "d",
+      "day": 5
+     },
+     {
+      "tu": "e",
+      "den": "f",
+      "day": 9
+     }
+    ],
+    "nhan": [
+     {
+      "t": "Thích nhiều = sợi dày",
+      "x": 0.5,
+      "y": 0.18
+     }
+    ]
+   },
+   "line": "Thích nhiều thì sợi dày."
+  },
+  {
+   "id": "s007",
+   "start": 15.5,
+   "end": 18.0,
+   "tpl": "canh",
+   "args": {
+    "set": "lophoc",
+    "actors": [
+     {
+      "who": "qua1",
+      "x": 0.15,
+      "pose": "sit"
+     },
+     {
+      "who": "ban",
+      "x": 0.35,
+      "pose": "sit",
+      "face": "nghi"
+     },
+     {
+      "who": "qua2",
+      "x": 0.55,
+      "pose": "sit"
+     },
+     {
+      "who": "crush",
+      "x": 0.78,
+      "face": "lim",
+      "facing": -1
+     }
+    ]
+   },
+   "line": "Quỳnh đi ngang cửa lớp."
+  },
+  {
+   "id": "s008",
+   "start": 18.0,
+   "end": 20.5,
+   "tpl": "canh",
+   "args": {
+    "set": "phoxedap",
+    "actors": [
+     {
+      "who": "me",
+      "x": 0.4,
+      "face": "lim",
+      "hold": "giay"
+     }
+    ],
+    "texts": [
+     {
+      "kind": "socam",
+      "t": "2 KM",
+      "x": 0.62,
+      "y": 0.2
+     }
+    ]
+   },
+   "line": "Mẹ đạp xe hai cây số."
+  },
+  {
+   "id": "s009",
+   "start": 20.5,
+   "end": 23.5,
+   "tpl": "chu",
+   "args": {
+    "dong": " ",
+    "set": "phongmay",
+    "texts": [
+     {
+      "kind": "daido",
+      "t": "47 sợi —|bỏ sót sợi lớn nhất",
+      "y": 0.45
+     }
+    ]
+   },
+   "line": "Bốn mươi bảy sợi, và bỏ sót sợi lớn nhất.",
+   "captions": false
+  },
+  {
+   "id": "s010",
+   "start": 23.5,
+   "end": 26.0,
+   "tpl": "mat",
+   "args": {
+    "who": "ban",
+    "set": "demxanh",
+    "face": "buon",
+    "setArgs": {}
+   },
+   "line": "Thấy rồi."
+  },
+  {
+   "id": "s011",
+   "start": 26.0,
+   "end": 29.0,
+   "tpl": "canh",
+   "args": {
+    "set": "phongmay",
+    "actors": [
+     {
+      "who": "me",
+      "x": 0.36,
+      "pose": "sit",
+      "face": "lim"
+     },
+     {
+      "who": "ban",
+      "x": 0.62,
+      "face": "vui",
+      "facing": -1,
+      "pose": "point"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "soi",
+      "tu": "me",
+      "den": [
+       "ban"
+      ],
+      "day": 14,
+      "at": 0.3
+     }
+    ]
+   },
+   "line": "Tối, bạn ngồi phụ mẹ đo vải."
+  },
+  {
+   "id": "s012",
+   "start": 29.0,
+   "end": 32.0,
+   "tpl": "ketchu",
+   "args": {
+    "t": "Một chữ nếu… một cuộc đời khác."
+   },
+   "line": "Một chữ nếu, một cuộc đời khác.",
+   "captions": false
+  }
+ ]
+}

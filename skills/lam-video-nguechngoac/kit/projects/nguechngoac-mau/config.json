@@ -1,0 +1,18 @@
+{
+ "title": "Nếu phản xạ của bạn nhanh gấp mười lần (mẫu)",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "hoanghon",
+ "captions": false,
+ "bars": "wide",
+ "fadeIn": 0.4,
+ "fadeOut": 0.8,
+ "pack": "nguechngoac",
+ "lang": "vi",
+ "hud": { "nhan": "PHẢN XẠ", "so": "25 ms", "phu": "THẾ GIỚI ×1", "kim": 0.15 },
+ "music": { "enabled": true, "gainDb": -17 },
+ "sfx": { "enabled": true, "gainDb": -6 },
+ "loudness": -14,
+ "channel": ""
+}

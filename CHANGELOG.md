@@ -5,6 +5,7 @@ All notable changes are documented here.
 ## [Unreleased]
 
 ### Added
+- Project-local `math-reviewer` pack: skill nguồn chuẩn ở `.agents/skills/math-reviewer/` (SKILL.md + 4 references), bản Claude đồng bộ, agent definitions cho Codex (TOML), Claude Code và Zcode, script đồng bộ `scripts/sync-math-reviewer.sh`, 6 ca kiểm thử hành vi trong `tests/math-reviewer/` và mẫu giao việc `docs/math-reviewer-dispatch-template.md`.
 - Muse2API image skill with a dedicated CLI for generation and specialized image edits.
 - Public installation and usage documentation in README.md.
 - Skill-layout validator at scripts/validate_skills.py.
