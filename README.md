@@ -62,7 +62,7 @@ Bấm vào tên để đọc quy trình, điều kiện chạy và các tài ngu
 | [image-generate](skills/image-generate/SKILL.md) | Tạo/chỉnh sửa ảnh, ảnh KOC và sản phẩm | Built-in imagegen → skill `api-image` |
 | [api-image](skills/api-image/SKILL.md) | Tạo/chỉnh sửa ảnh qua API gateway | `API_IMAGE_*`: 9router → sub2api; tự chọn edits khi sub2api có ảnh tham chiếu |
 | [aidancing-image](skills/aidancing-image/SKILL.md) | Sửa ảnh, bóc outfit, xóa vật thể, thay nền/trang phục, thêm phụ kiện | Python + `requests`; ảnh nguồn; chạy tuần tự |
-| [muse-image](skills/muse-image/SKILL.md) | Tạo và chỉnh sửa ảnh qua Muse2API, gồm outfit, vật thể, phụ kiện và nền | Cần URL gateway cùng client API key Muse2API |
+| [muse-image](skills/muse-image/SKILL.md) | Tạo và chỉnh sửa ảnh đồng bộ qua Muse Relay v1 | Cần URL Relay, API key sk-relay và model slug |
 | [gemini-tts](skills/gemini-tts/SKILL.md) | Tạo giọng đọc qua Gemini hoặc gateway tương thích | Python và thông tin truy cập provider |
 | [vbee-tts](skills/vbee-tts/SKILL.md) | Tạo giọng đọc tiếng Việt qua Vbee | Python và tài khoản/API Vbee |
 | [vieneu-tts](skills/vieneu-tts/SKILL.md) | Tạo giọng tiếng Việt cục bộ bằng VieNeu-TTS | Python, model và tài nguyên máy phù hợp |
@@ -197,6 +197,10 @@ Xem [CONTRIBUTING.md](CONTRIBUTING.md) khi thêm hoặc sửa skill. Khi thay đ
 Repository hiện chưa có LICENSE ở root. Không mặc định toàn bộ nội dung được cấp phép MIT hoặc một giấy phép chung; cần xác minh nguồn gốc và điều khoản của từng thành phần trước khi tái phân phối.
 
 
-### Cấu hình Muse Image
+### Cấu hình Muse Relay (chat, image, video)
 
-`muse-image` dùng chung `MUSE_ENDPOINT_URL` và `MUSE_API_KEY` với `muse-chat`, đọc từ biến môi trường hoặc `.env`. Endpoint chấp nhận URL host, `/v1` hoặc `/v1/chat/completions`. Hai biến cũ `MUSEAI_IMAGE_ENDPOINT_URL` / `MUSEAI_IMAGE_API_KEY` vẫn được hỗ trợ làm dự phòng. Xem [hướng dẫn Muse Image](skills/muse-image/SKILL.md). Khi upstream timeout, ghi lại `thread_id` và lập tức dùng `muse-chat` trong đúng thread để xin gửi lại ảnh vừa tạo theo prompt gốc; không tạo lại ảnh.
+Ba skill dùng chung `.muse/config.json`, `MUSE_ENDPOINT_URL` và `MUSE_API_KEY`; đều đọc thêm `.env`. Endpoint ví dụ `https://muse-relay.lephuong.org/v1`, key `sk-relay-…`. Chạy `models` để chọn slug thực rồi lưu `chat_model`, `image_model`, `video_model` qua `muse_chat.py config set`. Không dùng model/account/thread mặc định của Muse2API cũ.
+
+Chat Muse4AI dùng chat completions; ảnh generate/edit đồng bộ; video generations/edits bất đồng bộ, lưu task ID và hỗ trợ `status` để lấy lại. Xem [Muse Chat](skills/muse-chat/SKILL.md), [Muse Image](skills/muse-image/SKILL.md), [Muse Video](skills/muse-video/SKILL.md). Migration này thay thế giao thức Muse2API; các cờ và endpoint không có trong Relay đã được bỏ. Không tự retry tạo nội dung khi timeout.
+
+`muse-chat` hiện dùng API Muse4AI (m4a), chỉ models/chat completions. Dùng chung `MUSE_ENDPOINT_URL`, `MUSE_API_KEY` và config `endpoint`, `api_key` với image/video. Chat không dùng conversation Relay cũ; mỗi request lưu Idempotency-Key để retry cùng nội dung. Xem [Muse Chat](skills/muse-chat/SKILL.md).

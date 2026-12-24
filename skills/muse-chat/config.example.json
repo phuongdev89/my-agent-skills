@@ -1,6 +1,5 @@
 {
-  "endpoint": "http://localhost:18610/v1/chat/completions",
-  "api_key": "m2a-dán-key-vào-đây",
-  "account_id": "acc_xxx (tuỳ chọn, người dùng tự cung cấp)",
-  "thread": "https://muse.ai/thread/được-script-tự-điền-sau-lượt-ask-đầu"
+  "chat_model": "<id from GET /models>",
+  "endpoint": "http://192.168.10.132:55000/v1",
+  "api_key": "<Relay API key>"
 }

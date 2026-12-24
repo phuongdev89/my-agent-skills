@@ -1,71 +1,37 @@
 ---
 name: muse-chat
-description: Trò chuyện nhiều lượt với Muse (trợ lý cá nhân do Meta xây dựng) qua gateway Muse2API cục bộ — brainstorm ý tưởng, hỏi cơ chế Facebook/Reels. Tự tìm cấu hình theo thứ tự .muse/config.json → biến môi trường MUSE_ENDPOINT_URL / MUSE_API_KEY; chỉ hỏi người dùng endpoint/API key khi cả hai nguồn đều thiếu, hỏi đúng một lần rồi lưu lại.
+description: Chat văn bản qua Relay Muse4AI (m4a), model từ account discovery; lưu transcript và Idempotency-Key để retry có kiểm soát.
 ---
 
-# Muse Chat
+# Muse Chat — Muse4AI (m4a)
 
-Dùng skill này khi người dùng muốn hỏi/discuss/brainstorm với Muse. Muse mạnh nhất với chủ đề Facebook/Meta (Reels, talking-about, gắn nhãn AI, chính sách kiếm tiền) — route các câu hỏi đó về đây. Lưu ý Muse là trợ lý cá nhân do Meta xây dựng, KHÔNG phải đội nội bộ Facebook: không có dữ liệu không công khai, và nó tự đánh dấu phần không chắc chắn — vẫn cần đối chiếu khi ra quyết định.
+Áp dụng API tại http://192.168.10.132:55000/v1/openapi.json?transport=m4a. Tài liệu chỉ công bố GET /models và POST /chat/completions, với base /v1 hoặc /api/v1. Query transport=m4a là bộ chọn tài liệu; không tự thêm vào request. Cần workspace Muse4AI đã kết nối và Relay Bearer API key.
 
-## Bước 1 — Kiểm tra cấu hình (làm trước tiên, bắt buộc)
+## Cấu hình
 
-Chạy một lệnh duy nhất, script tự đi tìm và gộp cấu hình:
+Endpoint/key dùng chung với image/video, đọc từng trường theo thứ tự:
 
-```bash
-python "<thư-mục-skill-này>/scripts/muse_chat.py" config show
+1. `endpoint`, `api_key` trong `<project>/.muse/config.json`.
+2. `MUSE_ENDPOINT_URL`, `MUSE_API_KEY` trong môi trường hoặc `.env`.
+
+Không đọc các trường hoặc biến endpoint/key riêng cho chat.
+
+Với cùng tên biến, môi trường thắng `.env`. Đọc `.env` tại thư mục chạy trước, rồi thư mục chứa các skill. Model: `--model` → config `chat_model` → `MUSE_CHAT_MODEL` → `MUSEAI_CHAT_MODEL`. Không có model thì dừng, không chọn ngẫu nhiên. Chạy `models` để chọn ID từ các account Muse4AI khả dụng. Timeout: `MUSEAI_CHAT_TIMEOUT`, mặc định 360 giây.
+
+```powershell
+python <skill>/scripts/muse_chat.py config set --endpoint http://192.168.10.132:55000/v1 --chat-model <model-id>
+python <skill>/scripts/muse_chat.py config show
+python <skill>/scripts/muse_chat.py models
+python <skill>/scripts/muse_chat.py ask --text "Xin chào" --model <model-id>
+python <skill>/scripts/muse_chat.py ask --file prompt.txt --topic y-tuong
 ```
 
-Thứ tự ưu tiên (từng trường gộp dần, thiếu mục nào mới đi tìm mục đó ở nguồn sau):
+`config set --endpoint` ghi `endpoint` dùng chung. Key lấy từ biến môi trường `MUSE_API_KEY` (có thể chỉ định tên biến qua `--api-key-env`), lưu vào `api_key` dùng chung; không truyền key trực tiếp trong lệnh. config show che key. Đảm bảo `.muse/` và `.env` được gitignore. Không in key ra log/hội thoại.
 
-1. **`<project>/.muse/config.json`** — giá trị đã lưu từ lần hỏi trước, ưu tiên cao nhất.
-2. **Biến môi trường cục bộ của máy** — `MUSE_ENDPOINT_URL`, `MUSE_API_KEY`. Endpoint đặt URL gốc (`http://localhost:18610/v1`) hay URL đầy đủ (`.../v1/chat/completions`) đều được — script tự chuẩn hoá.
+## Request và kết quả
 
-Riêng `account_id` (dạng `acc_…`) do người dùng tự cung cấp, chỉ lưu qua `config set`, không đọc từ biến môi trường. Model cố định `muse-chat`, không cần cấu hình.
+Gửi `model`, `messages`, `stream:false` tới POST /chat/completions. API hỗ trợ role system/developer/user/assistant, content dạng chuỗi hoặc mảng text; CLI hiện gửi một tin user dạng chuỗi. Tài liệu không đặt giới hạn 4000 ký tự nên CLI chỉ kiểm tra prompt không rỗng. API cũng hỗ trợ SSE khi stream:true; CLI dùng JSON thường.
 
-Kết quả:
+Không có endpoint conversation trong tài liệu m4a. Không đọc conversation_id/thread cũ, không tạo thread server; mỗi ask là request độc lập. `--new-thread` giữ làm alias tương thích nhưng không đổi hành vi. Muốn hội thoại nhiều lượt cần gửi messages lịch sử qua API; CLI hiện chưa quản lý lịch sử tự động.
 
-- **Đủ `endpoint` + `api_key`** (từ bất kỳ nguồn nào): dùng luôn, KHÔNG hỏi lại người dùng. `config show` in kèm nguồn từng giá trị (`[file config]` / `[biến môi trường ...]`) và thoát 0.
-- **Thiếu (thoát 2)**: hỏi người dùng **đúng những mục còn thiếu**:
-  1. "API endpoint là gì?" (gợi ý mặc định: `http://localhost:18610/v1/chat/completions` — gateway Docker cục bộ)
-  2. "API key là gì?" (dạng `m2a-…`; hỏi thêm account ID dạng `acc_…` nếu người dùng có)
-
-  Sau đó lưu vào `.muse/` bằng lệnh (không tự tay ghi file để tránh làm hỏng JSON/thread đang có):
-
-  ```bash
-  python "<thư-mục-skill-này>/scripts/muse_chat.py" config set --endpoint "http://localhost:18610/v1/chat/completions" --api-key "m2a-..." --account-id "acc_..."
-  ```
-
-  Nếu người dùng muốn giữ thông tin trong biến môi trường thì hướng dẫn đặt `MUSE_ENDPOINT_URL` / `MUSE_API_KEY` (setx trên Windows hoặc export trong shell) — khỏi cần lưu file.
-
-  Xác nhận `.muse/` đã nằm trong `.gitignore` của project (file chứa key bí mật). Không bao giờ in nguyên key ra hội thoại, log hay lệnh — script tự che key khi hiển thị. Muốn xem cấu hình hiệu dụng: `config show`; muốn đổi: chạy lại `config set`.
-
-## Bước 2 — Gửi tin và nhận trả lời
-
-Script chỉ dùng thư viện chuẩn Python, không cần cài package. Với tin dài/tiếng Việt, viết nội dung ra file UTF-8 bằng Write tool rồi gửi bằng `--file` (ổn định nhất trên Windows):
-
-```bash
-python "<thư-mục-skill>/scripts/muse_chat.py" ask --file ".scratch/muse/<topic>/draft.txt" --topic "<topic>"
-python "<thư-mục-skill>/scripts/muse_chat.py" ask --text "Câu ngắn gọn" --topic "<topic>"
-python "<thư-mục-skill>/scripts/muse_chat.py" ask --file draft.txt --new-thread   # mở thread mới
-```
-
-Mỗi lượt `ask` chỉ gửi MỘT tin user mới — Muse giữ lịch sử hội thoại phía server theo thread. Script tự: gửi `"stream": true` (bắt buộc với gateway này), parse SSE, khử bản replay lặp, lưu `msg_NN.json` / `reply_NN.raw` / `reply_NN.txt` vào `.scratch/muse/<topic>/`, in trả lời sạch ra stdout kèm đường dẫn.
-
-## Thread
-
-- Lần đầu (chưa có thread trong config) script gửi `"thread": null` → gateway tạo thread mới; script tự trích URL `https://muse.ai/thread/<uuid>` từ response và lưu vào config. Các lần sau tự dùng lại.
-- Người dùng có thể mở URL thread trên muse.ai để đọc lại toàn bộ hội thoại — đưa thread này cho người dùng sau lượt đầu tiên.
-- `--new-thread` khi người dùng muốn chủ đề riêng (kênh mới, đề tài mới).
-
-## Gotchas (đã xử lý trong script, nhưng cần biết khi đọc kết quả)
-
-- **Stub reply**: Muse hay trả 1 dòng ngắn kiểu "để tôi kiểm tra lại" — đó KHÔNG phải trả lời thật. Script tự cảnh báo khi reply ngắn bất thường; khi đó gửi một tin nhắc ngắn ("nối tiếp nhé") thì bản đầy đủ sẽ tới lượt sau. Đôi khi bản đầy đủ chỉ hiện trên UI muse.ai — người dùng có thể dán lại.
-- Trước câu hỏi lớn, nhắc Muse **"trả lời trong ĐÚNG MỘT TIN NHẮN, đừng tách nhiều tin"** và yêu cầu đánh dấu rõ điều gì chắc chắn / điều gì là giả định.
-- `stream: false` trả tin CŨ (stale) — đừng bao giờ dùng.
-- HTTP 200 chưa phải trả lời đầy đủ — luôn kiểm tra nội dung reply (độ dài, có phải stub không) trước khi kết luận.
-
-## Nghiệm thu mỗi lượt
-
-1. Reply có nội dung trọn vẹn (không phải stub 1 dòng).
-2. File `msg_NN.json` + `reply_NN.txt` đã ghi vào `.scratch/muse/<topic>/`.
-3. Báo cho người dùng: thread URL (lần đầu), đường dẫn transcript, và nội dung trả lời.
+Mỗi ask tạo UUID làm header Idempotency-Key hoặc nhận `--idempotency-key` (CLI giới hạn 1–100 ký tự ASCII hiển thị). Lưu endpoint, payload và key trước khi gửi vào `.scratch/muse/<topic>/msg_NN.json`; in key để giữ lại nếu timeout. Chỉ tái sử dụng key với cùng Relay API key và request giống hệt. CLI không tự retry; khi retry dùng lại model, nội dung và Idempotency-Key cũ. Lưu response JSON và reply TXT; `--out` lưu thêm bản TXT. Lỗi/timeout không phải đã có reply. HTTP 429 hiển thị Retry-After nếu có; giữ xác minh TLS khi dùng HTTPS.
