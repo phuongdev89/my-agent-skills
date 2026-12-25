@@ -1,0 +1,136 @@
+{
+ "s01": {
+  "frames": 185,
+  "mean_abs_pixel_diff": 3.214,
+  "median_abs_pixel_diff": 3.312,
+  "near_static_pct_diff_lt_0.5": 0.0,
+  "max_diff": 4.04
+ },
+ "s02": {
+  "frames": 143,
+  "mean_abs_pixel_diff": 1.915,
+  "median_abs_pixel_diff": 1.938,
+  "near_static_pct_diff_lt_0.5": 4.93,
+  "max_diff": 3.37
+ },
+ "s03": {
+  "frames": 171,
+  "mean_abs_pixel_diff": 0.394,
+  "median_abs_pixel_diff": 0.193,
+  "near_static_pct_diff_lt_0.5": 78.24,
+  "max_diff": 3.59
+ },
+ "s04": {
+  "frames": 228,
+  "mean_abs_pixel_diff": 0.514,
+  "median_abs_pixel_diff": 0.417,
+  "near_static_pct_diff_lt_0.5": 53.3,
+  "max_diff": 1.57
+ },
+ "s03_alpha": {
+  "probe": {
+   "codec_name": "vp9",
+   "width": 1160,
+   "height": 760,
+   "pix_fmt": "yuv420p"
+  },
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "transparent_pct": 81.5,
+  "opaque_pct": 17.1,
+  "bbox": [
+   380,
+   260,
+   1160,
+   760
+  ]
+ },
+ "s04_alpha": {
+  "probe": {
+   "codec_name": "vp9",
+   "width": 760,
+   "height": 400,
+   "pix_fmt": "yuv420p"
+  },
+  "alpha_min": 0,
+  "alpha_max": 255,
+  "transparent_pct": 90.1,
+  "opaque_pct": 8.7,
+  "bbox": [
+   80,
+   660,
+   760,
+   400
+  ]
+ },
+ "graphic_over_face": 0,
+ "duration_s": 30.274,
+ "format": "1920x1080 24fps",
+ "words": 81,
+ "voice": "en-GB-RyanNeural +3%",
+ "word_boundary": "docs/words.json (81 words)",
+ "asr_status": "NOT CHECKED - faster-whisper install failed (no space on /tmp); word boundaries from edge-tts used instead",
+ "loudness": {
+  "preview_integrated_lufs": -14.04,
+  "true_peak_dbtp": -1.44,
+  "bgm_below_voice_db": 20.0
+ },
+ "mode_ratio": {
+  "story_action_s": 13.666,
+  "story_action_pct": 45.1,
+  "dialogue_scene_s": 7.126,
+  "dialogue_scene_pct": 23.5,
+  "multi_node_board_s": 9.482,
+  "multi_node_board_pct": 31.3
+ },
+ "displacement_px": {
+  "s01_lincoln_cx": [
+   280,
+   1420
+  ],
+  "s01_distance": 1140,
+  "s02_camera_zoom": [
+   1.0,
+   1.16
+  ],
+  "s03_lincoln_cx": [
+   700,
+   752
+  ],
+  "s03_douglass_cx": [
+   1220,
+   1168
+  ],
+  "s04_lincoln_cx": [
+   240,
+   640
+  ],
+  "s04_distance": 400
+ },
+ "poses": {
+  "s01": [
+   "walk+book"
+  ],
+  "s02": [
+   "sit_write+quill"
+  ],
+  "s03": [
+   "listen",
+   "argue",
+   "handshake"
+  ],
+  "s04": [
+   "walk",
+   "point"
+  ]
+ },
+ "char_region_mean_pixel_diff": {
+  "s03": 0.711,
+  "s04": 2.316
+ },
+ "hyperframes_check": "npx hyperframes check: Lint 0 errors 0 warnings; runtime browser session blocked by environment (group-writable home/cache permissions refused by tool), layout/motion placeholders not a clean pass",
+ "rebuild_check": "PASS on bundle and on a temporary copy; --shot s04 rebuilt OK on copy (9.50s segment)",
+ "contact_sheet_vision": "checked 1fps sheet: walk displacement, seated writing, debate->handshake, board nodes sequential, no graphic over faces, captions/credits legible",
+ "archival_sha256": "all 5 sidecars verified against files in bundle",
+ "relative_paths": "no parent-relative and no absolute paths in project.json/index.html/scenes/hyperframes.json/interchange"
+}

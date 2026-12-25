@@ -1,0 +1,233 @@
+{
+ "OTIO_SCHEMA": "Timeline.1",
+ "name": "lincoln-test-30s-editable",
+ "tracks": {
+  "OTIO_SCHEMA": "Stack.1",
+  "children": [
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "V1 shots",
+    "kind": "Video",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s01",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s01_base.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 185
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s02",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s02_base.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 143
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s03",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s03_bg.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 171
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s04",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s04_bg.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 228
+       }
+      }
+     }
+    ]
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "V2 character alpha",
+    "kind": "Video",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s03_character",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s03_character.webm"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 171
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "s04_character",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "shots/s04_character.webm"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 228
+       }
+      }
+     }
+    ]
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "A1 voice",
+    "kind": "Audio",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "voice",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "audio/voice.wav"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 727
+       }
+      }
+     }
+    ]
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "A2 bgm",
+    "kind": "Audio",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "bgm",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "audio/bgm.wav"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 727
+       }
+      }
+     }
+    ]
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "A3 sfx",
+    "kind": "Audio",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.2",
+      "name": "sfx",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "audio/sfx.wav"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 0
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "rate": 24,
+        "value": 727
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

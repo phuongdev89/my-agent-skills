@@ -1,0 +1,34 @@
+{
+  "bg": "shots/s01_bg.mp4",
+  "character": {
+    "asset": "shots/s01_character.webm",
+    "box": [
+      0.06,
+      0.14,
+      0.34,
+      0.82
+    ],
+    "focus_at": 0.4,
+    "id": "hero"
+  },
+  "duration": 10.0,
+  "id": "s01",
+  "mode": "story_action",
+  "nodes": [
+    {
+      "box": [
+        0.58,
+        0.08,
+        0.34,
+        0.14
+      ],
+      "focus_at": 1.2,
+      "id": "year",
+      "kind": "label",
+      "text": "KENTUCKY - 1809",
+      "z": 2
+    }
+  ],
+  "start": 0.0,
+  "title": "story_action: hero walks the stage, no board cards"
+}

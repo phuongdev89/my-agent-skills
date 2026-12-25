@@ -1,0 +1,48 @@
+{
+  "bg": "shots/s02_bg.mp4",
+  "characters": [
+    {
+      "asset": "shots/s02_character_hero.webm",
+      "box": [
+        0.08,
+        0.18,
+        0.3,
+        0.78
+      ],
+      "focus_at": 0.5,
+      "id": "hero"
+    },
+    {
+      "asset": "shots/s02_character_rival.webm",
+      "box": [
+        0.6,
+        0.18,
+        0.3,
+        0.78
+      ],
+      "focus_at": 3.0,
+      "id": "rival"
+    }
+  ],
+  "duration": 10.0,
+  "id": "s02",
+  "mode": "dialogue_scene",
+  "nodes": [
+    {
+      "asset": "archival/hero_portrait.jpg",
+      "box": [
+        0.4,
+        0.05,
+        0.2,
+        0.34
+      ],
+      "caption": "The real face, 1863",
+      "focus_at": 1.0,
+      "id": "hero-real",
+      "kind": "dialogue_card",
+      "z": 2
+    }
+  ],
+  "start": 10.0,
+  "title": "dialogue_scene: two characters interact, small real portrait card"
+}

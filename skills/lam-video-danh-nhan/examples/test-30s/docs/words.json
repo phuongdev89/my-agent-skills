@@ -1,0 +1,488 @@
+[
+ {
+  "word": "Abraham",
+  "start": 0.25,
+  "end": 0.772,
+  "segment": "seg-001"
+ },
+ {
+  "word": "Lincoln",
+  "start": 0.784,
+  "end": 1.16,
+  "segment": "seg-001"
+ },
+ {
+  "word": "was",
+  "start": 1.172,
+  "end": 1.33,
+  "segment": "seg-001"
+ },
+ {
+  "word": "not",
+  "start": 1.342,
+  "end": 1.549,
+  "segment": "seg-001"
+ },
+ {
+  "word": "born",
+  "start": 1.561,
+  "end": 1.779,
+  "segment": "seg-001"
+ },
+ {
+  "word": "a",
+  "start": 1.791,
+  "end": 1.84,
+  "segment": "seg-001"
+ },
+ {
+  "word": "statue.",
+  "start": 1.852,
+  "end": 2.374,
+  "segment": "seg-001"
+ },
+ {
+  "word": "He",
+  "start": 2.624,
+  "end": 2.757,
+  "segment": "seg-002"
+ },
+ {
+  "word": "walked",
+  "start": 2.77,
+  "end": 3.109,
+  "segment": "seg-002"
+ },
+ {
+  "word": "Illinois",
+  "start": 3.122,
+  "end": 3.461,
+  "segment": "seg-002"
+ },
+ {
+  "word": "roads,",
+  "start": 3.473,
+  "end": 3.91,
+  "segment": "seg-002"
+ },
+ {
+  "word": "carrying",
+  "start": 4.092,
+  "end": 4.493,
+  "segment": "seg-002"
+ },
+ {
+  "word": "borrowed",
+  "start": 4.505,
+  "end": 4.833,
+  "segment": "seg-002"
+ },
+ {
+  "word": "books,",
+  "start": 4.845,
+  "end": 5.209,
+  "segment": "seg-002"
+ },
+ {
+  "word": "teaching",
+  "start": 5.379,
+  "end": 5.707,
+  "segment": "seg-002"
+ },
+ {
+  "word": "himself",
+  "start": 5.719,
+  "end": 6.156,
+  "segment": "seg-002"
+ },
+ {
+  "word": "law,",
+  "start": 6.168,
+  "end": 6.435,
+  "segment": "seg-002"
+ },
+ {
+  "word": "step",
+  "start": 6.665,
+  "end": 6.969,
+  "segment": "seg-002"
+ },
+ {
+  "word": "by",
+  "start": 6.981,
+  "end": 7.126,
+  "segment": "seg-002"
+ },
+ {
+  "word": "step.",
+  "start": 7.139,
+  "end": 7.575,
+  "segment": "seg-002"
+ },
+ {
+  "word": "At",
+  "start": 7.825,
+  "end": 7.958,
+  "segment": "seg-003"
+ },
+ {
+  "word": "a",
+  "start": 7.971,
+  "end": 8.031,
+  "segment": "seg-003"
+ },
+ {
+  "word": "plain",
+  "start": 8.043,
+  "end": 8.347,
+  "segment": "seg-003"
+ },
+ {
+  "word": "wooden",
+  "start": 8.359,
+  "end": 8.626,
+  "segment": "seg-003"
+ },
+ {
+  "word": "desk,",
+  "start": 8.638,
+  "end": 8.978,
+  "segment": "seg-003"
+ },
+ {
+  "word": "he",
+  "start": 9.245,
+  "end": 9.342,
+  "segment": "seg-003"
+ },
+ {
+  "word": "sat",
+  "start": 9.354,
+  "end": 9.645,
+  "segment": "seg-003"
+ },
+ {
+  "word": "and",
+  "start": 9.658,
+  "end": 9.755,
+  "segment": "seg-003"
+ },
+ {
+  "word": "wrote",
+  "start": 9.767,
+  "end": 10.009,
+  "segment": "seg-003"
+ },
+ {
+  "word": "slowly",
+  "start": 10.022,
+  "end": 10.386,
+  "segment": "seg-003"
+ },
+ {
+  "word": "for",
+  "start": 10.398,
+  "end": 10.495,
+  "segment": "seg-003"
+ },
+ {
+  "word": "years,",
+  "start": 10.507,
+  "end": 11.077,
+  "segment": "seg-003"
+ },
+ {
+  "word": "choosing",
+  "start": 11.328,
+  "end": 11.729,
+  "segment": "seg-004"
+ },
+ {
+  "word": "plain",
+  "start": 11.741,
+  "end": 12.068,
+  "segment": "seg-004"
+ },
+ {
+  "word": "words",
+  "start": 12.08,
+  "end": 12.445,
+  "segment": "seg-004"
+ },
+ {
+  "word": "people",
+  "start": 12.457,
+  "end": 12.796,
+  "segment": "seg-004"
+ },
+ {
+  "word": "could",
+  "start": 12.809,
+  "end": 12.979,
+  "segment": "seg-004"
+ },
+ {
+  "word": "remember.",
+  "start": 12.991,
+  "end": 13.537,
+  "segment": "seg-004"
+ },
+ {
+  "word": "Frederick",
+  "start": 13.786,
+  "end": 14.32,
+  "segment": "seg-005"
+ },
+ {
+  "word": "Douglass",
+  "start": 14.332,
+  "end": 14.72,
+  "segment": "seg-005"
+ },
+ {
+  "word": "pressed",
+  "start": 14.733,
+  "end": 15.024,
+  "segment": "seg-005"
+ },
+ {
+  "word": "him",
+  "start": 15.036,
+  "end": 15.157,
+  "segment": "seg-005"
+ },
+ {
+  "word": "hard:",
+  "start": 15.17,
+  "end": 15.534,
+  "segment": "seg-005"
+ },
+ {
+  "word": "freedom",
+  "start": 15.716,
+  "end": 16.104,
+  "segment": "seg-005"
+ },
+ {
+  "word": "could",
+  "start": 16.116,
+  "end": 16.274,
+  "segment": "seg-005"
+ },
+ {
+  "word": "not",
+  "start": 16.286,
+  "end": 16.504,
+  "segment": "seg-005"
+ },
+ {
+  "word": "wait.",
+  "start": 16.517,
+  "end": 16.881,
+  "segment": "seg-005"
+ },
+ {
+  "word": "Lincoln",
+  "start": 17.131,
+  "end": 17.507,
+  "segment": "seg-006"
+ },
+ {
+  "word": "listened,",
+  "start": 17.519,
+  "end": 17.896,
+  "segment": "seg-006"
+ },
+ {
+  "word": "argued",
+  "start": 18.065,
+  "end": 18.43,
+  "segment": "seg-006"
+ },
+ {
+  "word": "back,",
+  "start": 18.442,
+  "end": 18.745,
+  "segment": "seg-006"
+ },
+ {
+  "word": "then",
+  "start": 18.915,
+  "end": 19.073,
+  "segment": "seg-006"
+ },
+ {
+  "word": "shook",
+  "start": 19.085,
+  "end": 19.291,
+  "segment": "seg-006"
+ },
+ {
+  "word": "his",
+  "start": 19.303,
+  "end": 19.437,
+  "segment": "seg-006"
+ },
+ {
+  "word": "hand",
+  "start": 19.449,
+  "end": 19.704,
+  "segment": "seg-006"
+ },
+ {
+  "word": "in",
+  "start": 19.716,
+  "end": 19.789,
+  "segment": "seg-006"
+ },
+ {
+  "word": "the",
+  "start": 19.801,
+  "end": 19.874,
+  "segment": "seg-006"
+ },
+ {
+  "word": "White",
+  "start": 19.886,
+  "end": 20.177,
+  "segment": "seg-006"
+ },
+ {
+  "word": "House.",
+  "start": 20.189,
+  "end": 20.663,
+  "segment": "seg-006"
+ },
+ {
+  "word": "In",
+  "start": 20.913,
+  "end": 21.071,
+  "segment": "seg-007"
+ },
+ {
+  "word": "eighteen",
+  "start": 21.083,
+  "end": 21.508,
+  "segment": "seg-007"
+ },
+ {
+  "word": "sixty-three,",
+  "start": 21.52,
+  "end": 22.163,
+  "segment": "seg-007"
+ },
+ {
+  "word": "emancipation",
+  "start": 22.309,
+  "end": 23.012,
+  "segment": "seg-007"
+ },
+ {
+  "word": "changed",
+  "start": 23.025,
+  "end": 23.401,
+  "segment": "seg-007"
+ },
+ {
+  "word": "the",
+  "start": 23.413,
+  "end": 23.498,
+  "segment": "seg-007"
+ },
+ {
+  "word": "war",
+  "start": 23.51,
+  "end": 23.777,
+  "segment": "seg-007"
+ },
+ {
+  "word": "and",
+  "start": 23.789,
+  "end": 23.874,
+  "segment": "seg-007"
+ },
+ {
+  "word": "the",
+  "start": 23.886,
+  "end": 23.959,
+  "segment": "seg-007"
+ },
+ {
+  "word": "map.",
+  "start": 23.971,
+  "end": 24.36,
+  "segment": "seg-007"
+ },
+ {
+  "word": "The",
+  "start": 24.609,
+  "end": 24.73,
+  "segment": "seg-008"
+ },
+ {
+  "word": "nation",
+  "start": 24.742,
+  "end": 25.107,
+  "segment": "seg-008"
+ },
+ {
+  "word": "stayed",
+  "start": 25.119,
+  "end": 25.434,
+  "segment": "seg-008"
+ },
+ {
+  "word": "one.",
+  "start": 25.446,
+  "end": 25.823,
+  "segment": "seg-008"
+ },
+ {
+  "word": "His",
+  "start": 26.659,
+  "end": 26.889,
+  "segment": "seg-008"
+ },
+ {
+  "word": "memorial",
+  "start": 26.901,
+  "end": 27.435,
+  "segment": "seg-008"
+ },
+ {
+  "word": "still",
+  "start": 27.447,
+  "end": 27.726,
+  "segment": "seg-008"
+ },
+ {
+  "word": "quietly",
+  "start": 27.739,
+  "end": 28.188,
+  "segment": "seg-008"
+ },
+ {
+  "word": "watches",
+  "start": 28.2,
+  "end": 28.612,
+  "segment": "seg-008"
+ },
+ {
+  "word": "over",
+  "start": 28.625,
+  "end": 28.807,
+  "segment": "seg-008"
+ },
+ {
+  "word": "Washington",
+  "start": 28.819,
+  "end": 29.365,
+  "segment": "seg-008"
+ },
+ {
+  "word": "today.",
+  "start": 29.377,
+  "end": 29.875,
+  "segment": "seg-008"
+ }
+]

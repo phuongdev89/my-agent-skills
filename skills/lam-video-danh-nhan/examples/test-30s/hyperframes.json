@@ -1,0 +1,43 @@
+{
+ "name": "lincoln-test-30s-editable",
+ "entry": "index.html",
+ "width": 1920,
+ "height": 1080,
+ "fps": 24,
+ "duration": 30.274,
+ "compositions": [
+  {
+   "id": "scene-s01",
+   "src": "scenes/s01.html",
+   "start": 0.0,
+   "duration": 7.705,
+   "mode": "story_action"
+  },
+  {
+   "id": "scene-s02",
+   "src": "scenes/s02.html",
+   "start": 7.705,
+   "duration": 5.961,
+   "mode": "story_action"
+  },
+  {
+   "id": "scene-s03",
+   "src": "scenes/s03.html",
+   "start": 13.666,
+   "duration": 7.126,
+   "mode": "dialogue_scene"
+  },
+  {
+   "id": "scene-s04",
+   "src": "scenes/s04.html",
+   "start": 20.792,
+   "duration": 9.482,
+   "mode": "multi_node_board"
+  }
+ ],
+ "audio": [
+  "audio/voice.wav",
+  "audio/bgm.wav",
+  "audio/sfx.wav"
+ ]
+}

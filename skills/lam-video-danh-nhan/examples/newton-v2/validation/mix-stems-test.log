@@ -1,0 +1,15 @@
+# Stem / LUFS report
+
+- Gain staging: voice once to -16.0 LUFS; bgm after duck/drop once to -36.0 LUFS; no double gain
+- Ducking measured: voice-dense -2.31 dB, pause -0.03 dB
+- BGM under voice: **20.0 dB** (target 20.0 ±2)
+- Music drops: [{'start': 70.872, 'end': 72.485, 'reason': 'Trust no one'}]
+
+| stem | LUFS | true peak dBTP | peak dBFS |
+|---|---|---|---|
+| voice | -16.0 | -1.55 | -2.35 |
+| bgm | -36.0 | -20.54 | -20.54 |
+| sfx | -23.6 | -2.94 | -5.35 |
+
+Final mix: **-14.0 LUFS**, TP -3.75 dBTP
+SFX cues: 35

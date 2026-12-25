@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>s02 - dialogue_scene: two characters interact, small real portrait card</title>
+<style>
+@font-face{font-family:BundleSans;src:url("assets/fonts/DejaVuSans-Bold.ttf")}
+*{box-sizing:border-box}
+#root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;font-family:BundleSans,Arial,sans-serif}
+svg.connectors{position:absolute;inset:0;width:1920px;height:1080px;z-index:1}
+svg.connectors polyline{fill:none;stroke:#8a3324;stroke-width:6;opacity:.72}
+svg.connectors circle{fill:#c93b32}
+.node{position:absolute;margin:0;filter:drop-shadow(0 14px 18px rgba(43,30,20,.35))}
+.archival,.map{background:#fdf6e0;border:6px solid #392a21;padding:14px 14px 76px}
+.archival img,.map img{width:100%;height:100%;display:block}
+.archival figcaption,.map figcaption{position:absolute;left:14px;right:14px;bottom:8px;color:#2b2118;font-size:30px;line-height:1.05;text-align:center}
+.archival figcaption small,.map figcaption small{display:block;color:#6b5844;font-size:20px;margin-top:4px}
+.note,.label{display:flex;align-items:center;justify-content:center;text-align:center;border:5px solid #392a21;padding:34px 18px 18px;font-size:52px;line-height:1.05}
+.note{background:#fff3cf;color:#2b2118}
+.label{background:#26324d;color:#fff;font-size:42px}
+.pin{position:absolute;left:50%;top:-14px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#c93b32;border:4px solid #7d1f18;z-index:5;pointer-events:none}
+video.character-alpha{position:absolute;object-fit:contain;pointer-events:none}
+.dialogue-card{position:absolute;background:#fdf6e0;border:5px solid #392a21;padding:12px;text-align:center}
+.dialogue-card img{width:100%;display:block}
+.dialogue-card figcaption{color:#2b2118;font-size:28px;line-height:1.1;margin-top:6px}
+</style></head><body>
+<div id="root" data-composition-id="scene-s02" data-mode="dialogue_scene" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+<video id="s02-character-hero" class="clip character-alpha" data-node-id="character-hero" data-kind="character" src="shots/s02_character_hero.webm" data-start="0" data-duration="10" data-track-index="2" data-focus-at="0.5" data-fade-in="0" style="left:8.000%;top:18.000%;width:30.000%;height:78.000%;z-index:3" muted playsinline loop></video><video id="s02-character-rival" class="clip character-alpha" data-node-id="character-rival" data-kind="character" src="shots/s02_character_rival.webm" data-start="0" data-duration="10" data-track-index="2" data-focus-at="3" data-fade-in="2.45" style="left:60.000%;top:18.000%;width:30.000%;height:78.000%;z-index:3" muted playsinline loop></video><figure class="clip dialogue-card" id="s02-hero-real" data-node-id="hero-real" data-kind="dialogue_card" data-start="0" data-duration="10" data-track-index="1" data-focus-at="1" data-fade-in="0.45" style="left:40.000%;top:5.000%;width:20.000%;height:34.000%;z-index:2"><img src="archival/hero_portrait.jpg" alt="The real face, 1863"><figcaption>The real face, 1863</figcaption></figure>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = window.gsap ? gsap.timeline({paused: true}) : {fromTo() { return this; }};
+document.querySelectorAll('[data-fade-in]').forEach(el => {
+  const fadeIn = parseFloat(el.dataset.fadeIn || 0);
+  tl.fromTo(el, {opacity: 0, y: 24, scale: 0.97},
+            {opacity: 1, y: 0, scale: 1, duration: 0.55, ease: 'power2.out'}, fadeIn);
+});
+window.__timelines['scene-s02'] = tl;
+</script>
+</body></html>

@@ -1,0 +1,76 @@
+{
+  "bg": "shots/s03_bg.mp4",
+  "character": {
+    "asset": "shots/s03_character.webm",
+    "box": [
+      0.02,
+      0.3,
+      0.24,
+      0.66
+    ],
+    "focus_at": 0.4,
+    "id": "hero"
+  },
+  "connectors": [
+    {
+      "from": "hero",
+      "to": "map"
+    },
+    {
+      "from": "hero",
+      "to": "note"
+    }
+  ],
+  "duration": 10.0,
+  "id": "s03",
+  "mode": "multi_node_board",
+  "nodes": [
+    {
+      "asset": "archival/hero_portrait.jpg",
+      "box": [
+        0.3,
+        0.07,
+        0.24,
+        0.72
+      ],
+      "caption": "Real portrait, 1863",
+      "credit": "Library of Congress",
+      "fit": "cover",
+      "focus_at": 3.0,
+      "id": "hero",
+      "kind": "archival",
+      "z": 2
+    },
+    {
+      "asset": "archival/map_us_states.png",
+      "box": [
+        0.6,
+        0.1,
+        0.34,
+        0.52
+      ],
+      "caption": "A divided country",
+      "credit": "Made with Natural Earth",
+      "fit": "contain",
+      "focus_at": 6.0,
+      "id": "map",
+      "kind": "map",
+      "z": 2
+    },
+    {
+      "box": [
+        0.6,
+        0.7,
+        0.3,
+        0.16
+      ],
+      "focus_at": 1.2,
+      "id": "note",
+      "kind": "note",
+      "text": "NOT A STATUE",
+      "z": 3
+    }
+  ],
+  "start": 20.0,
+  "title": "multi_node_board: evidence board, character alpha layer under cards"
+}

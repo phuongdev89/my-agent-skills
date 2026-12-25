@@ -1,0 +1,377 @@
+{
+ "schema_version": "2.5",
+ "episode_id": "lincoln-test-30s-editable",
+ "title": "Abraham Lincoln Was Not Born a Statue (30s editable test)",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration": 30.274
+ },
+ "voice": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+3%",
+  "words": 81,
+  "voice_hash": "0314f53fd38f6bb4eb681529e7f4dfdc92ff06c32a88b994a189837a5d7579b4",
+  "word_boundary": "docs/words.json",
+  "asr_status": "see docs/qa-final.json"
+ },
+ "mode_ratio_target": {
+  "story_action": 0.45,
+  "dialogue_scene": 0.25,
+  "multi_node_board": 0.3
+ },
+ "visual_dossier": {
+  "hero_real_portrait": [
+   "archival/hero_lincoln_1863.jpg"
+  ],
+  "related_people": [
+   "archival/related_frederick_douglass.jpg"
+  ],
+  "historical_photos_or_paintings": [
+   "archival/doc_emancipation.jpg"
+  ],
+  "real_map": [
+   "archival/map_us_states_1863.png"
+  ],
+  "monuments_legacy": [
+   "archival/legacy_lincoln_memorial.jpg"
+  ],
+  "further_reading": [
+   "National Archives — Emancipation Proclamation",
+   "Library of Congress — Abraham Lincoln Papers",
+   "Lincoln Memorial (NPS)"
+  ]
+ },
+ "audio": {
+  "voice": "audio/voice.wav",
+  "voice_segments": "audio/voice",
+  "bgm": "audio/bgm.wav",
+  "sfx": "audio/sfx.wav",
+  "captions": "captions.srt",
+  "mix": "amix stems, loudnorm I=-14 TP=-1.5 in rebuild.py; bgm RMS -20dB under voice"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "title": "Walk: not a statue",
+   "mode": "story_action",
+   "segment_ids": [
+    "seg-001",
+    "seg-002"
+   ],
+   "start": 0.0,
+   "end": 7.705,
+   "duration": 7.705,
+   "base": "shots/s01_base.mp4",
+   "trim_start": 0.0,
+   "trim_end": 0.0,
+   "action": "Lincoln side-walks 1140px across frame carrying a borrowed book; parallax cabin/fence/trees, Illinois signpost. No archival overlay on the action stage.",
+   "poses": [
+    "walk+book"
+   ],
+   "displacement_px": {
+    "lincoln_cx": [
+     280,
+     1420
+    ],
+    "distance": 1140
+   },
+   "face_box_norm": [
+    0.08,
+    0.18,
+    0.1,
+    0.16
+   ],
+   "nodes": [],
+   "connectors": []
+  },
+  {
+   "id": "s02",
+   "title": "Sit and write: plain words",
+   "mode": "story_action",
+   "segment_ids": [
+    "seg-003",
+    "seg-004"
+   ],
+   "start": 7.705,
+   "end": 13.666,
+   "duration": 5.961,
+   "base": "shots/s02_base.mp4",
+   "trim_start": 0.0,
+   "trim_end": 0.0,
+   "action": "Lincoln seated at a wooden desk writing with a quill (hand path oscillates over paper, lines appear), hat resting on desk, candle flicker; camera push-in 1.00x to 1.16x close-up.",
+   "poses": [
+    "sit_write+quill"
+   ],
+   "displacement_px": {
+    "writing_hand_path": "oscillates +-18px at 2.2Hz over paper",
+    "camera_zoom": [
+     1.0,
+     1.16
+    ]
+   },
+   "face_box_norm": [
+    0.33,
+    0.34,
+    0.09,
+    0.15
+   ],
+   "nodes": [],
+   "connectors": []
+  },
+  {
+   "id": "s03",
+   "title": "Dialogue: Douglass presses Lincoln",
+   "mode": "dialogue_scene",
+   "segment_ids": [
+    "seg-005",
+    "seg-006"
+   ],
+   "start": 13.666,
+   "end": 20.792,
+   "duration": 7.126,
+   "bg": "shots/s03_bg.mp4",
+   "trim_start": 0.0,
+   "trim_end": 0.0,
+   "character_alpha": {
+    "file": "shots/s03_character.webm",
+    "codec": "VP9 yuva420p",
+    "left": 380,
+    "top": 260,
+    "width": 1160,
+    "height": 760
+   },
+   "action": "Douglass argues (pointing gesture) while Lincoln listens hand-to-beard; Lincoln argues back; both step toward each other and shake hands with pump motion. Real portrait cards sit in top-corner safe zones.",
+   "poses": [
+    "listen",
+    "argue",
+    "handshake"
+   ],
+   "displacement_px": {
+    "lincoln_cx": [
+     700,
+     752
+    ],
+    "douglass_cx": [
+     1220,
+     1168
+    ]
+   },
+   "face_boxes_norm": {
+    "lincoln": [
+     0.325,
+     0.3,
+     0.085,
+     0.14
+    ],
+    "douglass": [
+     0.6,
+     0.32,
+     0.085,
+     0.14
+    ]
+   },
+   "nodes": [
+    {
+     "id": "card_lincoln",
+     "kind": "archival",
+     "asset": "archival/hero_lincoln_1863.jpg",
+     "box": [
+      0.03,
+      0.05,
+      0.145,
+      0.36
+     ],
+     "z": 3,
+     "focus_at": 0.4,
+     "caption": "Abraham Lincoln, 1863",
+     "credit": "Library of Congress",
+     "fit": "cover"
+    },
+    {
+     "id": "card_douglass",
+     "kind": "archival",
+     "asset": "archival/related_frederick_douglass.jpg",
+     "box": [
+      0.825,
+      0.05,
+      0.145,
+      0.36
+     ],
+     "z": 3,
+     "focus_at": 0.4,
+     "caption": "Frederick Douglass",
+     "credit": "Library of Congress",
+     "fit": "cover"
+    }
+   ],
+   "connectors": []
+  },
+  {
+   "id": "s04",
+   "title": "Evidence board: 1863 to memorial",
+   "mode": "multi_node_board",
+   "segment_ids": [
+    "seg-007",
+    "seg-008"
+   ],
+   "start": 20.792,
+   "end": 30.274,
+   "duration": 9.482,
+   "bg": "shots/s04_bg.mp4",
+   "trim_start": 0.0,
+   "trim_end": 0.0,
+   "character_alpha": {
+    "file": "shots/s04_character.webm",
+    "codec": "VP9 yuva420p",
+    "left": 80,
+    "top": 660,
+    "width": 760,
+    "height": 400
+   },
+   "action": "Board of independent nodes (real Lincoln, Douglass, real US-states map 1863, Emancipation document, Lincoln Memorial). Alpha Lincoln walks in along the bottom, points up at the map, walks on and points at the memorial.",
+   "poses": [
+    "walk",
+    "point"
+   ],
+   "displacement_px": {
+    "lincoln_cx": [
+     240,
+     640
+    ],
+    "distance": 400
+   },
+   "face_boxes_norm": {
+    "lincoln": [
+     0.09,
+     0.66,
+     0.07,
+     0.11
+    ]
+   },
+   "nodes": [
+    {
+     "id": "hero",
+     "kind": "archival",
+     "asset": "archival/hero_lincoln_1863.jpg",
+     "box": [
+      0.04,
+      0.06,
+      0.17,
+      0.52
+     ],
+     "z": 2,
+     "focus_at": 0.4,
+     "caption": "Abraham Lincoln, 1863",
+     "credit": "Library of Congress",
+     "fit": "cover"
+    },
+    {
+     "id": "douglass",
+     "kind": "archival",
+     "asset": "archival/related_frederick_douglass.jpg",
+     "box": [
+      0.235,
+      0.06,
+      0.15,
+      0.44
+     ],
+     "z": 2,
+     "focus_at": 4.4,
+     "caption": "Frederick Douglass",
+     "credit": "Library of Congress",
+     "fit": "cover"
+    },
+    {
+     "id": "map1863",
+     "kind": "map",
+     "asset": "archival/map_us_states_1863.png",
+     "box": [
+      0.41,
+      0.08,
+      0.3,
+      0.44
+     ],
+     "z": 2,
+     "focus_at": 1.6,
+     "caption": "United States, 1863",
+     "credit": "Natural Earth Admin-1",
+     "fit": "contain"
+    },
+    {
+     "id": "memorial",
+     "kind": "archival",
+     "asset": "archival/legacy_lincoln_memorial.jpg",
+     "box": [
+      0.74,
+      0.06,
+      0.22,
+      0.42
+     ],
+     "z": 2,
+     "focus_at": 6.8,
+     "caption": "Lincoln Memorial, Washington",
+     "credit": "Wikimedia Commons",
+     "fit": "cover"
+    },
+    {
+     "id": "note1863",
+     "kind": "note",
+     "text_file": "overlays/s04_note1863.txt",
+     "text": "1863 · EMANCIPATION",
+     "box": [
+      0.41,
+      0.56,
+      0.3,
+      0.11
+     ],
+     "z": 3,
+     "focus_at": 2.6,
+     "caption": "",
+     "credit": "",
+     "fit": "cover"
+    },
+    {
+     "id": "doc",
+     "kind": "archival",
+     "asset": "archival/doc_emancipation.jpg",
+     "box": [
+      0.74,
+      0.52,
+      0.22,
+      0.22
+     ],
+     "z": 2,
+     "focus_at": 3.6,
+     "caption": "Emancipation Proclamation",
+     "credit": "National Archives",
+     "fit": "cover"
+    }
+   ],
+   "connectors": [
+    {
+     "from": "hero",
+     "to": "map1863"
+    },
+    {
+     "from": "douglass",
+     "to": "map1863"
+    },
+    {
+     "from": "map1863",
+     "to": "memorial"
+    },
+    {
+     "from": "map1863",
+     "to": "note1863"
+    }
+   ]
+  }
+ ],
+ "exports": {
+  "preview": "exports/test-30s-preview.mp4",
+  "contact_sheet": "contact-sheet-1fps.jpg"
+ },
+ "relative_paths_only": true
+}

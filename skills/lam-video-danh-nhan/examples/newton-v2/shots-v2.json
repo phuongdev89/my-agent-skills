@@ -1,0 +1,1839 @@
+{
+  "schema_version": 2,
+  "episode_id": "newton-apple-opening-74s",
+  "title": "Newton Sample 74s v2 — golden example",
+  "voice_hash": "1b592dbbdc71af37abd1fe546d4e393f95a6f5b1a163fdb7f3b46624046232e5",
+  "duration": 74.792,
+  "music_sections": [
+    {
+      "start": 0,
+      "end": 20.551,
+      "bed": "suspense",
+      "gain_db_under_voice": -20
+    },
+    {
+      "start": 20.551,
+      "end": 74.792,
+      "bed": "somber",
+      "gain_db_under_voice": -20
+    }
+  ],
+  "music_drops": [
+    {
+      "start": 70.872,
+      "end": 72.485,
+      "reason": "Trust no one"
+    }
+  ],
+  "shots": [
+    {
+      "id": "v01",
+      "segment_ids": [
+        "seg-001",
+        "seg-002",
+        "seg-003"
+      ],
+      "sentences": [
+        1,
+        2,
+        3
+      ],
+      "start": 0.0,
+      "end": 6.759,
+      "line": "The apple never fell on Newton's head. No bonk. No sudden flash of genius under a tree.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "apple_tree",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "apple_tree",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "branch",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "apple",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "ban_sign",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "label_no_bonk",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "genius_spark_crossed",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "newton_young",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "apple": {
+            "word": "apple",
+            "segment_id": "seg-001",
+            "sentence": 1,
+            "occurrence": 1,
+            "t_abs": 0.433,
+            "t_local": 0.433
+          },
+          "never": {
+            "word": "never",
+            "segment_id": "seg-001",
+            "sentence": 1,
+            "occurrence": 1,
+            "t_abs": 0.771,
+            "t_local": 0.771
+          },
+          "fell": {
+            "word": "fell",
+            "segment_id": "seg-001",
+            "sentence": 1,
+            "occurrence": 1,
+            "t_abs": 1.046,
+            "t_local": 1.046
+          },
+          "head": {
+            "word": "head",
+            "segment_id": "seg-001",
+            "sentence": 1,
+            "occurrence": 1,
+            "t_abs": 2.046,
+            "t_local": 2.046
+          },
+          "bonk": {
+            "word": "bonk",
+            "segment_id": "seg-002",
+            "sentence": 2,
+            "occurrence": 1,
+            "t_abs": 3.084,
+            "t_local": 3.084
+          },
+          "flash": {
+            "word": "flash",
+            "segment_id": "seg-003",
+            "sentence": 3,
+            "occurrence": 1,
+            "t_abs": 4.89,
+            "t_local": 4.89
+          },
+          "genius": {
+            "word": "genius",
+            "segment_id": "seg-003",
+            "sentence": 3,
+            "occurrence": 1,
+            "t_abs": 5.315,
+            "t_local": 5.315
+          },
+          "tree": {
+            "word": "tree",
+            "segment_id": "seg-003",
+            "sentence": 3,
+            "occurrence": 1,
+            "t_abs": 6.127,
+            "t_local": 6.127
+          }
+        },
+        "beats": [
+          {
+            "n": 1,
+            "verb": "drop_gravity",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "apple",
+            "t_abs": 0.433,
+            "desc": "apple detaches from branch and falls past Newton's head to the ground, bounces"
+          },
+          {
+            "n": 2,
+            "verb": "reveal_pop",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "never",
+            "t_abs": 0.771,
+            "desc": "ban sign pops over the fall path; Newton shakes head"
+          },
+          {
+            "n": 3,
+            "verb": "camera_punch_in",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "bonk",
+            "t_abs": 3.084,
+            "desc": "punch-in + NO BONK label pops"
+          },
+          {
+            "n": 4,
+            "verb": "reveal_pop",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "flash",
+            "t_abs": 4.89,
+            "desc": "genius spark above head appears already crossed out; tree leaves shake"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 1.046,
+          "name": "whoosh_tiny",
+          "gain": -10,
+          "trigger": "fell",
+          "offset": 0
+        },
+        {
+          "at": 2.146,
+          "name": "thud_soft",
+          "gain": -9,
+          "trigger": "head",
+          "offset": 0.1
+        },
+        {
+          "at": 3.084,
+          "name": "impact_light",
+          "gain": -7,
+          "trigger": "bonk",
+          "offset": 0
+        },
+        {
+          "at": 4.89,
+          "name": "pop_low",
+          "gain": -10,
+          "trigger": "flash",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "segment_ids": [
+        "seg-004"
+      ],
+      "sentences": [
+        4
+      ],
+      "start": 6.759,
+      "end": 11.508,
+      "line": "Newton told the apple story himself, in his eighties, over tea in a garden.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "garden",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "garden",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "apple_tree",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "tea_table",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "teacup",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "teapot",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "newton_old",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "told": {
+            "word": "told",
+            "segment_id": "seg-004",
+            "sentence": 4,
+            "occurrence": 1,
+            "t_abs": 7.292,
+            "t_local": 0.533
+          },
+          "eighties": {
+            "word": "eighties",
+            "segment_id": "seg-004",
+            "sentence": 4,
+            "occurrence": 1,
+            "t_abs": 9.367,
+            "t_local": 2.608
+          },
+          "tea": {
+            "word": "tea",
+            "segment_id": "seg-004",
+            "sentence": 4,
+            "occurrence": 1,
+            "t_abs": 10.23,
+            "t_local": 3.471
+          },
+          "garden": {
+            "word": "garden",
+            "segment_id": "seg-004",
+            "sentence": 4,
+            "occurrence": 1,
+            "t_abs": 10.792,
+            "t_local": 4.033
+          }
+        },
+        "beats": [
+          {
+            "n": 5,
+            "verb": "enter_walk",
+            "actor": "newton",
+            "target": "garden",
+            "trigger": "told",
+            "t_abs": 7.292,
+            "desc": "old Newton walks in and gestures, telling the story"
+          },
+          {
+            "n": 6,
+            "verb": "hold_prop",
+            "actor": "newton",
+            "target": "garden",
+            "trigger": "tea",
+            "t_abs": 10.23,
+            "desc": "he lifts the teacup from the tea table; steam curls"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 0.533,
+          "name": "footsteps",
+          "gain": -14,
+          "trigger": "told",
+          "offset": 0
+        },
+        {
+          "at": 3.471,
+          "name": "ding_soft",
+          "gain": -11,
+          "trigger": "tea",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "segment_ids": [
+        "seg-005"
+      ],
+      "sentences": [
+        5
+      ],
+      "start": 11.508,
+      "end": 16.052,
+      "line": "He said he watched an apple fall, and wondered why it always falls straight down.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "apple_tree",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "apple_tree",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "branch",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "apple",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "arrow_down",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "question_mark",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "newton_young",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "watched": {
+            "word": "watched",
+            "segment_id": "seg-005",
+            "sentence": 5,
+            "occurrence": 1,
+            "t_abs": 12.163,
+            "t_local": 0.655
+          },
+          "fall": {
+            "word": "fall",
+            "segment_id": "seg-005",
+            "sentence": 5,
+            "occurrence": 1,
+            "t_abs": 12.851,
+            "t_local": 1.343
+          },
+          "wondered": {
+            "word": "wondered",
+            "segment_id": "seg-005",
+            "sentence": 5,
+            "occurrence": 1,
+            "t_abs": 13.526,
+            "t_local": 2.018
+          },
+          "straight": {
+            "word": "straight",
+            "segment_id": "seg-005",
+            "sentence": 5,
+            "occurrence": 1,
+            "t_abs": 15.001,
+            "t_local": 3.493
+          },
+          "down": {
+            "word": "down",
+            "segment_id": "seg-005",
+            "sentence": 5,
+            "occurrence": 1,
+            "t_abs": 15.376,
+            "t_local": 3.868
+          }
+        },
+        "beats": [
+          {
+            "n": 7,
+            "verb": "drop_gravity",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "fall",
+            "t_abs": 12.851,
+            "desc": "apple falls with gravity from branch, bounces on grass"
+          },
+          {
+            "n": 8,
+            "verb": "diagram_draw",
+            "actor": "newton",
+            "target": "apple_tree",
+            "trigger": "straight",
+            "t_abs": 15.001,
+            "desc": "Newton's gaze tracks down; straight-down arrow + question mark"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 1.343,
+          "name": "whoosh_tiny",
+          "gain": -10,
+          "trigger": "fall",
+          "offset": 0
+        },
+        {
+          "at": 1.893,
+          "name": "thud_soft",
+          "gain": -9,
+          "trigger": "fall",
+          "offset": 0.55
+        },
+        {
+          "at": 2.018,
+          "name": "ting_idea",
+          "gain": -10,
+          "trigger": "wondered",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "segment_ids": [
+        "seg-006",
+        "seg-007"
+      ],
+      "sentences": [
+        6,
+        7
+      ],
+      "start": 16.052,
+      "end": 20.551,
+      "line": "That question sounds simple. Answering it took him about twenty years.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "question_mark",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "question_mark",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "calendar",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "seasons",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "label_20_years",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "newton_young",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "apple",
+            "anchor": "center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "simple": {
+            "word": "simple",
+            "segment_id": "seg-006",
+            "sentence": 6,
+            "occurrence": 1,
+            "t_abs": 17.185,
+            "t_local": 1.133
+          },
+          "twenty": {
+            "word": "twenty",
+            "segment_id": "seg-007",
+            "sentence": 7,
+            "occurrence": 1,
+            "t_abs": 19.155,
+            "t_local": 3.103
+          },
+          "years": {
+            "word": "years",
+            "segment_id": "seg-007",
+            "sentence": 7,
+            "occurrence": 1,
+            "t_abs": 19.518,
+            "t_local": 3.466
+          }
+        },
+        "beats": [
+          {
+            "n": 9,
+            "verb": "react_shock",
+            "actor": "newton",
+            "target": "question_mark",
+            "trigger": "simple",
+            "t_abs": 17.185,
+            "desc": "Newton shrugs at the small question mark"
+          },
+          {
+            "n": 10,
+            "verb": "time_pass_fade",
+            "actor": "newton",
+            "target": "question_mark",
+            "trigger": "twenty",
+            "t_abs": 19.155,
+            "desc": "calendar pages flip fast through seasons; 20 YEARS label"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 1.133,
+          "name": "pop",
+          "gain": -11,
+          "trigger": "simple",
+          "offset": 0
+        },
+        {
+          "at": 3.103,
+          "name": "page_turn",
+          "gain": -9,
+          "trigger": "twenty",
+          "offset": 0
+        },
+        {
+          "at": 3.603,
+          "name": "tick",
+          "gain": -12,
+          "trigger": "twenty",
+          "offset": 0.5
+        },
+        {
+          "at": 4.003,
+          "name": "tick",
+          "gain": -12,
+          "trigger": "twenty",
+          "offset": 0.9
+        },
+        {
+          "at": 3.466,
+          "name": "impact_light",
+          "gain": -9,
+          "trigger": "years",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "segment_ids": [
+        "seg-008",
+        "seg-009",
+        "seg-010"
+      ],
+      "sentences": [
+        8,
+        9,
+        10
+      ],
+      "start": 20.551,
+      "end": 30.103,
+      "line": "And to understand why, we have to go back to a small farm, and a child nobody wanted. Woolsthorpe, England. Christmas Day, 1642.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "fade",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "winter_farmhouse",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "winter_farmhouse",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "snow",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "fence",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "sign_woolsthorpe",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "christmas_wreath",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "candle",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "sign_christmas_1642",
+            "anchor": "center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "farm": {
+            "word": "farm",
+            "segment_id": "seg-008",
+            "sentence": 8,
+            "occurrence": 1,
+            "t_abs": 23.428,
+            "t_local": 2.877
+          },
+          "child": {
+            "word": "child",
+            "segment_id": "seg-008",
+            "sentence": 8,
+            "occurrence": 1,
+            "t_abs": 24.178,
+            "t_local": 3.627
+          },
+          "woolsthorpe": {
+            "word": "Woolsthorpe",
+            "segment_id": "seg-009",
+            "sentence": 9,
+            "occurrence": 1,
+            "t_abs": 25.867,
+            "t_local": 5.316
+          },
+          "christmas": {
+            "word": "Christmas",
+            "segment_id": "seg-010",
+            "sentence": 10,
+            "occurrence": 1,
+            "t_abs": 27.495,
+            "t_local": 6.944
+          },
+          "y1642": {
+            "word": "1642",
+            "segment_id": "seg-010",
+            "sentence": 10,
+            "occurrence": 1,
+            "t_abs": 28.368,
+            "t_local": 7.817
+          }
+        },
+        "beats": [
+          {
+            "n": 11,
+            "verb": "reveal_pop",
+            "actor": "newton",
+            "target": "winter_farmhouse",
+            "trigger": "woolsthorpe",
+            "t_abs": 25.867,
+            "desc": "winter farmhouse in snow revealed; WOOLSTHORPE sign"
+          },
+          {
+            "n": 12,
+            "verb": "reveal_pop",
+            "actor": "newton",
+            "target": "winter_farmhouse",
+            "trigger": "christmas",
+            "t_abs": 27.495,
+            "desc": "Christmas wreath + candle glow; CHRISTMAS DAY 1642 sign"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 2.877,
+          "name": "wind_loop",
+          "gain": -16,
+          "trigger": "farm",
+          "offset": 0
+        },
+        {
+          "at": 6.944,
+          "name": "bell_toll",
+          "gain": -11,
+          "trigger": "christmas",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "segment_ids": [
+        "seg-011"
+      ],
+      "sentences": [
+        11
+      ],
+      "start": 30.103,
+      "end": 36.672,
+      "line": "Isaac Newton was born so early, and so small, that his mother later said he could have fit inside a quart pot.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "mother",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "mother",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "swaddled_baby",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "quart_pot",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "cradle",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "wood_room",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "fireplace",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "born": {
+            "word": "born",
+            "segment_id": "seg-011",
+            "sentence": 11,
+            "occurrence": 1,
+            "t_abs": 31.076,
+            "t_local": 0.973
+          },
+          "small": {
+            "word": "small",
+            "segment_id": "seg-011",
+            "sentence": 11,
+            "occurrence": 1,
+            "t_abs": 32.551,
+            "t_local": 2.448
+          },
+          "mother": {
+            "word": "mother",
+            "segment_id": "seg-011",
+            "sentence": 11,
+            "occurrence": 1,
+            "t_abs": 33.526,
+            "t_local": 3.423
+          },
+          "quart": {
+            "word": "quart",
+            "segment_id": "seg-011",
+            "sentence": 11,
+            "occurrence": 1,
+            "t_abs": 35.601,
+            "t_local": 5.498
+          },
+          "pot": {
+            "word": "pot",
+            "segment_id": "seg-011",
+            "sentence": 11,
+            "occurrence": 1,
+            "t_abs": 35.951,
+            "t_local": 5.848
+          }
+        },
+        "beats": [
+          {
+            "n": 13,
+            "verb": "hold_prop",
+            "actor": "supporting_cast",
+            "target": "mother",
+            "trigger": "born",
+            "t_abs": 31.076,
+            "desc": "mother rocks the tiny swaddled newborn"
+          },
+          {
+            "n": 14,
+            "verb": "diagram_draw",
+            "actor": "newton",
+            "target": "mother",
+            "trigger": "quart",
+            "t_abs": 35.601,
+            "desc": "quart pot beside them; dashed baby outline fits inside the pot"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 2.448,
+          "name": "pop",
+          "gain": -11,
+          "trigger": "small",
+          "offset": 0
+        },
+        {
+          "at": 5.498,
+          "name": "ding_soft",
+          "gain": -10,
+          "trigger": "quart",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "segment_ids": [
+        "seg-012"
+      ],
+      "sentences": [
+        12
+      ],
+      "start": 36.672,
+      "end": 41.54,
+      "line": "His father, a farmer who could not sign his own name, had died three months before.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "father_farmer",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "father_farmer",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "signature_paper_x",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "empty_chair",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "three_moons",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "wood_room",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "father": {
+            "word": "father",
+            "segment_id": "seg-012",
+            "sentence": 12,
+            "occurrence": 1,
+            "t_abs": 36.999,
+            "t_local": 0.327
+          },
+          "farmer": {
+            "word": "farmer",
+            "segment_id": "seg-012",
+            "sentence": 12,
+            "occurrence": 1,
+            "t_abs": 37.624,
+            "t_local": 0.952
+          },
+          "sign": {
+            "word": "sign",
+            "segment_id": "seg-012",
+            "sentence": 12,
+            "occurrence": 1,
+            "t_abs": 38.536,
+            "t_local": 1.864
+          },
+          "died": {
+            "word": "died",
+            "segment_id": "seg-012",
+            "sentence": 12,
+            "occurrence": 1,
+            "t_abs": 39.924,
+            "t_local": 3.252
+          },
+          "three": {
+            "word": "three",
+            "segment_id": "seg-012",
+            "sentence": 12,
+            "occurrence": 1,
+            "t_abs": 40.199,
+            "t_local": 3.527
+          }
+        },
+        "beats": [
+          {
+            "n": 15,
+            "verb": "time_pass_fade",
+            "actor": "newton",
+            "target": "father_farmer",
+            "trigger": "father",
+            "t_abs": 36.999,
+            "desc": "father the farmer with X-mark signature paper fades to empty chair + three moons"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 1.864,
+          "name": "page_turn",
+          "gain": -11,
+          "trigger": "sign",
+          "offset": 0
+        },
+        {
+          "at": 3.252,
+          "name": "sting_low",
+          "gain": -11,
+          "trigger": "died",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "segment_ids": [
+        "seg-013",
+        "seg-014"
+      ],
+      "sentences": [
+        13,
+        14
+      ],
+      "start": 41.54,
+      "end": 45.003,
+      "line": "Nobody expected the baby to live. He did.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "swaddled_baby",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "swaddled_baby",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "cradle",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "candle",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "mother",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "grandmother",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "label_he_lived",
+            "anchor": "center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "nobody": {
+            "word": "Nobody",
+            "segment_id": "seg-013",
+            "sentence": 13,
+            "occurrence": 1,
+            "t_abs": 41.72,
+            "t_local": 0.18
+          },
+          "baby": {
+            "word": "baby",
+            "segment_id": "seg-013",
+            "sentence": 13,
+            "occurrence": 1,
+            "t_abs": 42.698,
+            "t_local": 1.158
+          },
+          "live": {
+            "word": "live",
+            "segment_id": "seg-013",
+            "sentence": 13,
+            "occurrence": 1,
+            "t_abs": 43.148,
+            "t_local": 1.608
+          },
+          "did": {
+            "word": "did",
+            "segment_id": "seg-014",
+            "sentence": 14,
+            "occurrence": 1,
+            "t_abs": 44.049,
+            "t_local": 2.509
+          }
+        },
+        "beats": [
+          {
+            "n": 16,
+            "verb": "react_shock",
+            "actor": "supporting_cast",
+            "target": "swaddled_baby",
+            "trigger": "nobody",
+            "t_abs": 41.72,
+            "desc": "baby weak in cradle, candle low, mother + grandmother shake heads"
+          },
+          {
+            "n": 17,
+            "verb": "react_cry",
+            "actor": "supporting_cast",
+            "target": "swaddled_baby",
+            "trigger": "did",
+            "t_abs": 44.049,
+            "desc": "baby kicks and cries strong, candle flares, HE LIVED label pops exactly on 'did'"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 0.18,
+          "name": "heartbeat",
+          "gain": -12,
+          "trigger": "nobody",
+          "offset": 0
+        },
+        {
+          "at": 2.509,
+          "name": "ding_soft",
+          "gain": -8,
+          "trigger": "did",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "segment_ids": [
+        "seg-015",
+        "seg-016",
+        "seg-017"
+      ],
+      "sentences": [
+        15,
+        16,
+        17
+      ],
+      "start": 45.003,
+      "end": 55.086,
+      "line": "At three years old, his mother remarried a wealthy clergyman from the next village. She moved away to her new husband's house. Isaac stayed behind, with his grandmother.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "fade",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "mother",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "mother",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "clergyman",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "kid_isaac",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "grandmother",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "farmhouse_door",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "bag",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "three": {
+            "word": "three",
+            "segment_id": "seg-015",
+            "sentence": 15,
+            "occurrence": 1,
+            "t_abs": 45.299,
+            "t_local": 0.296
+          },
+          "mother": {
+            "word": "mother",
+            "segment_id": "seg-015",
+            "sentence": 15,
+            "occurrence": 1,
+            "t_abs": 46.487,
+            "t_local": 1.484
+          },
+          "clergyman": {
+            "word": "clergyman",
+            "segment_id": "seg-015",
+            "sentence": 15,
+            "occurrence": 1,
+            "t_abs": 47.724,
+            "t_local": 2.721
+          },
+          "moved": {
+            "word": "moved",
+            "segment_id": "seg-016",
+            "sentence": 16,
+            "occurrence": 1,
+            "t_abs": 49.802,
+            "t_local": 4.799
+          },
+          "stayed": {
+            "word": "stayed",
+            "segment_id": "seg-017",
+            "sentence": 17,
+            "occurrence": 1,
+            "t_abs": 52.685,
+            "t_local": 7.682
+          },
+          "grandmother": {
+            "word": "grandmother",
+            "segment_id": "seg-017",
+            "sentence": 17,
+            "occurrence": 1,
+            "t_abs": 53.935,
+            "t_local": 8.932
+          }
+        },
+        "beats": [
+          {
+            "n": 18,
+            "verb": "point_at",
+            "actor": "supporting_cast",
+            "target": "mother",
+            "trigger": "clergyman",
+            "t_abs": 47.724,
+            "desc": "mother stands with short-haired clergyman in white collar; little Isaac apart"
+          },
+          {
+            "n": 19,
+            "verb": "exit_shadow",
+            "actor": "supporting_cast",
+            "target": "mother",
+            "trigger": "moved",
+            "t_abs": 49.802,
+            "desc": "mother + clergyman walk away right with bag; Isaac reaches after them"
+          },
+          {
+            "n": 20,
+            "verb": "give_take",
+            "actor": "supporting_cast",
+            "target": "mother",
+            "trigger": "grandmother",
+            "t_abs": 53.935,
+            "desc": "grandmother with silver bun takes Isaac's hand; farmhouse door closes"
+          }
+        ],
+        "layout": {
+          "characters": [
+            {
+              "id": "clergyman",
+              "x": 1420,
+              "feet_y": 968,
+              "h": 660,
+              "collar_top_y": 585.2
+            },
+            {
+              "id": "kid_isaac",
+              "x": 760,
+              "feet_y": 968,
+              "h": 560,
+              "head_box": {
+                "x_min": 654,
+                "x_max": 866,
+                "y_min": 425,
+                "y_max": 638
+              },
+              "shoulder_anchor": [
+                676,
+                666
+              ]
+            }
+          ],
+          "hands": [
+            {
+              "actor": "grandmother",
+              "target": "kid_isaac",
+              "endpoint": [
+                676,
+                666
+              ],
+              "layer": "behind_head",
+              "clearance_px": 24
+            }
+          ]
+        }
+      },
+      "sfx": [
+        {
+          "at": 4.799,
+          "name": "door_open",
+          "gain": -10,
+          "trigger": "moved",
+          "offset": 0
+        },
+        {
+          "at": 5.049,
+          "name": "footsteps",
+          "gain": -11,
+          "trigger": "moved",
+          "offset": 0.25
+        },
+        {
+          "at": 7.682,
+          "name": "door_open",
+          "gain": -12,
+          "trigger": "stayed",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "segment_ids": [
+        "seg-018",
+        "seg-019"
+      ],
+      "sentences": [
+        18,
+        19
+      ],
+      "start": 55.086,
+      "end": 59.951,
+      "line": "Imagine that. Your mother chooses a new life, and you are not in it.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "kid_isaac",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "kid_isaac",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "tear",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "mother_silhouette_doorway",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "imagine": {
+            "word": "Imagine",
+            "segment_id": "seg-018",
+            "sentence": 18,
+            "occurrence": 1,
+            "t_abs": 55.266,
+            "t_local": 0.18
+          },
+          "mother": {
+            "word": "mother",
+            "segment_id": "seg-019",
+            "sentence": 19,
+            "occurrence": 1,
+            "t_abs": 56.908,
+            "t_local": 1.822
+          },
+          "chooses": {
+            "word": "chooses",
+            "segment_id": "seg-019",
+            "sentence": 19,
+            "occurrence": 1,
+            "t_abs": 57.183,
+            "t_local": 2.097
+          },
+          "not": {
+            "word": "not",
+            "segment_id": "seg-019",
+            "sentence": 19,
+            "occurrence": 1,
+            "t_abs": 58.845,
+            "t_local": 3.759
+          }
+        },
+        "beats": [
+          {
+            "n": 21,
+            "verb": "react_cry",
+            "actor": "newton",
+            "target": "kid_isaac_close",
+            "trigger": "imagine",
+            "t_abs": 55.266,
+            "desc": "close on kid Isaac; a tear rolls down his cheek, mother's silhouette in doorway behind"
+          }
+        ],
+        "layout": {}
+      },
+      "sfx": [
+        {
+          "at": 0.18,
+          "name": "sting_low",
+          "gain": -13,
+          "trigger": "imagine",
+          "offset": 0
+        },
+        {
+          "at": 1.822,
+          "name": "splash",
+          "gain": -16,
+          "trigger": "mother",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "segment_ids": [
+        "seg-020",
+        "seg-021",
+        "seg-022",
+        "seg-023"
+      ],
+      "sentences": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "start": 59.951,
+      "end": 70.742,
+      "line": "The left-behind child grew up quiet, watchful, and almost impossible to fool. He kept lists. He kept grudges. And he developed one habit that would change science forever.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "wood_room",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "wood_room",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "desk",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "chair",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "notebook",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "pencil",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "lists_page",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "grudges_page",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "magnifier",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "tick",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "kid_isaac",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "bookshelf",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "candle",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "quiet": {
+            "word": "quiet",
+            "segment_id": "seg-020",
+            "sentence": 20,
+            "occurrence": 1,
+            "t_abs": 61.626,
+            "t_local": 1.675
+          },
+          "watchful": {
+            "word": "watchful",
+            "segment_id": "seg-020",
+            "sentence": 20,
+            "occurrence": 1,
+            "t_abs": 62.163,
+            "t_local": 2.212
+          },
+          "fool": {
+            "word": "fool",
+            "segment_id": "seg-020",
+            "sentence": 20,
+            "occurrence": 1,
+            "t_abs": 64.026,
+            "t_local": 4.075
+          },
+          "lists": {
+            "word": "lists",
+            "segment_id": "seg-021",
+            "sentence": 21,
+            "occurrence": 1,
+            "t_abs": 65.242,
+            "t_local": 5.291
+          },
+          "grudges": {
+            "word": "grudges",
+            "segment_id": "seg-022",
+            "sentence": 22,
+            "occurrence": 1,
+            "t_abs": 66.566,
+            "t_local": 6.615
+          },
+          "habit": {
+            "word": "habit",
+            "segment_id": "seg-023",
+            "sentence": 23,
+            "occurrence": 1,
+            "t_abs": 68.356,
+            "t_local": 8.405
+          },
+          "forever": {
+            "word": "forever",
+            "segment_id": "seg-023",
+            "sentence": 23,
+            "occurrence": 1,
+            "t_abs": 69.743,
+            "t_local": 9.792
+          }
+        },
+        "beats": [
+          {
+            "n": 22,
+            "verb": "write_stroke",
+            "actor": "newton",
+            "target": "wood_room",
+            "trigger": "lists",
+            "t_abs": 65.242,
+            "desc": "he writes a list in the notebook, pencil moving, lines appear"
+          },
+          {
+            "n": 23,
+            "verb": "write_stroke",
+            "actor": "newton",
+            "target": "wood_room",
+            "trigger": "grudges",
+            "t_abs": 66.566,
+            "desc": "page turns: grudge names with red crosses appear as he writes"
+          },
+          {
+            "n": 24,
+            "verb": "diagram_draw",
+            "actor": "newton",
+            "target": "wood_room",
+            "trigger": "habit",
+            "t_abs": 68.356,
+            "desc": "magnifying glass + big tick over the notebook"
+          }
+        ],
+        "layout": {
+          "text_boxes": [
+            {
+              "id": "GRUDGES",
+              "x_min": 1045,
+              "x_max": 1215,
+              "y_min": 690,
+              "y_max": 728
+            }
+          ],
+          "props": [
+            {
+              "asset_id": "magnifier",
+              "center": [
+                960,
+                818
+              ],
+              "r": 72,
+              "clearance_px": 18
+            }
+          ]
+        }
+      },
+      "sfx": [
+        {
+          "at": 5.291,
+          "name": "page_turn",
+          "gain": -10,
+          "trigger": "lists",
+          "offset": 0
+        },
+        {
+          "at": 5.591,
+          "name": "tick",
+          "gain": -13,
+          "trigger": "lists",
+          "offset": 0.3
+        },
+        {
+          "at": 5.841,
+          "name": "tick",
+          "gain": -13,
+          "trigger": "lists",
+          "offset": 0.55
+        },
+        {
+          "at": 6.615,
+          "name": "page_turn",
+          "gain": -10,
+          "trigger": "grudges",
+          "offset": 0
+        },
+        {
+          "at": 8.405,
+          "name": "ting_idea",
+          "gain": -9,
+          "trigger": "habit",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "segment_ids": [
+        "seg-024",
+        "seg-025"
+      ],
+      "sentences": [
+        24,
+        25
+      ],
+      "start": 70.742,
+      "end": 74.792,
+      "line": "Trust no one. Check everything yourself.",
+      "scene_module": "scenes/shots/v2.js",
+      "template": null,
+      "in": {
+        "type": "cut",
+        "dur": 0.35
+      },
+      "args": {
+        "background": "kid_isaac",
+        "cast": [],
+        "props": [
+          {
+            "asset_id": "kid_isaac",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "desk",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "notebook",
+            "anchor": "bottom-center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "label_trust_no_one",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "label_check_everything",
+            "anchor": "center",
+            "state": "visible"
+          },
+          {
+            "asset_id": "tick",
+            "anchor": "bottom-center",
+            "state": "visible"
+          }
+        ],
+        "triggers": {
+          "trust": {
+            "word": "Trust",
+            "segment_id": "seg-024",
+            "sentence": 24,
+            "occurrence": 1,
+            "t_abs": 70.922,
+            "t_local": 0.18
+          },
+          "check": {
+            "word": "Check",
+            "segment_id": "seg-025",
+            "sentence": 25,
+            "occurrence": 1,
+            "t_abs": 72.535,
+            "t_local": 1.793
+          },
+          "yourself": {
+            "word": "yourself",
+            "segment_id": "seg-025",
+            "sentence": 25,
+            "occurrence": 1,
+            "t_abs": 73.162,
+            "t_local": 2.42
+          }
+        },
+        "beats": [
+          {
+            "n": 25,
+            "verb": "point_at",
+            "actor": "newton",
+            "target": "kid_isaac",
+            "trigger": "trust",
+            "t_abs": 70.922,
+            "desc": "kid points at camera; TRUST NO ONE label"
+          },
+          {
+            "n": 26,
+            "verb": "label_pop",
+            "actor": "newton",
+            "target": "kid_isaac",
+            "trigger": "check",
+            "t_abs": 72.535,
+            "desc": "CHECK EVERYTHING label; he ticks the notebook and nods"
+          }
+        ],
+        "layout": {
+          "characters": [
+            {
+              "id": "kid_isaac",
+              "x": 960,
+              "feet_y": 968,
+              "h": 855,
+              "head_top_y": 139
+            }
+          ],
+          "labels": [
+            {
+              "id": "CHECK EVERYTHING",
+              "x": 960,
+              "y": 248,
+              "size": 80,
+              "bottom_y": 115,
+              "head_top_y": 139,
+              "clearance_px": 24
+            }
+          ]
+        }
+      },
+      "sfx": [
+        {
+          "at": 0.18,
+          "name": "impact_light",
+          "gain": -7,
+          "trigger": "trust",
+          "offset": 0
+        },
+        {
+          "at": 1.793,
+          "name": "impact_light",
+          "gain": -7,
+          "trigger": "check",
+          "offset": 0
+        },
+        {
+          "at": 2.42,
+          "name": "ding_soft",
+          "gain": -9,
+          "trigger": "yourself",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

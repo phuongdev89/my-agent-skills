@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080"/>
+    <asset id="a1" name="s01" src="shots/s01_base.mp4" start="0s" duration="7.705s" hasVideo="1" format="r1"/>
+    <asset id="a2" name="s02" src="shots/s02_base.mp4" start="0s" duration="5.961s" hasVideo="1" format="r1"/>
+    <asset id="a3" name="s03" src="shots/s03_bg.mp4" start="0s" duration="7.126s" hasVideo="1" format="r1"/>
+    <asset id="a4" name="s04" src="shots/s04_bg.mp4" start="0s" duration="9.482s" hasVideo="1" format="r1"/>
+    <asset id="a10" name="voice" src="audio/voice.wav" start="0s" duration="30.274s" hasAudio="1"/>
+    <asset id="a11" name="bgm" src="audio/bgm.wav" start="0s" duration="30.274s" hasAudio="1"/>
+    <asset id="a12" name="sfx" src="audio/sfx.wav" start="0s" duration="30.274s" hasAudio="1"/>
+  </resources>
+  <library><event name="Lincoln test 30s"><project name="lincoln-test-30s-editable">
+    <sequence format="r1" duration="30.274s" tcStart="0s" tcFormat="NDF">
+      <spine>
+        <asset-clip ref="a1" offset="0.000s" name="s01 story_action" start="0s" duration="7.705s"/>
+        <asset-clip ref="a2" offset="7.705s" name="s02 story_action" start="0s" duration="5.961s"/>
+        <asset-clip ref="a3" offset="13.666s" name="s03 dialogue_scene" start="0s" duration="7.126s"/>
+        <asset-clip ref="a4" offset="20.792s" name="s04 multi_node_board" start="0s" duration="9.482s"/>
+      </spine>
+    </sequence>
+  </project></event></library>
+</fcpxml>

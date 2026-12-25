@@ -1,0 +1,158 @@
+{
+  "pass": true,
+  "file": "newton-sample-74s-v2-1080p.mp4",
+  "duration_s": 74.792,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "fps": "24/1",
+    "bitrate_mbps": 6.46
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate_kbps": 190.3
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "lra_lu": 2.3,
+    "true_peak_dbtp": -3.3
+  },
+  "pixel_diff": {
+    "sample_fps": 12,
+    "frame_size": "480x270",
+    "frames_compared": 897,
+    "mean_abs_diff_avg": 3.206,
+    "mean_abs_diff_min": 0.138,
+    "changed_pixels_pct_avg": 6.52,
+    "near_static_threshold_mean_abs_diff": 0.5,
+    "near_static_frames_pct": 0.78,
+    "longest_near_static_s": 0.33,
+    "longest_near_static_ends_at_s": 37.08
+  },
+  "silence_final": [
+    [
+      0.0,
+      0.386
+    ],
+    [
+      20.318,
+      20.77
+    ],
+    [
+      71.745,
+      72.539
+    ]
+  ],
+  "silence_voice_stem": [
+    [
+      0.0,
+      0.38
+    ],
+    [
+      2.447,
+      2.957
+    ],
+    [
+      3.509,
+      4.334
+    ],
+    [
+      6.509,
+      6.969
+    ],
+    [
+      11.254,
+      11.718
+    ],
+    [
+      15.802,
+      16.262
+    ],
+    [
+      17.609,
+      18.019
+    ],
+    [
+      20.101,
+      20.761
+    ],
+    [
+      25.437,
+      25.897
+    ],
+    [
+      27.115,
+      27.525
+    ],
+    [
+      29.653,
+      30.313
+    ],
+    [
+      36.322,
+      36.882
+    ],
+    [
+      41.287,
+      41.75
+    ],
+    [
+      43.566,
+      43.976
+    ],
+    [
+      44.403,
+      45.213
+    ],
+    [
+      49.28,
+      49.69
+    ],
+    [
+      52.014,
+      52.406
+    ],
+    [
+      54.636,
+      55.296
+    ],
+    [
+      56.023,
+      56.833
+    ],
+    [
+      59.551,
+      60.161
+    ],
+    [
+      64.471,
+      64.881
+    ],
+    [
+      65.816,
+      66.206
+    ],
+    [
+      67.141,
+      67.531
+    ],
+    [
+      70.242,
+      70.952
+    ],
+    [
+      71.755,
+      72.565
+    ],
+    [
+      73.812,
+      74.792
+    ]
+  ],
+  "contact_sheet": "contact-sheet-qa-final.jpg",
+  "warnings": [],
+  "errors": []
+}

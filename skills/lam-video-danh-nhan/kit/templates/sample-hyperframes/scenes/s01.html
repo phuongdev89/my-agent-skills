@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>s01 - story_action: hero walks the stage, no board cards</title>
+<style>
+@font-face{font-family:BundleSans;src:url("assets/fonts/DejaVuSans-Bold.ttf")}
+*{box-sizing:border-box}
+#root{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;font-family:BundleSans,Arial,sans-serif}
+svg.connectors{position:absolute;inset:0;width:1920px;height:1080px;z-index:1}
+svg.connectors polyline{fill:none;stroke:#8a3324;stroke-width:6;opacity:.72}
+svg.connectors circle{fill:#c93b32}
+.node{position:absolute;margin:0;filter:drop-shadow(0 14px 18px rgba(43,30,20,.35))}
+.archival,.map{background:#fdf6e0;border:6px solid #392a21;padding:14px 14px 76px}
+.archival img,.map img{width:100%;height:100%;display:block}
+.archival figcaption,.map figcaption{position:absolute;left:14px;right:14px;bottom:8px;color:#2b2118;font-size:30px;line-height:1.05;text-align:center}
+.archival figcaption small,.map figcaption small{display:block;color:#6b5844;font-size:20px;margin-top:4px}
+.note,.label{display:flex;align-items:center;justify-content:center;text-align:center;border:5px solid #392a21;padding:34px 18px 18px;font-size:52px;line-height:1.05}
+.note{background:#fff3cf;color:#2b2118}
+.label{background:#26324d;color:#fff;font-size:42px}
+.pin{position:absolute;left:50%;top:-14px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#c93b32;border:4px solid #7d1f18;z-index:5;pointer-events:none}
+video.character-alpha{position:absolute;object-fit:contain;pointer-events:none}
+.dialogue-card{position:absolute;background:#fdf6e0;border:5px solid #392a21;padding:12px;text-align:center}
+.dialogue-card img{width:100%;display:block}
+.dialogue-card figcaption{color:#2b2118;font-size:28px;line-height:1.1;margin-top:6px}
+</style></head><body>
+<div id="root" data-composition-id="scene-s01" data-mode="story_action" data-start="0" data-duration="10" data-width="1920" data-height="1080">
+<video id="s01-character-hero" class="clip character-alpha" data-node-id="character-hero" data-kind="character" src="shots/s01_character.webm" data-start="0" data-duration="10" data-track-index="2" data-focus-at="0.4" data-fade-in="0" style="left:6.000%;top:14.000%;width:34.000%;height:82.000%;z-index:3" muted playsinline loop></video><div class="clip node label" id="s01-year" data-node-id="year" data-kind="label" data-start="0" data-duration="10" data-track-index="1" data-focus-at="1.2" data-fade-in="0.65" style="left:58.000%;top:8.000%;width:34.000%;height:14.000%;z-index:2"><span>KENTUCKY - 1809</span></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = window.gsap ? gsap.timeline({paused: true}) : {fromTo() { return this; }};
+document.querySelectorAll('[data-fade-in]').forEach(el => {
+  const fadeIn = parseFloat(el.dataset.fadeIn || 0);
+  tl.fromTo(el, {opacity: 0, y: 24, scale: 0.97},
+            {opacity: 1, y: 0, scale: 1, duration: 0.55, ease: 'power2.out'}, fadeIn);
+});
+window.__timelines['scene-s01'] = tl;
+</script>
+</body></html>

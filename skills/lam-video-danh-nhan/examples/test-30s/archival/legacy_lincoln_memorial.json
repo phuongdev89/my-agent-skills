@@ -1,0 +1,22 @@
+{
+ "file": "legacy_lincoln_memorial.jpg",
+ "title": "Aerial view of the Lincoln Memorial, east side, Washington, D.C.",
+ "creator": "Carol M. Highsmith; derivative edit by upstate NYer",
+ "date": "2010-05-16",
+ "source": "Carol M. Highsmith Archive / Library of Congress, via Wikimedia Commons",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lincoln_Memorial_-_east_side_EDIT.jpeg",
+ "rights": "Public domain (Highsmith donated work to public domain; Commons license: Public domain)",
+ "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "credit_line": "Carol M. Highsmith, Lincoln Memorial, Washington, D.C., 2010. Library of Congress / Wikimedia Commons.",
+ "crop": "Aerial roof-heavy view; crop lower two-thirds for facade/steps, or keep wide aerial establishing.",
+ "focal_point": {
+  "x": 0.55,
+  "y": 0.5
+ },
+ "notes": "Modern colour photo, east front with Reflecting Pool side. Vision-checked, no watermark.",
+ "sha256": "b444a98d42a915f09617f50194dcaeb7f7fbd3136b031df9b694c3d4813b1604",
+ "width": 3222,
+ "height": 2158,
+ "bytes": 4355706,
+ "sha256_verified_in_bundle": true
+}

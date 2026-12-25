@@ -1,0 +1,1163 @@
+{
+  "schema_version": "2.0",
+  "episode_id": "newton-apple-opening-74s",
+  "scope": "Golden-example excerpt only: the real first 25 sentences / 74.79s opening. It is not the full Newton episode and invents no later segments.",
+  "language": "en",
+  "format": "long_16_9_excerpt",
+  "title_candidates": [
+    "The Apple Never Fell on Newton's Head",
+    "IT NEVER HIT HIM!",
+    "Trust No One: The Left-Behind Genius"
+  ],
+  "era_pack": {
+    "primary": "england_17c",
+    "secondary": [
+      "garden",
+      "winter_farmhouse",
+      "wood_room"
+    ]
+  },
+  "cast": [
+    {
+      "id": "newton",
+      "identity": "Isaac Newton; warm skin, big eyes, centre-parted waves, purple robe, white cravat",
+      "palette": [
+        "#5b3a6e",
+        "#7a4a2b",
+        "#ffd9b3"
+      ],
+      "markers": [
+        "centre-parted waves",
+        "purple robe",
+        "white cravat",
+        "gold buttons"
+      ],
+      "age_states": [
+        {
+          "id": "kid",
+          "preset": "kidHero",
+          "age": "3-10"
+        },
+        {
+          "id": "young",
+          "preset": "newtonYoung",
+          "age": "22-40"
+        },
+        {
+          "id": "old",
+          "preset": "newtonOld",
+          "age": "80s"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "identity": "Hannah Newton; teal dress, brown waves",
+      "palette": [
+        "#2e6e6a"
+      ],
+      "markers": [
+        "teal dress"
+      ],
+      "age_states": [
+        {
+          "id": "adult",
+          "preset": "lady"
+        }
+      ]
+    },
+    {
+      "id": "grandmother",
+      "identity": "Silver bun, mauve-grey dress, red scarf",
+      "palette": [
+        "#6e5a7a",
+        "#d7dde2",
+        "#a33b3b"
+      ],
+      "markers": [
+        "silver bun",
+        "red scarf"
+      ],
+      "age_states": [
+        {
+          "id": "elder",
+          "preset": "grandmother"
+        }
+      ]
+    },
+    {
+      "id": "clergyman",
+      "identity": "Barnabas Smith figure; short dark hair, black robe, white clerical collar below chin",
+      "palette": [
+        "#26242a",
+        "#ffffff"
+      ],
+      "markers": [
+        "short hair",
+        "white collar tabs"
+      ],
+      "age_states": [
+        {
+          "id": "adult",
+          "preset": "clergyman"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "identity": "Farmer father; bowl hair, short beard, green tunic",
+      "palette": [
+        "#5d7f3a"
+      ],
+      "markers": [
+        "straw hat",
+        "X signature"
+      ],
+      "age_states": [
+        {
+          "id": "adult",
+          "preset": "peasant"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "britannica_newton": {
+      "title": "Encyclopaedia Britannica — Isaac Newton",
+      "url": "https://www.britannica.com/biography/Isaac-Newton"
+    },
+    "history_apple": {
+      "title": "History.com — Did an Apple Really Fall on Isaac Newton's Head?",
+      "url": "https://www.history.com/articles/did-an-apple-really-fall-on-isaac-newtons-head"
+    },
+    "stukeley_1752": {
+      "title": "William Stukeley, Memoirs of Sir Isaac Newton's Life (1752)",
+      "url": "https://royalsociety.org/"
+    },
+    "national_trust_woolsthorpe": {
+      "title": "National Trust — Woolsthorpe Manor",
+      "url": "https://www.nationaltrust.org.uk/visit/nottinghamshire/woolsthorpe-manor"
+    }
+  },
+  "segments": [
+    {
+      "id": "seg-001",
+      "chapter": "hook",
+      "text": "The apple never fell on Newton's head.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 400,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "apple",
+          "asset_id": "apple",
+          "required": true,
+          "action": "falls beside the head, never on it",
+          "forbidden_substitutes": [
+            "apple_on_head"
+          ]
+        },
+        {
+          "noun": "tree",
+          "asset_id": "apple_tree",
+          "required": true,
+          "action": "branch releases the apple",
+          "forbidden_substitutes": [
+            "generic_tree"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "drop_gravity",
+          "trigger_word": "fell",
+          "occurrence": 1
+        },
+        {
+          "verb": "reveal_pop",
+          "trigger_word": "never",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-002",
+      "chapter": "hook",
+      "text": "No bonk.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 700,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "bonk",
+          "asset_id": "ban_sign",
+          "required": true,
+          "action": "ban sign and NO BONK label pop on the word",
+          "forbidden_substitutes": [
+            "impact_on_head"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "label_pop",
+          "trigger_word": "bonk",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-003",
+      "chapter": "hook",
+      "text": "No sudden flash of genius under a tree.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 350,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "genius",
+          "asset_id": "genius_spark_crossed",
+          "required": true,
+          "action": "spark appears already crossed out",
+          "forbidden_substitutes": [
+            "lightbulb"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "reveal_pop",
+          "trigger_word": "flash",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-004",
+      "chapter": "hook",
+      "text": "Newton told the apple story himself, in his eighties, over tea in a garden.",
+      "fact_tier": "anecdote",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 350,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "tea",
+          "asset_id": "tea_table",
+          "required": true,
+          "action": "old Newton lifts a cup from the table",
+          "forbidden_substitutes": [
+            "lantern",
+            "gold_block"
+          ]
+        },
+        {
+          "noun": "garden",
+          "asset_id": "garden",
+          "required": true,
+          "action": "garden setting",
+          "forbidden_substitutes": [
+            "castle"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "enter_walk",
+          "trigger_word": "told",
+          "occurrence": 1
+        },
+        {
+          "verb": "hold_prop",
+          "trigger_word": "tea",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-005",
+      "chapter": "hook",
+      "text": "He said he watched an apple fall, and wondered why it always falls straight down.",
+      "fact_tier": "anecdote",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 350,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "apple",
+          "asset_id": "apple",
+          "required": true,
+          "action": "falls straight down with gravity",
+          "forbidden_substitutes": [
+            "floating_apple"
+          ]
+        },
+        {
+          "noun": "tree",
+          "asset_id": "apple_tree",
+          "required": true,
+          "action": "apple detaches from branch",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "drop_gravity",
+          "trigger_word": "fall",
+          "occurrence": 1
+        },
+        {
+          "verb": "diagram_draw",
+          "trigger_word": "straight",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-006",
+      "chapter": "hook",
+      "text": "That question sounds simple.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 300,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "question",
+          "asset_id": "question_mark",
+          "required": true,
+          "action": "small question mark shrinks",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "react_shock",
+          "trigger_word": "simple",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-007",
+      "chapter": "hook",
+      "text": "Answering it took him about twenty years.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "history_apple",
+        "stukeley_1752"
+      ],
+      "pause_after_ms": 550,
+      "music": {
+        "mood": "suspense",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "twenty years",
+          "asset_id": "calendar",
+          "required": true,
+          "action": "calendar pages flip through seasons",
+          "forbidden_substitutes": [
+            "clock_only"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "time_pass_fade",
+          "trigger_word": "twenty",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-008",
+      "chapter": "left-behind-child",
+      "text": "And to understand why, we have to go back to a small farm, and a child nobody wanted.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 350,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "farm",
+          "asset_id": "winter_farmhouse",
+          "required": true,
+          "action": "small winter farm revealed",
+          "forbidden_substitutes": [
+            "castle",
+            "mansion"
+          ]
+        },
+        {
+          "noun": "child",
+          "asset_id": "kid_isaac",
+          "required": false,
+          "action": "left-behind child is implied by the farmhouse door",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "reveal_pop",
+          "trigger_word": "farm",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-009",
+      "chapter": "left-behind-child",
+      "text": "Woolsthorpe, England.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 300,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "Woolsthorpe",
+          "asset_id": "sign_woolsthorpe",
+          "required": true,
+          "action": "place sign pops on the word",
+          "forbidden_substitutes": [
+            "generic_sign"
+          ]
+        }
+      ],
+      "pronunciation_watch": [
+        {
+          "word": "Woolsthorpe",
+          "ipa": "ˈwʊl.sthɔːp",
+          "tts_text": "Woolsthorpe",
+          "accept_asr": [
+            "Woolsthorpe",
+            "Wulsthorpe",
+            "Woolsthorp"
+          ]
+        }
+      ],
+      "beat_hints": [
+        {
+          "verb": "label_pop",
+          "trigger_word": "Woolsthorpe",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-010",
+      "chapter": "left-behind-child",
+      "text": "Christmas Day, 1642.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 550,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "Christmas Day 1642",
+          "asset_id": "christmas_wreath",
+          "required": true,
+          "action": "wreath glows; date sign appears",
+          "forbidden_substitutes": [
+            "christmas_tree_modern"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "reveal_pop",
+          "trigger_word": "Christmas",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-011",
+      "chapter": "left-behind-child",
+      "text": "Isaac Newton was born so early, and so small, that his mother later said he could have fit inside a quart pot.",
+      "fact_tier": "anecdote",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 450,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "baby",
+          "asset_id": "swaddled_baby",
+          "required": true,
+          "action": "mother rocks the tiny swaddled newborn",
+          "forbidden_substitutes": [
+            "shrunk_boy"
+          ]
+        },
+        {
+          "noun": "quart pot",
+          "asset_id": "quart_pot",
+          "required": true,
+          "action": "dashed baby outline fits inside the metal pot",
+          "forbidden_substitutes": [
+            "basket",
+            "bucket"
+          ]
+        }
+      ],
+      "pronunciation_watch": [
+        {
+          "word": "quart",
+          "ipa": "kwɔːt",
+          "tts_text": "quart",
+          "accept_asr": [
+            "quart",
+            "court"
+          ]
+        }
+      ],
+      "beat_hints": [
+        {
+          "verb": "hold_prop",
+          "trigger_word": "born",
+          "occurrence": 1
+        },
+        {
+          "verb": "diagram_draw",
+          "trigger_word": "quart",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-012",
+      "chapter": "left-behind-child",
+      "text": "His father, a farmer who could not sign his own name, had died three months before.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 350,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "father",
+          "asset_id": "father_farmer",
+          "required": true,
+          "action": "farmer father signs with an X, then fades",
+          "forbidden_substitutes": [
+            "scholar",
+            "king"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "time_pass_fade",
+          "trigger_word": "died",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-013",
+      "chapter": "left-behind-child",
+      "text": "Nobody expected the baby to live.",
+      "fact_tier": "anecdote",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 300,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "baby",
+          "asset_id": "swaddled_baby",
+          "required": true,
+          "action": "weak baby in cradle; adults shake heads",
+          "forbidden_substitutes": []
+        },
+        {
+          "noun": "cradle",
+          "asset_id": "cradle",
+          "required": true,
+          "action": "cradle rocks weakly",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "react_shock",
+          "trigger_word": "Nobody",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-014",
+      "chapter": "left-behind-child",
+      "text": "He did.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 700,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "did",
+          "asset_id": "label_he_lived",
+          "required": true,
+          "action": "baby kicks/cries and HE LIVED pops exactly on did",
+          "forbidden_substitutes": [
+            "label_on_lived"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "react_cry",
+          "trigger_word": "did",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-015",
+      "chapter": "left-behind-child",
+      "text": "At three years old, his mother remarried a wealthy clergyman from the next village.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 300,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "clergyman",
+          "asset_id": "clergyman",
+          "required": true,
+          "action": "short hair, black robe, white collar below chin",
+          "forbidden_substitutes": [
+            "long_hair_scholar"
+          ]
+        },
+        {
+          "noun": "mother",
+          "asset_id": "mother",
+          "required": true,
+          "action": "mother stands with clergyman",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [
+        {
+          "word": "clergyman",
+          "ipa": "ˈklɜː.dʒi.mən",
+          "tts_text": "clergyman",
+          "accept_asr": [
+            "clergyman",
+            "clergy man"
+          ]
+        }
+      ],
+      "beat_hints": [
+        {
+          "verb": "point_at",
+          "trigger_word": "clergyman",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-016",
+      "chapter": "left-behind-child",
+      "text": "She moved away to her new husband's house.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 280,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "house",
+          "asset_id": "farmhouse_door",
+          "required": true,
+          "action": "mother and clergyman leave with a bag",
+          "forbidden_substitutes": [
+            "castle_door"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "exit_shadow",
+          "trigger_word": "moved",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-017",
+      "chapter": "left-behind-child",
+      "text": "Isaac stayed behind, with his grandmother.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 550,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "grandmother",
+          "asset_id": "grandmother",
+          "required": true,
+          "action": "silver-bun grandmother takes Isaac by the shoulder/hand",
+          "forbidden_substitutes": [
+            "young_woman"
+          ]
+        },
+        {
+          "noun": "Isaac",
+          "asset_id": "kid_isaac",
+          "required": true,
+          "action": "child stays behind",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "give_take",
+          "trigger_word": "grandmother",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-018",
+      "chapter": "left-behind-child",
+      "text": "Imagine that.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 700,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "imagine",
+          "asset_id": "kid_isaac",
+          "required": true,
+          "action": "close face; tear rolls down cheek",
+          "forbidden_substitutes": [
+            "static_tear_sticker"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "react_cry",
+          "trigger_word": "Imagine",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-019",
+      "chapter": "left-behind-child",
+      "text": "Your mother chooses a new life, and you are not in it.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 500,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "mother",
+          "asset_id": "mother_silhouette_doorway",
+          "required": true,
+          "action": "mother silhouette leaves through doorway; door closes",
+          "forbidden_substitutes": []
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "exit_shadow",
+          "trigger_word": "chooses",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-020",
+      "chapter": "left-behind-child",
+      "text": "The left-behind child grew up quiet, watchful, and almost impossible to fool.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 300,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "child",
+          "asset_id": "kid_isaac",
+          "required": true,
+          "action": "watchful child scans the room",
+          "forbidden_substitutes": [
+            "mascot_bounce"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "point_at",
+          "trigger_word": "watchful",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-021",
+      "chapter": "left-behind-child",
+      "text": "He kept lists.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 280,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "lists",
+          "asset_id": "lists_page",
+          "required": true,
+          "action": "hand writes list lines in notebook",
+          "forbidden_substitutes": [
+            "printed_text_block"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "write_stroke",
+          "trigger_word": "lists",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-022",
+      "chapter": "left-behind-child",
+      "text": "He kept grudges.",
+      "fact_tier": "certain",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 280,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "grudges",
+          "asset_id": "grudges_page",
+          "required": true,
+          "action": "page turns; red crosses appear",
+          "forbidden_substitutes": [
+            "lists_page_only"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "write_stroke",
+          "trigger_word": "grudges",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-023",
+      "chapter": "left-behind-child",
+      "text": "And he developed one habit that would change science forever.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 600,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "habit",
+          "asset_id": "magnifier",
+          "required": true,
+          "action": "magnifier sweeps notebook without covering GRUDGES",
+          "forbidden_substitutes": [
+            "magnifier_over_text"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "diagram_draw",
+          "trigger_word": "habit",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-024",
+      "chapter": "left-behind-child",
+      "text": "Trust no one.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 700,
+      "music": {
+        "mood": "somber",
+        "drop_after": true
+      },
+      "visual_requirements": [
+        {
+          "noun": "trust",
+          "asset_id": "label_trust_no_one",
+          "required": true,
+          "action": "label pops; music drops",
+          "forbidden_substitutes": [
+            "label_before_word"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "point_at",
+          "trigger_word": "Trust",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "seg-025",
+      "chapter": "left-behind-child",
+      "text": "Check everything yourself.",
+      "fact_tier": "interpretation",
+      "source_refs": [
+        "britannica_newton",
+        "national_trust_woolsthorpe"
+      ],
+      "pause_after_ms": 0,
+      "music": {
+        "mood": "somber",
+        "drop_after": false
+      },
+      "visual_requirements": [
+        {
+          "noun": "check",
+          "asset_id": "label_check_everything",
+          "required": true,
+          "action": "label sits in top_label_zone; tick drawn",
+          "forbidden_substitutes": [
+            "label_on_hair"
+          ]
+        }
+      ],
+      "pronunciation_watch": [],
+      "beat_hints": [
+        {
+          "verb": "label_pop",
+          "trigger_word": "Check",
+          "occurrence": 1
+        }
+      ]
+    }
+  ],
+  "thumbnail_concepts": [
+    {
+      "id": "thumb-a",
+      "text": "IT NEVER HIT HIM!",
+      "layout": "young Newton right, apple + ban sign left",
+      "check_sizes_px": [
+        [
+          168,
+          94
+        ],
+        [
+          320,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "thumb-b",
+      "text": "20 YEARS LATER...",
+      "layout": "old Newton, apple and Moon linked by red arrow",
+      "check_sizes_px": [
+        [
+          168,
+          94
+        ],
+        [
+          320,
+          180
+        ]
+      ]
+    }
+  ],
+  "short_hooks": [
+    {
+      "id": "short-no-bonk",
+      "segment_range": [
+        "seg-001",
+        "seg-007"
+      ],
+      "hook": "The apple never hit him — and the answer took twenty years."
+    },
+    {
+      "id": "short-quart-pot",
+      "segment_range": [
+        "seg-008",
+        "seg-014"
+      ],
+      "hook": "He was so small he could fit in a quart pot. Nobody expected him to live."
+    },
+    {
+      "id": "short-trust-no-one",
+      "segment_range": [
+        "seg-015",
+        "seg-025"
+      ],
+      "hook": "His mother left. The habit he kept changed science."
+    }
+  ]
+}

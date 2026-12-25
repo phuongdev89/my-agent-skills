@@ -1,0 +1,75 @@
+{
+ "episode_id": "lincoln-test-30s-editable",
+ "voice": "en-GB-RyanNeural",
+ "rate": "+3%",
+ "duration_s": 30.274,
+ "words": 81,
+ "segments": [
+  {
+   "id": "seg-001",
+   "shot": "s01",
+   "text": "Abraham Lincoln was not born a statue.",
+   "start": 0.2,
+   "end": 2.424,
+   "file": "audio/voice/seg-001.wav"
+  },
+  {
+   "id": "seg-002",
+   "shot": "s01",
+   "text": "He walked Illinois roads, carrying borrowed books, teaching himself law, step by step.",
+   "start": 2.574,
+   "end": 7.625,
+   "file": "audio/voice/seg-002.wav"
+  },
+  {
+   "id": "seg-003",
+   "shot": "s02",
+   "text": "At a plain wooden desk, he sat and wrote slowly for years,",
+   "start": 7.775,
+   "end": 11.128,
+   "file": "audio/voice/seg-003.wav"
+  },
+  {
+   "id": "seg-004",
+   "shot": "s02",
+   "text": "choosing plain words people could remember.",
+   "start": 11.278,
+   "end": 13.586,
+   "file": "audio/voice/seg-004.wav"
+  },
+  {
+   "id": "seg-005",
+   "shot": "s03",
+   "text": "Frederick Douglass pressed him hard: freedom could not wait.",
+   "start": 13.736,
+   "end": 16.931,
+   "file": "audio/voice/seg-005.wav"
+  },
+  {
+   "id": "seg-006",
+   "shot": "s03",
+   "text": "Lincoln listened, argued back, then shook his hand in the White House.",
+   "start": 17.081,
+   "end": 20.713,
+   "file": "audio/voice/seg-006.wav"
+  },
+  {
+   "id": "seg-007",
+   "shot": "s04",
+   "text": "In eighteen sixty-three, emancipation changed the war and the map.",
+   "start": 20.863,
+   "end": 24.409,
+   "file": "audio/voice/seg-007.wav"
+  },
+  {
+   "id": "seg-008",
+   "shot": "s04",
+   "text": "The nation stayed one. His memorial still quietly watches over Washington today.",
+   "start": 24.559,
+   "end": 29.925,
+   "file": "audio/voice/seg-008.wav"
+  }
+ ],
+ "voice_hash": "0314f53fd38f6bb4eb681529e7f4dfdc92ff06c32a88b994a189837a5d7579b4",
+ "word_boundary_file": "docs/words.json"
+}

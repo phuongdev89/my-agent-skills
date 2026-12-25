@@ -1,0 +1,1830 @@
+{
+ "schema_version": 2,
+ "pack": "danhnhan",
+ "new_family_budget_per_episode": 12,
+ "assets": [
+  {
+   "id": "apple",
+   "family": "fruit",
+   "era_tags": [
+    "garden",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.04H",
+   "states_actions": [
+    "hang",
+    "fall",
+    "bounce",
+    "held"
+   ],
+   "source_module": "assets.js:drawApple/fallingApple",
+   "reuse_notes": "Hero apple must fall beside head when narration debunks bonk.",
+   "status": "existing"
+  },
+  {
+   "id": "apple_tree",
+   "family": "tree",
+   "era_tags": [
+    "garden",
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.55-0.8H",
+   "states_actions": [
+    "sway",
+    "release_apple"
+   ],
+   "source_module": "assets.js:appleTree",
+   "reuse_notes": "Branch slot can be skipped for hero apple.",
+   "status": "existing"
+  },
+  {
+   "id": "garden",
+   "family": "background",
+   "era_tags": [
+    "outdoor",
+    "day"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "full frame",
+   "states_actions": [
+    "grass_sway",
+    "leaves_fall"
+   ],
+   "source_module": "assets.js:gardenBg",
+   "reuse_notes": "Everyday garden, not fantasy.",
+   "status": "existing"
+  },
+  {
+   "id": "tea_table",
+   "family": "furniture",
+   "era_tags": [
+    "domestic",
+    "garden"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.24W",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "assets.js:teaTable",
+   "reuse_notes": "Use for tea narration; never substitute lantern/gold.",
+   "status": "existing"
+  },
+  {
+   "id": "teapot",
+   "family": "tea_set",
+   "era_tags": [
+    "domestic"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.11H",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "assets.js:teaTable",
+   "reuse_notes": "Blue pot with spout/handle/lid.",
+   "status": "existing"
+  },
+  {
+   "id": "teacup",
+   "family": "tea_set",
+   "era_tags": [
+    "domestic"
+   ],
+   "anchor": "grip",
+   "relative_size": "w=0.06W",
+   "states_actions": [
+    "held",
+    "lift",
+    "steam"
+   ],
+   "source_module": "assets.js:drawCup",
+   "reuse_notes": "Lift on trigger word tea.",
+   "status": "existing"
+  },
+  {
+   "id": "winter_farmhouse",
+   "family": "house",
+   "era_tags": [
+    "17c",
+    "winter",
+    "farm"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.5W",
+   "states_actions": [
+    "snow",
+    "door_open",
+    "wreath_glow"
+   ],
+   "source_module": "assets.js:farmhouse",
+   "reuse_notes": "Stone/thatch farmhouse; forbidden castle/mansion for small farm.",
+   "status": "existing"
+  },
+  {
+   "id": "snow",
+   "family": "weather",
+   "era_tags": [
+    "winter"
+   ],
+   "anchor": "center",
+   "relative_size": "full frame",
+   "states_actions": [
+    "fall"
+   ],
+   "source_module": "assets.js:snowfall",
+   "reuse_notes": "Continuous motion layer.",
+   "status": "existing"
+  },
+  {
+   "id": "bare_tree",
+   "family": "tree",
+   "era_tags": [
+    "winter"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.35H",
+   "states_actions": [
+    "sway"
+   ],
+   "source_module": "assets.js:bareTree",
+   "reuse_notes": "Winter orchard/field.",
+   "status": "existing"
+  },
+  {
+   "id": "christmas_wreath",
+   "family": "holiday",
+   "era_tags": [
+    "christmas",
+    "17c"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.07H",
+   "states_actions": [
+    "glow"
+   ],
+   "source_module": "assets.js:farmhouse wreath",
+   "reuse_notes": "On farmhouse door.",
+   "status": "existing"
+  },
+  {
+   "id": "swaddled_baby",
+   "family": "baby",
+   "era_tags": [
+    "newborn",
+    "domestic"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.16W",
+   "states_actions": [
+    "sleep",
+    "cry",
+    "kick",
+    "held"
+   ],
+   "source_module": "assets.js:babyBundle",
+   "reuse_notes": "Never shrink an adult/boy for newborn.",
+   "status": "existing"
+  },
+  {
+   "id": "cradle",
+   "family": "furniture",
+   "era_tags": [
+    "domestic",
+    "newborn"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.22W",
+   "states_actions": [
+    "rock"
+   ],
+   "source_module": "assets.js:cradle",
+   "reuse_notes": "Rock amplitude follows narration.",
+   "status": "existing"
+  },
+  {
+   "id": "quart_pot",
+   "family": "vessel",
+   "era_tags": [
+    "17c",
+    "domestic",
+    "measure"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.24H",
+   "states_actions": [
+    "pop",
+    "baby_outline_fits"
+   ],
+   "source_module": "assets.js:quartPot",
+   "reuse_notes": "Metal pot; forbidden basket/bucket.",
+   "status": "existing"
+  },
+  {
+   "id": "mother",
+   "family": "character",
+   "era_tags": [
+    "17c",
+    "family"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.58H",
+   "states_actions": [
+    "hold",
+    "walk",
+    "leave"
+   ],
+   "source_module": "chara.js:lady + spec palette",
+   "reuse_notes": "Teal dress in Newton example.",
+   "status": "existing"
+  },
+  {
+   "id": "grandmother",
+   "family": "character",
+   "era_tags": [
+    "elder",
+    "family"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.57H",
+   "states_actions": [
+    "enter_walk",
+    "give_take",
+    "react"
+   ],
+   "source_module": "chara.js:grandmother",
+   "reuse_notes": "Silver bun/red scarf; hand to shoulder_anchor behind head.",
+   "status": "existing"
+  },
+  {
+   "id": "clergyman",
+   "family": "character",
+   "era_tags": [
+    "17c",
+    "clergy"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.61H",
+   "states_actions": [
+    "point_at",
+    "exit_shadow"
+   ],
+   "source_module": "chara.js:clergyman + assets.js:clericalCollarTabs",
+   "reuse_notes": "Short hair/black robe; collar below chin.",
+   "status": "existing"
+  },
+  {
+   "id": "father_farmer",
+   "family": "character",
+   "era_tags": [
+    "17c",
+    "farmer"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.61H",
+   "states_actions": [
+    "sign_x",
+    "time_pass_fade"
+   ],
+   "source_module": "chara.js:peasant + spec palette",
+   "reuse_notes": "Straw hat/X signature.",
+   "status": "existing"
+  },
+  {
+   "id": "kid_isaac",
+   "family": "character",
+   "era_tags": [
+    "child",
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.52H",
+   "states_actions": [
+    "reach",
+    "write_stroke",
+    "react_cry"
+   ],
+   "source_module": "chara.js:kidHero",
+   "reuse_notes": "Identity preset; rename per episode cast.",
+   "status": "existing"
+  },
+  {
+   "id": "wood_room",
+   "family": "background",
+   "era_tags": [
+    "interior",
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "full frame",
+   "states_actions": [
+    "dust_motes"
+   ],
+   "source_module": "assets.js:woodRoom",
+   "reuse_notes": "Plank wall/floor, everyday interior.",
+   "status": "existing"
+  },
+  {
+   "id": "desk",
+   "family": "furniture",
+   "era_tags": [
+    "study",
+    "interior"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.66W",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "assets.js:deskAndNotebook",
+   "reuse_notes": "Foreground desk.",
+   "status": "existing"
+  },
+  {
+   "id": "notebook",
+   "family": "book",
+   "era_tags": [
+    "study"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.34W",
+   "states_actions": [
+    "page_turn",
+    "write_lines"
+   ],
+   "source_module": "assets.js:deskAndNotebook/notebookLines",
+   "reuse_notes": "Two-page notebook.",
+   "status": "existing"
+  },
+  {
+   "id": "lists_page",
+   "family": "book",
+   "era_tags": [
+    "study"
+   ],
+   "anchor": "center",
+   "relative_size": "page half",
+   "states_actions": [
+    "write_stroke",
+    "tick"
+   ],
+   "source_module": "assets.js:notebookLines",
+   "reuse_notes": "Left page header LISTS.",
+   "status": "existing"
+  },
+  {
+   "id": "grudges_page",
+   "family": "book",
+   "era_tags": [
+    "study"
+   ],
+   "anchor": "center",
+   "relative_size": "page half",
+   "states_actions": [
+    "write_stroke",
+    "cross"
+   ],
+   "source_module": "assets.js:notebookLines",
+   "reuse_notes": "Right page header GRUDGES; protect text box.",
+   "status": "existing"
+  },
+  {
+   "id": "magnifier",
+   "family": "tool",
+   "era_tags": [
+    "study",
+    "check"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.07H",
+   "states_actions": [
+    "sweep",
+    "glint"
+   ],
+   "source_module": "assets.js:magnifier",
+   "reuse_notes": "Safe-center avoids declared text boxes.",
+   "status": "existing"
+  },
+  {
+   "id": "candle",
+   "family": "light",
+   "era_tags": [
+    "interior",
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.1H",
+   "states_actions": [
+    "flicker",
+    "flare",
+    "low"
+   ],
+   "source_module": "assets.js:candle",
+   "reuse_notes": "Strength follows narration.",
+   "status": "existing"
+  },
+  {
+   "id": "calendar",
+   "family": "time",
+   "era_tags": [
+    "diagram"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.47H",
+   "states_actions": [
+    "flip_seasons",
+    "years"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Time-pass diagram; extract to assets when reused.",
+   "status": "existing"
+  },
+  {
+   "id": "question_mark",
+   "family": "symbol",
+   "era_tags": [
+    "diagram"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.14H",
+   "states_actions": [
+    "pop",
+    "shrink"
+   ],
+   "source_module": "ink.js:qmark",
+   "reuse_notes": "Question beat.",
+   "status": "existing"
+  },
+  {
+   "id": "ban_sign",
+   "family": "symbol",
+   "era_tags": [
+    "debunk"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.09H",
+   "states_actions": [
+    "pop"
+   ],
+   "source_module": "ink.js:ban",
+   "reuse_notes": "Cross out false version immediately.",
+   "status": "existing"
+  },
+  {
+   "id": "genius_spark_crossed",
+   "family": "symbol",
+   "era_tags": [
+    "debunk"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.15H",
+   "states_actions": [
+    "pop_crossed"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Spark appears already crossed.",
+   "status": "existing"
+  },
+  {
+   "id": "arrow_down",
+   "family": "diagram",
+   "era_tags": [
+    "gravity"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.45H",
+   "states_actions": [
+    "draw"
+   ],
+   "source_module": "scene code / ink.js",
+   "reuse_notes": "Straight-down gravity arrow.",
+   "status": "existing"
+  },
+  {
+   "id": "signature_paper_x",
+   "family": "document",
+   "era_tags": [
+    "17c",
+    "illiteracy"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.26H",
+   "states_actions": [
+    "write_x"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "X mark, not a signature.",
+   "status": "existing"
+  },
+  {
+   "id": "empty_chair",
+   "family": "furniture",
+   "era_tags": [
+    "absence"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.38H",
+   "states_actions": [
+    "static",
+    "hat_left"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Absence after fade.",
+   "status": "existing"
+  },
+  {
+   "id": "three_moons",
+   "family": "time",
+   "era_tags": [
+    "diagram",
+    "night"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.04H each",
+   "states_actions": [
+    "reveal"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Three months time pass.",
+   "status": "existing"
+  },
+  {
+   "id": "farmhouse_door",
+   "family": "house",
+   "era_tags": [
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.45H",
+   "states_actions": [
+    "open",
+    "close"
+   ],
+   "source_module": "assets.js:farmhouse door",
+   "reuse_notes": "Door state is narrative beat.",
+   "status": "existing"
+  },
+  {
+   "id": "bag",
+   "family": "prop",
+   "era_tags": [
+    "travel"
+   ],
+   "anchor": "grip",
+   "relative_size": "w=0.08W",
+   "states_actions": [
+    "held",
+    "walk"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Leaving home.",
+   "status": "existing"
+  },
+  {
+   "id": "mother_silhouette_doorway",
+   "family": "character",
+   "era_tags": [
+    "absence",
+    "doorway"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.55H",
+   "states_actions": [
+    "exit_shadow",
+    "door_close"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Silhouette, no face detail.",
+   "status": "existing"
+  },
+  {
+   "id": "tear",
+   "family": "emotion",
+   "era_tags": [
+    "closeup"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.03H",
+   "states_actions": [
+    "form",
+    "roll"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Real rolling tear, not sticker.",
+   "status": "existing"
+  },
+  {
+   "id": "tick",
+   "family": "symbol",
+   "era_tags": [
+    "check"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.12H",
+   "states_actions": [
+    "draw"
+   ],
+   "source_module": "assets.js:tickMark",
+   "reuse_notes": "Draw on check/habit.",
+   "status": "existing"
+  },
+  {
+   "id": "pencil",
+   "family": "tool",
+   "era_tags": [
+    "study"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.12H",
+   "states_actions": [
+    "write_stroke"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Moves with writing hand.",
+   "status": "existing"
+  },
+  {
+   "id": "bookshelf",
+   "family": "furniture",
+   "era_tags": [
+    "study"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.52H",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "assets.js:deskRoom",
+   "reuse_notes": "Study background.",
+   "status": "existing"
+  },
+  {
+   "id": "fireplace",
+   "family": "interior",
+   "era_tags": [
+    "17c",
+    "domestic"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.4H",
+   "states_actions": [
+    "flicker"
+   ],
+   "source_module": "examples/newton-v2 code reference",
+   "reuse_notes": "Warm interior.",
+   "status": "existing"
+  },
+  {
+   "id": "prism",
+   "family": "optics",
+   "era_tags": [
+    "science",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.25H",
+   "states_actions": [
+    "rainbow"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "telescope",
+   "family": "optics",
+   "era_tags": [
+    "science",
+    "symbol"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.35H",
+   "states_actions": [
+    "aim"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "book",
+   "family": "book",
+   "era_tags": [
+    "science",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.25H",
+   "states_actions": [
+    "open",
+    "page_turn"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "moon",
+   "family": "astronomy",
+   "era_tags": [
+    "science",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.08H",
+   "states_actions": [
+    "orbit"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "bulb",
+   "family": "invention",
+   "era_tags": [
+    "science",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.25H",
+   "states_actions": [
+    "on",
+    "off"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "coin",
+   "family": "money",
+   "era_tags": [
+    "mint",
+    "symbol"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.05H",
+   "states_actions": [
+    "drop",
+    "stack"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "scroll",
+   "family": "document",
+   "era_tags": [
+    "letter"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.25H",
+   "states_actions": [
+    "unroll"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "easel",
+   "family": "art",
+   "era_tags": [
+    "studio"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.45H",
+   "states_actions": [
+    "paint"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Existing pack prop.",
+   "status": "existing"
+  },
+  {
+   "id": "castle",
+   "family": "architecture",
+   "era_tags": [
+    "medieval",
+    "fortress"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.5H",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "world.js:castle",
+   "reuse_notes": "Only when narration truly says castle/fortress; forbidden for small farm.",
+   "status": "existing"
+  },
+  {
+   "id": "lantern",
+   "family": "light",
+   "era_tags": [
+    "night"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.2H",
+   "states_actions": [
+    "glow"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Only when narration says lantern; forbidden for tea.",
+   "status": "existing"
+  },
+  {
+   "id": "basket",
+   "family": "vessel",
+   "era_tags": [
+    "domestic"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.2H",
+   "states_actions": [
+    "held"
+   ],
+   "source_module": "templates.js:drawThing",
+   "reuse_notes": "Only when narration says basket; forbidden for quart pot.",
+   "status": "existing"
+  },
+  {
+   "id": "label_no_bonk",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: NO BONK.",
+   "status": "existing"
+  },
+  {
+   "id": "label_20_years",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: 20 YEARS.",
+   "status": "existing"
+  },
+  {
+   "id": "label_he_lived",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: HE LIVED.",
+   "status": "existing"
+  },
+  {
+   "id": "label_trust_no_one",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: TRUST NO ONE.",
+   "status": "existing"
+  },
+  {
+   "id": "label_check_everything",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: CHECK EVERYTHING.",
+   "status": "existing"
+  },
+  {
+   "id": "sign_woolsthorpe",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: WOOLSTHORPE.",
+   "status": "existing"
+  },
+  {
+   "id": "sign_christmas_1642",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Pop exactly on trigger; top-label clearance applies. Text: CHRISTMAS DAY 1642.",
+   "status": "existing"
+  },
+  {
+   "id": "branch",
+   "family": "tree",
+   "era_tags": [
+    "garden"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.3W",
+   "states_actions": [
+    "sway",
+    "release_apple"
+   ],
+   "source_module": "assets.js:appleTree",
+   "reuse_notes": "Hero branch.",
+   "status": "existing"
+  },
+  {
+   "id": "chair",
+   "family": "furniture",
+   "era_tags": [
+    "domestic"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.35H",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "scene code",
+   "reuse_notes": "Everyday chair.",
+   "status": "existing"
+  },
+  {
+   "id": "fence",
+   "family": "background",
+   "era_tags": [
+    "farm",
+    "winter"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.3W",
+   "states_actions": [
+    "static"
+   ],
+   "source_module": "scene code",
+   "reuse_notes": "Farm fence.",
+   "status": "existing"
+  },
+  {
+   "id": "newton_young",
+   "family": "character",
+   "era_tags": [
+    "17c"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.6H",
+   "states_actions": [
+    "react",
+    "point_at"
+   ],
+   "source_module": "chara.js:newtonYoung",
+   "reuse_notes": "Young Newton identity.",
+   "status": "existing"
+  },
+  {
+   "id": "newton_old",
+   "family": "character",
+   "era_tags": [
+    "17c",
+    "elder"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.6H",
+   "states_actions": [
+    "enter_walk",
+    "hold_prop"
+   ],
+   "source_module": "chara.js:newtonOld",
+   "reuse_notes": "Old Newton identity.",
+   "status": "existing"
+  },
+  {
+   "id": "seasons",
+   "family": "time",
+   "era_tags": [
+    "diagram"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.4H",
+   "states_actions": [
+    "flip"
+   ],
+   "source_module": "scene code",
+   "reuse_notes": "Season icons in calendar.",
+   "status": "existing"
+  },
+  {
+   "id": "tesla_young",
+   "family": "tesla_character",
+   "era_tags": [
+    "19c",
+    "inventor"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.60H",
+   "states_actions": [
+    "point_at",
+    "react",
+    "give_take"
+   ],
+   "source_module": "chara.js:teslaYoung",
+   "reuse_notes": "Black centre-part slicked hair, moustache, black suit/tie; never Newton/scholar17 recolour.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "edison",
+   "family": "edison_character",
+   "era_tags": [
+    "19c",
+    "inventor",
+    "dc"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.60H",
+   "states_actions": [
+    "point_at",
+    "react"
+   ],
+   "source_module": "chara.js:edison",
+   "reuse_notes": "Light tousled hair, moustache, brown suit; DC board/bulb.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "westinghouse",
+   "family": "westinghouse_character",
+   "era_tags": [
+    "19c",
+    "industrialist",
+    "ac"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.60H",
+   "states_actions": [
+    "give_take",
+    "point_at"
+   ],
+   "source_module": "chara.js:westinghouse",
+   "reuse_notes": "Grey hair/beard, navy suit, patent paper.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "tesla_coil",
+   "family": "tesla_coil",
+   "era_tags": [
+    "19c",
+    "electrical_lab"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.55-0.85H",
+   "states_actions": [
+    "spark",
+    "pulse",
+    "theater"
+   ],
+   "source_module": "assets.js:teslaCoil",
+   "reuse_notes": "Primary cone, copper secondary, toroid; arcs from toroid, never into hands.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "branching_sparks",
+   "family": "electric_arc",
+   "era_tags": [
+    "electrical",
+    "spark"
+   ],
+   "anchor": "center",
+   "relative_size": "reach=0.25-0.45H",
+   "states_actions": [
+    "branch",
+    "flicker"
+   ],
+   "source_module": "assets.js:branchingSparks",
+   "reuse_notes": "Deterministic jagged branching arcs with glow.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "electric_spark",
+   "family": "electric_arc",
+   "era_tags": [
+    "electrical",
+    "spark"
+   ],
+   "anchor": "center",
+   "relative_size": "reach=0.12-0.30H",
+   "states_actions": [
+    "branch",
+    "flicker"
+   ],
+   "source_module": "assets.js:electricSpark",
+   "reuse_notes": "Small controlled spark variant.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "wizard_lightning_icon",
+   "family": "electric_arc",
+   "era_tags": [
+    "myth",
+    "icon"
+   ],
+   "anchor": "center",
+   "relative_size": "h=0.35H",
+   "states_actions": [
+    "fade",
+    "ban"
+   ],
+   "source_module": "assets.js:wizardLightningIcon",
+   "reuse_notes": "Storybook wizard icon only for debunking; never real Tesla.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "electrical_lab",
+   "family": "electrical_lab",
+   "era_tags": [
+    "19c",
+    "interior",
+    "laboratory"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "full frame",
+   "states_actions": [
+    "bulb_flicker",
+    "dust_motes"
+   ],
+   "source_module": "assets.js:electricalLab",
+   "reuse_notes": "Arched windows, shelves, hanging bulbs, cables, floor.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "laboratory_bench",
+   "family": "electrical_lab",
+   "era_tags": [
+    "19c",
+    "laboratory",
+    "furniture"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.35-0.65W",
+   "states_actions": [
+    "gauge_needle",
+    "switch"
+   ],
+   "source_module": "assets.js:laboratoryBench",
+   "reuse_notes": "Bench with gauges, knife switch, cable coils.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "induction_motor",
+   "family": "induction_motor",
+   "era_tags": [
+    "19c",
+    "ac",
+    "motor"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.28-0.48H",
+   "states_actions": [
+    "spin",
+    "belt_drive"
+   ],
+   "source_module": "assets.js:inductionMotor",
+   "reuse_notes": "Stator copper coils + rotating rotor, no sparking brushes.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "thought_bubble_machine",
+   "family": "induction_motor",
+   "era_tags": [
+    "thought",
+    "motor"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.28W",
+   "states_actions": [
+    "pop",
+    "spin",
+    "improve"
+   ],
+   "source_module": "assets.js:thoughtBubbleMachine",
+   "reuse_notes": "Imagined motor in thought bubble.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "rotating_magnetic_field",
+   "family": "rotating_field",
+   "era_tags": [
+    "diagram",
+    "ac",
+    "motor"
+   ],
+   "anchor": "center",
+   "relative_size": "r=0.20-0.34H",
+   "states_actions": [
+    "rotate",
+    "n_s_poles"
+   ],
+   "source_module": "assets.js:rotatingMagneticField",
+   "reuse_notes": "Rotating N/S field arrows around rotor.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "smiljan_house",
+   "family": "smiljan_village_storm",
+   "era_tags": [
+    "19c",
+    "village",
+    "storm"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.42W",
+   "states_actions": [
+    "window_flicker",
+    "smoke"
+   ],
+   "source_module": "assets.js:smiljanHouse",
+   "reuse_notes": "Small stone parish house; forbidden castle/mansion.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "storm_cloud",
+   "family": "smiljan_village_storm",
+   "era_tags": [
+    "weather",
+    "storm"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.45W",
+   "states_actions": [
+    "rain",
+    "distant_lightning"
+   ],
+   "source_module": "assets.js:stormCloud",
+   "reuse_notes": "Dark storm clouds and rain.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "patent_paper_1888",
+   "family": "patent_document",
+   "era_tags": [
+    "document",
+    "patent",
+    "1888"
+   ],
+   "anchor": "grip",
+   "relative_size": "h=0.34H",
+   "states_actions": [
+    "give_take",
+    "pop"
+   ],
+   "source_module": "assets.js:patentPaper",
+   "reuse_notes": "Patent paper with motor diagram, year and AC seal.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "dc_one_way_arrow",
+   "family": "current_diagram",
+   "era_tags": [
+    "diagram",
+    "dc"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.32W",
+   "states_actions": [
+    "flow_one_way"
+   ],
+   "source_module": "assets.js:dcOneWayArrow",
+   "reuse_notes": "Straight DC arrow flowing one way.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "ac_reversing_wave",
+   "family": "current_diagram",
+   "era_tags": [
+    "diagram",
+    "ac"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.32W",
+   "states_actions": [
+    "reverse",
+    "travel"
+   ],
+   "source_module": "assets.js:acReversingWave",
+   "reuse_notes": "Sine wave with reversing arrows.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "current_system_boards",
+   "family": "current_diagram",
+   "era_tags": [
+    "diagram",
+    "dc",
+    "ac"
+   ],
+   "anchor": "center",
+   "relative_size": "w=0.78W",
+   "states_actions": [
+    "compare",
+    "expand"
+   ],
+   "source_module": "assets.js:currentSystemBoards",
+   "reuse_notes": "DC vs AC system boards, not a duel.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "transformer",
+   "family": "power_grid",
+   "era_tags": [
+    "19c",
+    "grid",
+    "ac"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "h=0.30H",
+   "states_actions": [
+    "step_up",
+    "step_down",
+    "spark"
+   ],
+   "source_module": "assets.js:transformer",
+   "reuse_notes": "Period transformer can with bushings.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "power_lines_houses",
+   "family": "power_grid",
+   "era_tags": [
+    "19c",
+    "grid",
+    "homes"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.85W",
+   "states_actions": [
+    "pulse_travel",
+    "houses_light"
+   ],
+   "source_module": "assets.js:powerLinesHouses",
+   "reuse_notes": "Poles, sagging wires, AC pulses, period houses.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "distant_power_station",
+   "family": "power_grid",
+   "era_tags": [
+    "19c",
+    "grid",
+    "station"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "w=0.36W",
+   "states_actions": [
+    "smoke",
+    "windows_glow"
+   ],
+   "source_module": "assets.js:distantPowerStation",
+   "reuse_notes": "Small period power station, not nuclear/modern plant.",
+   "status": "new_tesla_pilot"
+  },
+  {
+   "id": "label_legend",
+   "family": "label",
+   "era_tags": [
+    "text",
+    "trigger"
+   ],
+   "anchor": "center",
+   "relative_size": "size by layout",
+   "states_actions": [
+    "label_pop"
+   ],
+   "source_module": "assets.js:bigLabelSafe",
+   "reuse_notes": "Generic label mechanism; text LEGEND NOT PROOF.",
+   "status": "existing"
+  },
+  {
+   "id": "lincoln_kid",
+   "family": "lincoln_character",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "chara.js:lincolnKid",
+   "reuse_notes": "Cabin boy, homespun, bowl hair; never adult shrunk",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "lincoln_young",
+   "family": "lincoln_character",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "chara.js:lincolnYoung",
+   "reuse_notes": "Clean-shaven lawyer/candidate, dark suit; no beard before 1861",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "lincoln_president",
+   "family": "lincoln_character",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "chara.js:lincolnPresident",
+   "reuse_notes": "Chinstrap beard bare upper lip, black suit; stovepipe hat via helmet stovepipe",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "stovepipe_hat",
+   "family": "stovepipe_hat",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:stovepipeHat / chara helmet stovepipe",
+   "reuse_notes": "Tall black stovepipe hat, narrow brim",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "marble_statue",
+   "family": "marble_statue",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:marbleStatue",
+   "reuse_notes": "Grey seated statue on plinth with chair; myth image, not living Lincoln",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "log_cabin",
+   "family": "log_cabin",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:logCabin",
+   "reuse_notes": "One-room frontier log cabin, split-rail fence, chimney smoke, warm window",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "courthouse",
+   "family": "courthouse",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:courthouse",
+   "reuse_notes": "Small Illinois courthouse, columns, clock, flag",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "judge_bench",
+   "family": "courthouse",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:judgeBench",
+   "reuse_notes": "Wooden judge bench",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "gavel",
+   "family": "courthouse",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:gavel",
+   "reuse_notes": "Judge gavel and sound block, not a weapon",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "ballot_box",
+   "family": "election_1860",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:ballotBox",
+   "reuse_notes": "Wooden ballot box VOTE with dropping paper ballot",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "campaign_poster",
+   "family": "election_1860",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:campaignPoster",
+   "reuse_notes": "1860 Lincoln campaign poster, clean-shaven portrait",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "us_capitol",
+   "family": "us_capitol",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:usCapitol",
+   "reuse_notes": "US Capitol dome and wings, 1860s Washington",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "us_map_split",
+   "family": "civil_war_map",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:usMapSplit",
+   "reuse_notes": "Stylized 1861 split map: Union blue, Confederacy grey/gold, border band, crack/gold seam",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "union_flag",
+   "family": "civil_war_map",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:unionFlag",
+   "reuse_notes": "Period US flag, stripes, blue canton stars, waving",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "cannon",
+   "family": "civil_war_map",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:cannon",
+   "reuse_notes": "Civil War cannon with distant smoke, no gore",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "emancipation_proclamation",
+   "family": "emancipation_document",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:emancipationProclamation",
+   "reuse_notes": "Emancipation document with seal and signature stroke",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "broken_chain",
+   "family": "emancipation_document",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:brokenChain",
+   "reuse_notes": "Chain links opening; can stay partly closed for limits",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "gettysburg_cemetery",
+   "family": "gettysburg",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "bottom-center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:gettysburgCemetery",
+   "reuse_notes": "Quiet cemetery rows of white markers, fence, trees",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "speech_paper",
+   "family": "gettysburg",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:speechPaper",
+   "reuse_notes": "Short speech paper with title band and lines",
+   "status": "new_lincoln_pilot"
+  },
+  {
+   "id": "thirteenth_amendment",
+   "family": "amendment_document",
+   "era_tags": [
+    "19c",
+    "usa",
+    "lincoln"
+   ],
+   "anchor": "center",
+   "relative_size": "scene scale",
+   "states_actions": [
+    "reveal_pop",
+    "label_pop",
+    "diagram_draw"
+   ],
+   "source_module": "assets.js:thirteenthAmendment",
+   "reuse_notes": "XIII Amendment document with seal",
+   "status": "new_lincoln_pilot"
+  }
+ ]
+}

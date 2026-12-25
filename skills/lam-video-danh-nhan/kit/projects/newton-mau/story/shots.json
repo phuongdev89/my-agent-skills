@@ -1,0 +1,617 @@
+{
+ "title": "Newton — The Apple Never Hit Him (sample project)",
+ "duration": 42.0,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.0,
+   "line": "The apple never fell on Newton's head.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V001",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "field",
+    "time": "golden",
+    "bgOpts": {
+     "trees": 3,
+     "bushes": 4
+    },
+    "people": [
+     {
+      "preset": "newtonYoung",
+      "x": 0.42,
+      "h": 0.58,
+      "pose": "think",
+      "face": "think"
+     }
+    ],
+    "props": [
+     {
+      "kind": "apple",
+      "x": 0.62,
+      "y": 0.62,
+      "s": 0.16,
+      "anim": "drop"
+     }
+    ],
+    "marks": [
+     {
+      "kind": "ban",
+      "x": 0.62,
+      "y": 0.62,
+      "r": 0.13,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.0,
+   "end": 6.0,
+   "line": "He told the apple story himself, in his eighties.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V002",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "close",
+   "args": {
+    "preset": "newtonOld",
+    "face": "calm",
+    "talk": true,
+    "bg": "field",
+    "time": "golden",
+    "R": 0.26,
+    "x": 0.45
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.0,
+   "end": 9.0,
+   "line": "In 1642, Newton was born in Woolsthorpe. His father was already dead.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V003",
+   "set": "",
+   "in": {
+    "type": "fade"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "field",
+    "time": "dawn",
+    "bgOpts": {
+     "trees": 2,
+     "castle": true
+    },
+    "people": [
+     {
+      "preset": "kidHero",
+      "x": 0.45,
+      "h": 0.42,
+      "pose": "stand",
+      "face": "sad"
+     },
+     {
+      "preset": "lady",
+      "x": 0.68,
+      "h": 0.56,
+      "pose": "stand",
+      "face": "sad",
+      "flip": true
+     }
+    ],
+    "signs": [
+     {
+      "text": "1642 · WOOLSTHORPE",
+      "x": 0.5,
+      "y": 0.12,
+      "at": 0.3,
+      "size": 56
+     }
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.0,
+   "end": 12.0,
+   "line": "He passed white light through a prism, and it split into a rainbow.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V004",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "workshop",
+    "time": "night",
+    "people": [
+     {
+      "preset": "newtonYoung",
+      "x": 0.35,
+      "h": 0.58,
+      "pose": "present",
+      "face": "surprised"
+     }
+    ],
+    "props": [
+     {
+      "kind": "prism",
+      "x": 0.62,
+      "y": 0.5,
+      "s": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s005",
+   "start": 12.0,
+   "end": 15.0,
+   "line": "An apple fell to the ground. Why does it always fall straight down?",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V005",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "item",
+   "args": {
+    "thing": {
+     "kind": "apple",
+     "s": 0.55,
+     "anim": "pop"
+    },
+    "bg": "field",
+    "time": "golden",
+    "marks": [
+     {
+      "kind": "q",
+      "x": 0.72,
+      "y": 0.3,
+      "r": 0.09,
+      "glow": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "start": 15.0,
+   "end": 18.0,
+   "line": "The Moon is sixty times farther. Gravity there is thirty-six hundred times weaker.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V006",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "board",
+   "args": {
+    "title": "THE MOON",
+    "bars": [
+     {
+      "label": "NEAR",
+      "v": 1,
+      "at": 0
+     },
+     {
+      "label": "x60 FAR",
+      "v": 0.2,
+      "at": 1
+     }
+    ],
+    "mult": {
+     "text": "1/3600",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 1.4
+    }
+   }
+  },
+  {
+   "id": "s007",
+   "start": 18.0,
+   "end": 21.0,
+   "line": "In 1672, he joined the Royal Society with a telescope he built himself.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V007",
+   "set": "",
+   "in": {
+    "type": "fade"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "hall",
+    "time": "day",
+    "people": [
+     {
+      "preset": "newtonYoung",
+      "x": 0.38,
+      "h": 0.58,
+      "pose": "present",
+      "face": "proud"
+     },
+     {
+      "preset": "scholar17",
+      "x": 0.72,
+      "h": 0.56,
+      "pose": "cross",
+      "face": "angry",
+      "flip": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "telescope",
+      "x": 0.55,
+      "y": 0.62,
+      "s": 0.3
+     }
+    ],
+    "signs": [
+     {
+      "text": "1672 · LONDON",
+      "x": 0.5,
+      "y": 0.12,
+      "at": 0.3,
+      "size": 56
+     }
+    ]
+   }
+  },
+  {
+   "id": "s008",
+   "start": 21.0,
+   "end": 24.0,
+   "line": "Attacked in public, Newton withdrew and nursed a grudge for decades.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V008",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "close",
+   "args": {
+    "preset": "newtonYoung",
+    "face": "angry",
+    "bg": "hall",
+    "time": "dusk",
+    "R": 0.27,
+    "x": 0.5
+   }
+  },
+  {
+   "id": "s009",
+   "start": 24.0,
+   "end": 27.0,
+   "line": "In 1684, Halley came to ask him about the orbits of the planets.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V009",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "workshop",
+    "time": "night",
+    "people": [
+     {
+      "preset": "newtonYoung",
+      "x": 0.4,
+      "h": 0.58,
+      "pose": "point",
+      "face": "determined"
+     },
+     {
+      "preset": "scholar17",
+      "tunicColor": "#3e64a3",
+      "x": 0.68,
+      "h": 0.56,
+      "pose": "present",
+      "face": "surprised",
+      "flip": true
+     }
+    ],
+    "props": [
+     {
+      "kind": "book",
+      "x": 0.54,
+      "y": 0.66,
+      "s": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s010",
+   "start": 27.0,
+   "end": 30.0,
+   "line": "In 1687, the Principia appeared. The apple and the Moon fell by the same law.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V010",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "item",
+   "args": {
+    "thing": {
+     "kind": "book",
+     "s": 0.6,
+     "color": "#4a3b52",
+     "anim": "pop"
+    },
+    "bg": "hall",
+    "time": "dawn",
+    "labels": [
+     {
+      "text": "PRINCIPIA 1687",
+      "x": 0.5,
+      "y": 0.16,
+      "size": 64,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s011",
+   "start": 30.0,
+   "end": 33.0,
+   "line": "He ran the Royal Mint, personally hunting down counterfeiters.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V011",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "castle",
+    "time": "dusk",
+    "people": [
+     {
+      "preset": "newtonOld",
+      "x": 0.42,
+      "h": 0.58,
+      "pose": "point",
+      "face": "determined"
+     }
+    ],
+    "props": [
+     {
+      "kind": "coin",
+      "x": 0.64,
+      "y": 0.55,
+      "s": 0.2
+     },
+     {
+      "kind": "coin",
+      "x": 0.74,
+      "y": 0.68,
+      "s": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "id": "s012",
+   "start": 33.0,
+   "end": 36.0,
+   "line": "His war with Leibniz was dirty enough that historians still talk about it.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V012",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "split",
+   "args": {
+    "left": {
+     "bg": "hall",
+     "time": "day",
+     "people": [
+      {
+       "preset": "newtonOld",
+       "x": 0.25,
+       "h": 0.6,
+       "pose": "cross",
+       "face": "angry"
+      }
+     ]
+    },
+    "right": {
+     "bg": "hall",
+     "time": "dusk",
+     "people": [
+      {
+       "preset": "scholar17",
+       "tunicColor": "#b8352d",
+       "x": 0.75,
+       "h": 0.6,
+       "pose": "cross",
+       "face": "angry",
+       "flip": true
+      }
+     ]
+    },
+    "labels": [
+     {
+      "text": "NEWTON",
+      "x": 0.25,
+      "y": 0.14,
+      "size": 56,
+      "at": 0.2
+     },
+     {
+      "text": "LEIBNIZ",
+      "x": 0.75,
+      "y": 0.14,
+      "size": 56,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "start": 36.0,
+   "end": 39.0,
+   "line": "From a small farm in Woolsthorpe, to Cambridge, then London.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V013",
+   "set": "",
+   "in": {
+    "type": "fade"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "map",
+   "args": {
+    "view": [
+     -6,
+     49.5,
+     2,
+     54
+    ],
+    "places": [
+     {
+      "text": "Woolsthorpe",
+      "lon": -0.63,
+      "lat": 52.81,
+      "at": 0.2
+     },
+     {
+      "text": "Cambridge",
+      "lon": 0.12,
+      "lat": 52.2,
+      "at": 0.8
+     },
+     {
+      "text": "London",
+      "lon": -0.13,
+      "lat": 51.5,
+      "at": 1.4
+     }
+    ],
+    "routes": [
+     {
+      "pts": [
+       [
+        -0.63,
+        52.81
+       ],
+       [
+        0.12,
+        52.2
+       ],
+       [
+        -0.13,
+        51.5
+       ]
+      ],
+      "at": 0.4,
+      "dur": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "s014",
+   "start": 39.0,
+   "end": 42.0,
+   "line": "The apple fell in a second. Its answer took twenty years.",
+   "speaker": "NARRATOR",
+   "char": "",
+   "block": "V014",
+   "set": "",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "tpl": "scene",
+   "args": {
+    "bg": "field",
+    "time": "golden",
+    "bgOpts": {
+     "trees": 3,
+     "bushes": 4
+    },
+    "people": [
+     {
+      "preset": "newtonYoung",
+      "x": 0.42,
+      "h": 0.58,
+      "pose": "think",
+      "face": "calm"
+     }
+    ],
+    "props": [
+     {
+      "kind": "apple",
+      "x": 0.62,
+      "y": 0.62,
+      "s": 0.16,
+      "anim": "drop"
+     },
+     {
+      "kind": "moon",
+      "x": 0.84,
+      "y": 0.22,
+      "s": 0.16
+     }
+    ],
+    "move": "still"
+   }
+  }
+ ]
+}

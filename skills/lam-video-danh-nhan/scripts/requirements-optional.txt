@@ -1,0 +1,5 @@
+# Optional/heavy: ASR word-boundary + pronunciation checks (prep_voice.py).
+# Install with: python scripts/bootstrap.py --with-whisper
+# Pulls ctranslate2 + tokenizers (hundreds of MB with models); not required
+# to render video.
+faster-whisper>=1.0

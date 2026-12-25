@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>s04 — Evidence board: 1863 to memorial</title>
+<style>
+ html,body{margin:0;background:#f3e8cf;font-family:Georgia,serif}
+ #root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#f3e8cf}
+ .layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ .character{inset:auto;object-fit:fill;z-index:2}
+ .node{position:absolute;margin:0;background:#fdf6e0;border:6px solid #392a21;box-sizing:border-box;
+        padding:14px 14px 64px;opacity:0}
+ .node img{width:100%;height:100%;object-fit:cover;display:block}
+ .node figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;
+        font:700 24px Georgia,serif;color:#2b2118}
+ .node figcaption small{display:block;font:400 17px Georgia,serif;color:#6b5844}
+ .note-text{height:100%;display:flex;align-items:center;justify-content:center;
+        background:#fff3cf;font:700 44px Georgia,serif;color:#2b2118;text-align:center}
+</style></head><body>
+<div data-hf-id="hf-9vh6" id="root" data-composition-id="scene-s04" data-width="1920" data-height="1080" data-duration="9.482" data-mode="multi_node_board">
+<video data-hf-id="hf-24qv" id="s04-base" class="layer" src="shots/s04_bg.mp4" data-start="0" data-duration="9.482" muted playsinline></video>
+<video data-hf-id="hf-2r8m" id="s04-character" class="layer character" src="shots/s04_character.webm" data-start="0" data-duration="9.482" data-left="80" data-top="660" data-width="760" data-height="400" muted playsinline style="left: 4.167%; top: 61.111%; width: 39.583%; height: 37.037%"></video>
+<figure data-hf-id="hf-z2nd" id="s04-node-hero" class="node" data-node-id="hero" data-focus-at="0.4" data-fade-in="0.00" style="left:4.000%;top:6.000%;width:17.000%;height:52.000%;z-index:2"><img data-hf-id="hf-z7ic" src="archival/hero_lincoln_1863.jpg" alt="Abraham Lincoln, 1863"><figcaption data-hf-id="hf-drmq">Abraham Lincoln, 1863<small data-hf-id="hf-t856">Library of Congress</small></figcaption></figure>
+<figure data-hf-id="hf-7g32" id="s04-node-douglass" class="node" data-node-id="douglass" data-focus-at="4.4" data-fade-in="3.85" style="left:23.500%;top:6.000%;width:15.000%;height:44.000%;z-index:2"><img data-hf-id="hf-qtaz" src="archival/related_frederick_douglass.jpg" alt="Frederick Douglass"><figcaption data-hf-id="hf-f08w">Frederick Douglass<small data-hf-id="hf-bgny">Library of Congress</small></figcaption></figure>
+<figure data-hf-id="hf-e8n7" id="s04-node-map1863" class="node" data-node-id="map1863" data-focus-at="1.6" data-fade-in="1.05" style="left:41.000%;top:8.000%;width:30.000%;height:44.000%;z-index:2"><img data-hf-id="hf-jrqe" src="archival/map_us_states_1863.png" alt="United States, 1863"><figcaption data-hf-id="hf-nuhu">United States, 1863<small data-hf-id="hf-89j0">Natural Earth Admin-1</small></figcaption></figure>
+<figure data-hf-id="hf-uvmm" id="s04-node-memorial" class="node" data-node-id="memorial" data-focus-at="6.8" data-fade-in="6.25" style="left:74.000%;top:6.000%;width:22.000%;height:42.000%;z-index:2"><img data-hf-id="hf-ucwt" src="archival/legacy_lincoln_memorial.jpg" alt="Lincoln Memorial, Washington"><figcaption data-hf-id="hf-sff4">Lincoln Memorial, Washington<small data-hf-id="hf-fede">Wikimedia Commons</small></figcaption></figure>
+<figure data-hf-id="hf-udm5" id="s04-node-note1863" class="node" data-node-id="note1863" data-focus-at="2.6" data-fade-in="2.05" style="left:41.000%;top:56.000%;width:30.000%;height:11.000%;z-index:3"><div data-hf-id="hf-ovfl" class="note-text">1863 · EMANCIPATION</div></figure>
+<figure data-hf-id="hf-q5l7" id="s04-node-doc" class="node" data-node-id="doc" data-focus-at="3.6" data-fade-in="3.05" style="left:74.000%;top:52.000%;width:22.000%;height:22.000%;z-index:2"><img data-hf-id="hf-13um" src="archival/doc_emancipation.jpg" alt="Emancipation Proclamation"><figcaption data-hf-id="hf-k6e8">Emancipation Proclamation<small data-hf-id="hf-f1bp">National Archives</small></figcaption></figure>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+ const tl = gsap.timeline({paused:true});
+ document.querySelectorAll('.node').forEach(el => {
+   const fadeIn = Math.max(0, parseFloat(el.dataset.focusAt) - 0.55);
+   tl.fromTo(el, {opacity:0, scale:0.96}, {opacity:1, scale:1, duration:0.45, ease:'power2.out'}, fadeIn);
+ });
+ window.__timelines = window.__timelines || {};
+ window.__timelines['scene-s04'] = tl;
+</script>
+</body></html>

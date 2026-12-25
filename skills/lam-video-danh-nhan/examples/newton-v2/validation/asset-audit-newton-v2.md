@@ -1,0 +1,9 @@
+# Asset audit — newton-apple-opening-74s
+
+**PASS**
+
+- Required assets: 27; có sẵn 27; thiếu 0
+- Asset family mới: 0/12 []
+- Có sẵn: ['apple', 'apple_tree', 'ban_sign', 'calendar', 'christmas_wreath', 'clergyman', 'cradle', 'farmhouse_door', 'father_farmer', 'garden', 'genius_spark_crossed', 'grandmother', 'grudges_page', 'kid_isaac', 'label_check_everything', 'label_he_lived', 'label_trust_no_one', 'lists_page', 'magnifier', 'mother', 'mother_silhouette_doorway', 'quart_pot', 'question_mark', 'sign_woolsthorpe', 'swaddled_baby', 'tea_table', 'winter_farmhouse']
+- Thiếu: []
+- Không có lỗi.

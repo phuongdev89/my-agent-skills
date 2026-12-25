@@ -1,0 +1,22 @@
+{
+ "file": "hero_lincoln_1863.jpg",
+ "title": "Abraham Lincoln, head-and-shoulders portrait, facing front",
+ "creator": "Alexander Gardner (1821-1882)",
+ "date": "1863-11-08",
+ "source": "Library of Congress, Prints and Photographs Division, digital ID cph.3a53289, via Wikimedia Commons",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg",
+ "rights": "Public domain (photograph published 1863; copyright expired; LOC: no known restrictions)",
+ "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "credit_line": "Alexander Gardner, 8 November 1863. Library of Congress, Prints and Photographs Division (cph.3a53289).",
+ "crop": "Original kept uncropped; safe 4:5 crop centred on face, keep bow tie and shoulders.",
+ "focal_point": {
+  "x": 0.5,
+  "y": 0.35
+ },
+ "notes": "Bearded President Lincoln, 11 days before Gettysburg Address. Vision-checked: correct person, no watermark.",
+ "sha256": "6d2698ffe51c72cacac8078d0b7654abed234d271207ae6ce0d3b20f9eabdf3d",
+ "width": 2850,
+ "height": 3742,
+ "bytes": 2807657,
+ "sha256_verified_in_bundle": true
+}

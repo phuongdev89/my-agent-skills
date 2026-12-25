@@ -1,0 +1,269 @@
+{
+  "schema_version": 2,
+  "episode_id": "newton-apple-opening-74s",
+  "duration_s": 74.792,
+  "beat_count": 26,
+  "beats": [
+    {
+      "shot_id": "v01",
+      "n": 1,
+      "verb": "drop_gravity",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "apple",
+      "t_abs": 0.433,
+      "desc": "apple detaches from branch and falls past Newton's head to the ground, bounces"
+    },
+    {
+      "shot_id": "v01",
+      "n": 2,
+      "verb": "reveal_pop",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "never",
+      "t_abs": 0.771,
+      "desc": "ban sign pops over the fall path; Newton shakes head"
+    },
+    {
+      "shot_id": "v01",
+      "n": 3,
+      "verb": "camera_punch_in",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "bonk",
+      "t_abs": 3.084,
+      "desc": "punch-in + NO BONK label pops"
+    },
+    {
+      "shot_id": "v01",
+      "n": 4,
+      "verb": "reveal_pop",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "flash",
+      "t_abs": 4.89,
+      "desc": "genius spark above head appears already crossed out; tree leaves shake"
+    },
+    {
+      "shot_id": "v02",
+      "n": 5,
+      "verb": "enter_walk",
+      "actor": "newton",
+      "target": "garden",
+      "trigger": "told",
+      "t_abs": 7.292,
+      "desc": "old Newton walks in and gestures, telling the story"
+    },
+    {
+      "shot_id": "v02",
+      "n": 6,
+      "verb": "hold_prop",
+      "actor": "newton",
+      "target": "garden",
+      "trigger": "tea",
+      "t_abs": 10.23,
+      "desc": "he lifts the teacup from the tea table; steam curls"
+    },
+    {
+      "shot_id": "v03",
+      "n": 7,
+      "verb": "drop_gravity",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "fall",
+      "t_abs": 12.851,
+      "desc": "apple falls with gravity from branch, bounces on grass"
+    },
+    {
+      "shot_id": "v03",
+      "n": 8,
+      "verb": "diagram_draw",
+      "actor": "newton",
+      "target": "apple_tree",
+      "trigger": "straight",
+      "t_abs": 15.001,
+      "desc": "Newton's gaze tracks down; straight-down arrow + question mark"
+    },
+    {
+      "shot_id": "v04",
+      "n": 9,
+      "verb": "react_shock",
+      "actor": "newton",
+      "target": "question_mark",
+      "trigger": "simple",
+      "t_abs": 17.185,
+      "desc": "Newton shrugs at the small question mark"
+    },
+    {
+      "shot_id": "v04",
+      "n": 10,
+      "verb": "time_pass_fade",
+      "actor": "newton",
+      "target": "question_mark",
+      "trigger": "twenty",
+      "t_abs": 19.155,
+      "desc": "calendar pages flip fast through seasons; 20 YEARS label"
+    },
+    {
+      "shot_id": "v05",
+      "n": 11,
+      "verb": "reveal_pop",
+      "actor": "newton",
+      "target": "winter_farmhouse",
+      "trigger": "woolsthorpe",
+      "t_abs": 25.867,
+      "desc": "winter farmhouse in snow revealed; WOOLSTHORPE sign"
+    },
+    {
+      "shot_id": "v05",
+      "n": 12,
+      "verb": "reveal_pop",
+      "actor": "newton",
+      "target": "winter_farmhouse",
+      "trigger": "christmas",
+      "t_abs": 27.495,
+      "desc": "Christmas wreath + candle glow; CHRISTMAS DAY 1642 sign"
+    },
+    {
+      "shot_id": "v06",
+      "n": 13,
+      "verb": "hold_prop",
+      "actor": "supporting_cast",
+      "target": "mother",
+      "trigger": "born",
+      "t_abs": 31.076,
+      "desc": "mother rocks the tiny swaddled newborn"
+    },
+    {
+      "shot_id": "v06",
+      "n": 14,
+      "verb": "diagram_draw",
+      "actor": "newton",
+      "target": "mother",
+      "trigger": "quart",
+      "t_abs": 35.601,
+      "desc": "quart pot beside them; dashed baby outline fits inside the pot"
+    },
+    {
+      "shot_id": "v07",
+      "n": 15,
+      "verb": "time_pass_fade",
+      "actor": "newton",
+      "target": "father_farmer",
+      "trigger": "father",
+      "t_abs": 36.999,
+      "desc": "father the farmer with X-mark signature paper fades to empty chair + three moons"
+    },
+    {
+      "shot_id": "v08",
+      "n": 16,
+      "verb": "react_shock",
+      "actor": "supporting_cast",
+      "target": "swaddled_baby",
+      "trigger": "nobody",
+      "t_abs": 41.72,
+      "desc": "baby weak in cradle, candle low, mother + grandmother shake heads"
+    },
+    {
+      "shot_id": "v08",
+      "n": 17,
+      "verb": "react_cry",
+      "actor": "supporting_cast",
+      "target": "swaddled_baby",
+      "trigger": "did",
+      "t_abs": 44.049,
+      "desc": "baby kicks and cries strong, candle flares, HE LIVED label pops exactly on 'did'"
+    },
+    {
+      "shot_id": "v09",
+      "n": 18,
+      "verb": "point_at",
+      "actor": "supporting_cast",
+      "target": "mother",
+      "trigger": "clergyman",
+      "t_abs": 47.724,
+      "desc": "mother stands with short-haired clergyman in white collar; little Isaac apart"
+    },
+    {
+      "shot_id": "v09",
+      "n": 19,
+      "verb": "exit_shadow",
+      "actor": "supporting_cast",
+      "target": "mother",
+      "trigger": "moved",
+      "t_abs": 49.802,
+      "desc": "mother + clergyman walk away right with bag; Isaac reaches after them"
+    },
+    {
+      "shot_id": "v09",
+      "n": 20,
+      "verb": "give_take",
+      "actor": "supporting_cast",
+      "target": "mother",
+      "trigger": "grandmother",
+      "t_abs": 53.935,
+      "desc": "grandmother with silver bun takes Isaac's hand; farmhouse door closes"
+    },
+    {
+      "shot_id": "v10",
+      "n": 21,
+      "verb": "react_cry",
+      "actor": "newton",
+      "target": "kid_isaac_close",
+      "trigger": "imagine",
+      "t_abs": 55.266,
+      "desc": "close on kid Isaac; a tear rolls down his cheek, mother's silhouette in doorway behind"
+    },
+    {
+      "shot_id": "v11",
+      "n": 22,
+      "verb": "write_stroke",
+      "actor": "newton",
+      "target": "wood_room",
+      "trigger": "lists",
+      "t_abs": 65.242,
+      "desc": "he writes a list in the notebook, pencil moving, lines appear"
+    },
+    {
+      "shot_id": "v11",
+      "n": 23,
+      "verb": "write_stroke",
+      "actor": "newton",
+      "target": "wood_room",
+      "trigger": "grudges",
+      "t_abs": 66.566,
+      "desc": "page turns: grudge names with red crosses appear as he writes"
+    },
+    {
+      "shot_id": "v11",
+      "n": 24,
+      "verb": "diagram_draw",
+      "actor": "newton",
+      "target": "wood_room",
+      "trigger": "habit",
+      "t_abs": 68.356,
+      "desc": "magnifying glass + big tick over the notebook"
+    },
+    {
+      "shot_id": "v12",
+      "n": 25,
+      "verb": "point_at",
+      "actor": "newton",
+      "target": "kid_isaac",
+      "trigger": "trust",
+      "t_abs": 70.922,
+      "desc": "kid points at camera; TRUST NO ONE label"
+    },
+    {
+      "shot_id": "v12",
+      "n": 26,
+      "verb": "label_pop",
+      "actor": "newton",
+      "target": "kid_isaac",
+      "trigger": "check",
+      "t_abs": 72.535,
+      "desc": "CHECK EVERYTHING label; he ticks the notebook and nods"
+    }
+  ],
+  "density_rule": "Opening average 2-3.5s/beat; body 3-5s/beat; idle motion never counts as a beat; no near-static span >1.5s."
+}

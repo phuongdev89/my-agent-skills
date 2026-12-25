@@ -1,0 +1,22 @@
+{
+ "file": "doc_emancipation.jpg",
+ "title": "Emancipation Proclamation, page 1 of 5",
+ "creator": "Abraham Lincoln / U.S. Government (signed by Lincoln, countersigned William H. Seward)",
+ "date": "1863-01-01",
+ "source": "National Archives and Records Administration, Presidential Proclamation #95, NAID 299998, Record Group 11, via Wikimedia Commons",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Emancipation_Proclamation,_01-01-1863_(Page_1_of_5)_(3695343876).jpg",
+ "rights": "Public domain (U.S. federal government work, 1863)",
+ "rights_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "credit_line": "Emancipation Proclamation, 1 January 1863, page 1. National Archives and Records Administration (NAID 299998).",
+ "crop": "Original kept uncropped; handwriting is faint - use slow zoom/pan, do not over-sharpen. Pair with doc_emancipation_p5_signature.jpg for signature beat.",
+ "focal_point": {
+  "x": 0.5,
+  "y": 0.45
+ },
+ "notes": "Final proclamation (not preliminary Sept 1862). Vision-checked authentic manuscript page, no watermark.",
+ "sha256": "cb4dd7f1a59d4f7ab726624f940e6e1ed3b6ea9a7c5cc048b7c5c6e34ba10de3",
+ "width": 3180,
+ "height": 4970,
+ "bytes": 4616222,
+ "sha256_verified_in_bundle": true
+}

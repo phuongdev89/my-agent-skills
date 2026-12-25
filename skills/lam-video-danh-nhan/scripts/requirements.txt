@@ -1,0 +1,8 @@
+# Core Python packages for lam-video-danh-nhan (installed into skill-local .venv
+# by scripts/bootstrap.py). Keep this list light; heavy ASR lives in
+# requirements-optional.txt.
+edge-tts>=7.0
+Pillow>=10.0
+numpy>=1.26
+soundfile>=0.12
+scipy>=1.11

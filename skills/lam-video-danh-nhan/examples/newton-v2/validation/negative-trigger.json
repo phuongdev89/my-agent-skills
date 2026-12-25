@@ -1,0 +1,20 @@
+{
+  "pass": false,
+  "episode_id": "newton-apple-opening-74s",
+  "checks": [
+    "spec segments=25 cast=5 short_hooks=3",
+    "catalog assets=65",
+    "voice_hash matches",
+    "shots=12 triggers=59 beats=26",
+    "opening beats=26 avg=2.88s/beat",
+    "max beat gap=9.98s at 55.27s"
+  ],
+  "warnings": [
+    "beat gap 9.98s at 55.27s — cần chuyển động cảnh thật, idle không tính beat"
+  ],
+  "errors": [
+    "v08.did trigger word 'lived' occurrence 1 NOT in seg-014 text (no fallback)",
+    "v08.did t_local inconsistent: 0 != 2.509 (fallback suspected)",
+    "v08.did no real word boundary for 'lived' in seg-014"
+  ]
+}

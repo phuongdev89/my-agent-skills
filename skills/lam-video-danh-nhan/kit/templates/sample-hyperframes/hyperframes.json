@@ -1,0 +1,10 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
+  "paths": {
+    "blocks": "scenes",
+    "assets": "assets"
+  },
+  "media": {
+    "autoProxy": true
+  }
+}

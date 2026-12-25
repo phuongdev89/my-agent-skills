@@ -1,0 +1,26 @@
+{
+ "title": "United States state map, 1863 classification",
+ "creator": "Rendered from Natural Earth Admin-1",
+ "date": "1863",
+ "source": "Natural Earth 1:10m Admin-1 States/Provinces",
+ "source_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+ "rights": "Public domain (Natural Earth terms)",
+ "rights_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+ "credit_line": "Made with Natural Earth",
+ "sha256": "bca79d944fbcbbf94338797f70e20690698331b81a0ca7a5bca7f1b3915fd38f",
+ "crop": {
+  "x": 0,
+  "y": 0,
+  "w": 1,
+  "h": 1
+ },
+ "focal_point": [
+  0.5,
+  0.5
+ ],
+ "width": 1920,
+ "height": 1080,
+ "notes": "Modern state polygons classified by historical status; see docs/map-metadata.json for caveats.",
+ "file": "map_us_states_1863.png",
+ "sha256_verified_in_bundle": true
+}
