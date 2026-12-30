@@ -1,0 +1,919 @@
+{
+"step_dirt": {
+"group": "Steps and bodies",
+"db": -23.0,
+"len": 0.18,
+"use": "A foot lands on dirt or sand. One per contact, never a loop.",
+"find": "footstep dirt single"
+},
+"step_grass": {
+"group": "Steps and bodies",
+"db": -24.0,
+"len": 0.18,
+"use": "A foot lands on grass.",
+"find": "footstep grass single"
+},
+"step_wood": {
+"group": "Steps and bodies",
+"db": -22.0,
+"len": 0.18,
+"use": "A foot lands on a wooden floor or stage.",
+"find": "footstep wood single"
+},
+"step_stone": {
+"group": "Steps and bodies",
+"db": -22.0,
+"len": 0.18,
+"use": "A foot lands on stone or pavement.",
+"find": "footstep concrete single"
+},
+"step_snow": {
+"group": "Steps and bodies",
+"db": -23.0,
+"len": 0.25,
+"use": "A foot lands on snow.",
+"find": "footstep snow crunch"
+},
+"step_metal": {
+"group": "Steps and bodies",
+"db": -22.0,
+"len": 0.25,
+"use": "A foot lands on metal or a ladder rung.",
+"find": "footstep metal ladder"
+},
+"step_water": {
+"group": "Steps and bodies",
+"db": -21.0,
+"len": 0.4,
+"use": "A foot lands in shallow water.",
+"find": "footstep puddle splash"
+},
+"land_soft": {
+"group": "Steps and bodies",
+"db": -19.0,
+"len": 0.4,
+"use": "A small jump ends, both feet land.",
+"find": "jump land soft"
+},
+"land_heavy": {
+"group": "Steps and bodies",
+"db": -15.0,
+"len": 0.6,
+"use": "A heavy character lands or stomps.",
+"find": "heavy land stomp"
+},
+"body_fall": {
+"group": "Steps and bodies",
+"db": -15.0,
+"len": 0.6,
+"use": "A body hits the ground. Put it on the first frame of contact.",
+"find": "body fall grass"
+},
+"body_drag": {
+"group": "Steps and bodies",
+"db": -20.0,
+"len": 0.8,
+"use": "Someone is dragged or skids with both feet.",
+"find": "body drag dirt"
+},
+"cloth_move": {
+"group": "Steps and bodies",
+"db": -23.0,
+"len": 0.5,
+"use": "An arm swings, a character turns fast or stands up.",
+"find": "clothes whoosh movement"
+},
+"cloth_grab": {
+"group": "Steps and bodies",
+"db": -21.0,
+"len": 0.35,
+"use": "A hand grabs a sleeve or a coat.",
+"find": "cloth grab"
+},
+"hand_clap": {
+"group": "Steps and bodies",
+"db": -18.0,
+"len": 0.3,
+"use": "One clap of two hands.",
+"find": "single hand clap"
+},
+"hand_slap": {
+"group": "Steps and bodies",
+"db": -16.0,
+"len": 0.35,
+"use": "A palm hits a table or a back.",
+"find": "slap hit hand"
+},
+"head_scratch": {
+"group": "Steps and bodies",
+"db": -26.0,
+"len": 0.6,
+"use": "Someone scratches their head.",
+"find": "scratch head"
+},
+"knuckle_knock": {
+"group": "Steps and bodies",
+"db": -18.0,
+"len": 0.5,
+"use": "Knuckles on a door or on wood.",
+"find": "knock wood"
+},
+"air_soft": {
+"group": "Air and movement",
+"db": -25.0,
+"len": 0.7,
+"use": "A slow camera move or a light object passes.",
+"find": "soft short whoosh"
+},
+"air_long": {
+"group": "Air and movement",
+"db": -24.0,
+"len": 1.2,
+"use": "A long sweep. At most one every 20 seconds.",
+"find": "long airy whoosh"
+},
+"whip_fast": {
+"group": "Air and movement",
+"db": -20.0,
+"len": 0.45,
+"use": "A very fast arm, rope or camera whip.",
+"find": "fast whip whoosh"
+},
+"throw": {
+"group": "Air and movement",
+"db": -20.0,
+"len": 0.5,
+"use": "An object leaves the hand.",
+"find": "throw whoosh"
+},
+"fly_by": {
+"group": "Air and movement",
+"db": -19.0,
+"len": 0.8,
+"use": "A big object passes the camera.",
+"find": "fly by pass"
+},
+"spin": {
+"group": "Air and movement",
+"db": -21.0,
+"len": 0.8,
+"use": "Something spins in the air.",
+"find": "spinning whoosh"
+},
+"jump_up": {
+"group": "Air and movement",
+"db": -22.0,
+"len": 0.4,
+"use": "A character pushes off the ground.",
+"find": "jump whoosh short"
+},
+"duck_down": {
+"group": "Air and movement",
+"db": -23.0,
+"len": 0.35,
+"use": "A character ducks.",
+"find": "quick cloth whoosh"
+},
+"puff": {
+"group": "Air and movement",
+"db": -22.0,
+"len": 0.5,
+"use": "Dust or smoke appears.",
+"find": "puff of air"
+},
+"wind_gust": {
+"group": "Air and movement",
+"db": -22.0,
+"len": 1.5,
+"use": "One gust bends the grass.",
+"find": "wind gust"
+},
+"hit_small": {
+"group": "Hits",
+"db": -17.0,
+"len": 0.35,
+"use": "A small object bumps something.",
+"find": "small thud"
+},
+"hit_wood": {
+"group": "Hits",
+"db": -16.0,
+"len": 0.4,
+"use": "Wood hits wood.",
+"find": "wood hit"
+},
+"hit_metal": {
+"group": "Hits",
+"db": -17.0,
+"len": 0.6,
+"use": "Metal hits metal.",
+"find": "metal hit short"
+},
+"hit_stone": {
+"group": "Hits",
+"db": -15.0,
+"len": 0.6,
+"use": "Stone hits stone or the ground.",
+"find": "rock impact"
+},
+"hit_big": {
+"group": "Hits",
+"db": -11.0,
+"len": 0.9,
+"use": "The one big impact of a scene. Never twice in 10 seconds.",
+"find": "cinematic impact low"
+},
+"sub_low": {
+"group": "Hits",
+"db": -14.0,
+"len": 1.0,
+"use": "A low push under a reveal. Felt, not heard.",
+"find": "sub bass drop short"
+},
+"crash": {
+"group": "Hits",
+"db": -13.0,
+"len": 1.4,
+"use": "Many things fall at once.",
+"find": "crash debris"
+},
+"crumble": {
+"group": "Hits",
+"db": -18.0,
+"len": 1.2,
+"use": "Stones or bricks keep falling after a hit.",
+"find": "rock crumble debris"
+},
+"door_slam": {
+"group": "Hits",
+"db": -14.0,
+"len": 0.7,
+"use": "A door shuts hard.",
+"find": "door slam wood"
+},
+"bonk": {
+"group": "Hits",
+"db": -17.0,
+"len": 0.35,
+"use": "A comic hit on the head. Rare.",
+"find": "bonk wood block"
+},
+"boing": {
+"group": "Hits",
+"db": -19.0,
+"len": 0.6,
+"use": "A springy comic bounce. Once per film at most.",
+"find": "spring boing"
+},
+"squash": {
+"group": "Hits",
+"db": -19.0,
+"len": 0.5,
+"use": "Something soft is squashed.",
+"find": "squish"
+},
+"paper_slide": {
+"group": "Paper and desk",
+"db": -23.0,
+"len": 0.6,
+"use": "A sheet slides into frame.",
+"find": "paper slide"
+},
+"paper_rustle": {
+"group": "Paper and desk",
+"db": -24.0,
+"len": 0.7,
+"use": "Someone handles sheets.",
+"find": "paper rustle"
+},
+"paper_crumple": {
+"group": "Paper and desk",
+"db": -20.0,
+"len": 0.9,
+"use": "Paper is crushed into a ball.",
+"find": "paper crumple"
+},
+"paper_tear": {
+"group": "Paper and desk",
+"db": -18.0,
+"len": 0.7,
+"use": "Paper is torn.",
+"find": "paper tear"
+},
+"page_flip": {
+"group": "Paper and desk",
+"db": -22.0,
+"len": 0.5,
+"use": "A page turns.",
+"find": "page flip"
+},
+"card_deal": {
+"group": "Paper and desk",
+"db": -22.0,
+"len": 0.3,
+"use": "A card lands on the table or pops up.",
+"find": "card deal"
+},
+"book_drop": {
+"group": "Paper and desk",
+"db": -16.0,
+"len": 0.6,
+"use": "A book or a pile lands on a desk.",
+"find": "book drop table"
+},
+"book_close": {
+"group": "Paper and desk",
+"db": -18.0,
+"len": 0.5,
+"use": "A book is shut.",
+"find": "book close"
+},
+"stamp": {
+"group": "Paper and desk",
+"db": -15.0,
+"len": 0.4,
+"use": "A rubber stamp hits paper.",
+"find": "rubber stamp"
+},
+"staple": {
+"group": "Paper and desk",
+"db": -19.0,
+"len": 0.3,
+"use": "A stapler or a pin.",
+"find": "stapler"
+},
+"pencil_write": {
+"group": "Paper and desk",
+"db": -24.0,
+"len": 0.6,
+"use": "Pencil on paper while the hand moves.",
+"find": "pencil write"
+},
+"marker_stroke": {
+"group": "Paper and desk",
+"db": -22.0,
+"len": 0.6,
+"use": "One marker stroke.",
+"find": "marker stroke"
+},
+"chalk_stroke": {
+"group": "Paper and desk",
+"db": -22.0,
+"len": 0.5,
+"use": "One chalk stroke on a board.",
+"find": "chalk write"
+},
+"brush_stroke": {
+"group": "Paper and desk",
+"db": -24.0,
+"len": 0.6,
+"use": "A paint brush on paper.",
+"find": "paint brush stroke"
+},
+"eraser": {
+"group": "Paper and desk",
+"db": -24.0,
+"len": 0.6,
+"use": "Rubbing something out.",
+"find": "eraser rub"
+},
+"scissors": {
+"group": "Paper and desk",
+"db": -20.0,
+"len": 0.4,
+"use": "One cut.",
+"find": "scissors cut"
+},
+"tape": {
+"group": "Paper and desk",
+"db": -19.0,
+"len": 0.6,
+"use": "Tape is pulled from the roll.",
+"find": "tape pull"
+},
+"drawer": {
+"group": "Paper and desk",
+"db": -18.0,
+"len": 0.8,
+"use": "A drawer opens or shuts.",
+"find": "drawer open"
+},
+"click_soft": {
+"group": "Buttons and machines",
+"db": -25.0,
+"len": 0.15,
+"use": "A small button. Interface only.",
+"find": "soft ui click"
+},
+"click_hard": {
+"group": "Buttons and machines",
+"db": -21.0,
+"len": 0.25,
+"use": "A big button is pressed.",
+"find": "mechanical button press"
+},
+"key_type": {
+"group": "Buttons and machines",
+"db": -25.0,
+"len": 0.12,
+"use": "One key press. Add several, uneven.",
+"find": "keyboard key single"
+},
+"mouse_click": {
+"group": "Buttons and machines",
+"db": -25.0,
+"len": 0.15,
+"use": "A mouse click.",
+"find": "mouse click"
+},
+"switch_on": {
+"group": "Buttons and machines",
+"db": -19.0,
+"len": 0.35,
+"use": "A switch or a lamp turns on.",
+"find": "switch on"
+},
+"switch_off": {
+"group": "Buttons and machines",
+"db": -20.0,
+"len": 0.35,
+"use": "A switch or a lamp turns off.",
+"find": "switch off"
+},
+"lever": {
+"group": "Buttons and machines",
+"db": -17.0,
+"len": 0.6,
+"use": "A big lever is pulled.",
+"find": "lever pull"
+},
+"latch": {
+"group": "Buttons and machines",
+"db": -20.0,
+"len": 0.4,
+"use": "A lock or a clasp closes.",
+"find": "latch click"
+},
+"crank": {
+"group": "Buttons and machines",
+"db": -21.0,
+"len": 1.0,
+"use": "A hand crank turns. Follow the hand.",
+"find": "hand crank"
+},
+"gears": {
+"group": "Buttons and machines",
+"db": -22.0,
+"len": 1.2,
+"use": "Gears turn.",
+"find": "gears turning"
+},
+"ratchet": {
+"group": "Buttons and machines",
+"db": -20.0,
+"len": 0.6,
+"use": "A ratchet, one click per tooth.",
+"find": "ratchet"
+},
+"printer": {
+"group": "Buttons and machines",
+"db": -22.0,
+"len": 1.0,
+"use": "A small printer works.",
+"find": "printer"
+},
+"ticket": {
+"group": "Buttons and machines",
+"db": -21.0,
+"len": 0.6,
+"use": "A ticket comes out.",
+"find": "ticket print"
+},
+"camera_shutter": {
+"group": "Buttons and machines",
+"db": -18.0,
+"len": 0.4,
+"use": "A photo is taken.",
+"find": "camera shutter"
+},
+"film_reel": {
+"group": "Buttons and machines",
+"db": -24.0,
+"len": 1.2,
+"use": "A projector or a film strip runs.",
+"find": "film projector"
+},
+"tape_rewind": {
+"group": "Buttons and machines",
+"db": -22.0,
+"len": 0.8,
+"use": "Something goes back in time.",
+"find": "tape rewind"
+},
+"static": {
+"group": "Buttons and machines",
+"db": -24.0,
+"len": 0.6,
+"use": "A screen loses its picture.",
+"find": "tv static short"
+},
+"glitch": {
+"group": "Buttons and machines",
+"db": -22.0,
+"len": 0.5,
+"use": "A digital fault.",
+"find": "digital glitch short"
+},
+"electric_buzz": {
+"group": "Buttons and machines",
+"db": -23.0,
+"len": 0.7,
+"use": "A bad cable or a flickering lamp.",
+"find": "electric buzz"
+},
+"power_up": {
+"group": "Buttons and machines",
+"db": -20.0,
+"len": 1.2,
+"use": "A machine starts.",
+"find": "machine power up"
+},
+"power_down": {
+"group": "Buttons and machines",
+"db": -19.0,
+"len": 1.4,
+"use": "A machine or an idea dies.",
+"find": "power down"
+},
+"clock_tick": {
+"group": "Buttons and machines",
+"db": -24.0,
+"len": 0.2,
+"use": "One tick. Place one per second at most.",
+"find": "clock tick single"
+},
+"alarm_bell": {
+"group": "Buttons and machines",
+"db": -19.0,
+"len": 1.0,
+"use": "An alarm clock or a school bell.",
+"find": "alarm bell short"
+},
+"phone_buzz": {
+"group": "Buttons and machines",
+"db": -22.0,
+"len": 0.7,
+"use": "A phone vibrates on a table.",
+"find": "phone vibrate"
+},
+"pop_small": {
+"group": "Pops, bells and signs",
+"db": -24.0,
+"len": 0.2,
+"use": "A small thing appears.",
+"find": "small pop"
+},
+"pop_big": {
+"group": "Pops, bells and signs",
+"db": -20.0,
+"len": 0.3,
+"use": "A big thing appears.",
+"find": "pop bubble"
+},
+"tick_mark": {
+"group": "Pops, bells and signs",
+"db": -23.0,
+"len": 0.25,
+"use": "An item on a list is ticked.",
+"find": "check mark tick"
+},
+"ding": {
+"group": "Pops, bells and signs",
+"db": -22.0,
+"len": 0.9,
+"use": "A good answer. One per idea.",
+"find": "ding bell short"
+},
+"bell_bright": {
+"group": "Pops, bells and signs",
+"db": -21.0,
+"len": 1.1,
+"use": "An important word lands.",
+"find": "bright bell hit"
+},
+"chime": {
+"group": "Pops, bells and signs",
+"db": -23.0,
+"len": 1.4,
+"use": "A calm good moment.",
+"find": "wind chime"
+},
+"shimmer": {
+"group": "Pops, bells and signs",
+"db": -24.0,
+"len": 1.2,
+"use": "Magic or something polished.",
+"find": "magic shimmer"
+},
+"wrong": {
+"group": "Pops, bells and signs",
+"db": -19.0,
+"len": 0.6,
+"use": "A wrong answer.",
+"find": "wrong buzzer soft"
+},
+"gong": {
+"group": "Pops, bells and signs",
+"db": -17.0,
+"len": 2.0,
+"use": "A grand entrance. Once.",
+"find": "gong hit"
+},
+"drum_hit": {
+"group": "Pops, bells and signs",
+"db": -16.0,
+"len": 0.6,
+"use": "One drum hit.",
+"find": "taiko drum hit"
+},
+"drum_roll": {
+"group": "Pops, bells and signs",
+"db": -19.0,
+"len": 1.6,
+"use": "Before a reveal.",
+"find": "drum roll short"
+},
+"fanfare": {
+"group": "Pops, bells and signs",
+"db": -19.0,
+"len": 1.6,
+"use": "A win.",
+"find": "short fanfare"
+},
+"coin": {
+"group": "Pops, bells and signs",
+"db": -21.0,
+"len": 0.6,
+"use": "One coin lands.",
+"find": "coin drop"
+},
+"coins": {
+"group": "Pops, bells and signs",
+"db": -19.0,
+"len": 1.4,
+"use": "Many coins fall.",
+"find": "coins falling"
+},
+"cash_register": {
+"group": "Pops, bells and signs",
+"db": -20.0,
+"len": 0.9,
+"use": "Money is made or paid.",
+"find": "cash register"
+},
+"rope_creak": {
+"group": "Rope, wood and tools",
+"db": -21.0,
+"len": 0.8,
+"use": "A rope takes the load.",
+"find": "rope creak"
+},
+"rope_snap": {
+"group": "Rope, wood and tools",
+"db": -15.0,
+"len": 0.5,
+"use": "A rope breaks.",
+"find": "rope snap"
+},
+"wood_creak": {
+"group": "Rope, wood and tools",
+"db": -21.0,
+"len": 0.8,
+"use": "A board bends.",
+"find": "wood creak"
+},
+"wood_break": {
+"group": "Rope, wood and tools",
+"db": -14.0,
+"len": 0.8,
+"use": "A board breaks.",
+"find": "wood break"
+},
+"wood_tap": {
+"group": "Rope, wood and tools",
+"db": -21.0,
+"len": 0.3,
+"use": "A pointer taps a board.",
+"find": "wood tap"
+},
+"hammer": {
+"group": "Rope, wood and tools",
+"db": -16.0,
+"len": 0.4,
+"use": "One hammer hit.",
+"find": "hammer nail single"
+},
+"saw": {
+"group": "Rope, wood and tools",
+"db": -20.0,
+"len": 1.0,
+"use": "A saw moves. Follow the arm.",
+"find": "hand saw"
+},
+"dig": {
+"group": "Rope, wood and tools",
+"db": -19.0,
+"len": 0.7,
+"use": "A spade goes into the ground.",
+"find": "shovel dig"
+},
+"sword": {
+"group": "Rope, wood and tools",
+"db": -19.0,
+"len": 0.7,
+"use": "A blade is drawn.",
+"find": "sword draw"
+},
+"arrow": {
+"group": "Rope, wood and tools",
+"db": -19.0,
+"len": 0.6,
+"use": "An arrow or a dart flies and sticks.",
+"find": "arrow shot"
+},
+"shield": {
+"group": "Rope, wood and tools",
+"db": -15.0,
+"len": 0.7,
+"use": "A shield takes a hit.",
+"find": "shield hit metal"
+},
+"chain": {
+"group": "Rope, wood and tools",
+"db": -20.0,
+"len": 0.9,
+"use": "A chain moves.",
+"find": "chain rattle"
+},
+"wheel": {
+"group": "Rope, wood and tools",
+"db": -22.0,
+"len": 1.0,
+"use": "A cart rolls.",
+"find": "cart wheel roll"
+},
+"curtain": {
+"group": "Rope, wood and tools",
+"db": -19.0,
+"len": 1.1,
+"use": "A curtain opens or closes.",
+"find": "curtain slide"
+},
+"flag": {
+"group": "Rope, wood and tools",
+"db": -22.0,
+"len": 1.0,
+"use": "A flag or a sail flaps.",
+"find": "flag flap"
+},
+"drip": {
+"group": "Water, fire and glass",
+"db": -24.0,
+"len": 0.4,
+"use": "One drop.",
+"find": "water drop"
+},
+"splash_small": {
+"group": "Water, fire and glass",
+"db": -19.0,
+"len": 0.7,
+"use": "Something small falls in water.",
+"find": "small splash"
+},
+"splash_big": {
+"group": "Water, fire and glass",
+"db": -14.0,
+"len": 1.4,
+"use": "Something big falls in water.",
+"find": "big splash"
+},
+"pour": {
+"group": "Water, fire and glass",
+"db": -22.0,
+"len": 1.2,
+"use": "A drink is poured.",
+"find": "pour water glass"
+},
+"bubbles": {
+"group": "Water, fire and glass",
+"db": -23.0,
+"len": 1.0,
+"use": "Something is under water or boils.",
+"find": "bubbles"
+},
+"fire_burst": {
+"group": "Water, fire and glass",
+"db": -17.0,
+"len": 1.0,
+"use": "A flame starts.",
+"find": "fire whoosh"
+},
+"match_light": {
+"group": "Water, fire and glass",
+"db": -20.0,
+"len": 0.8,
+"use": "A match is lit.",
+"find": "match strike"
+},
+"steam": {
+"group": "Water, fire and glass",
+"db": -22.0,
+"len": 0.9,
+"use": "Steam escapes.",
+"find": "steam hiss"
+},
+"glass_clink": {
+"group": "Water, fire and glass",
+"db": -22.0,
+"len": 0.6,
+"use": "Two glasses touch.",
+"find": "glass clink"
+},
+"glass_break": {
+"group": "Water, fire and glass",
+"db": -15.0,
+"len": 0.9,
+"use": "Glass breaks.",
+"find": "glass break"
+},
+"cutlery": {
+"group": "Water, fire and glass",
+"db": -23.0,
+"len": 0.5,
+"use": "A fork or a spoon touches a plate.",
+"find": "cutlery plate"
+},
+"crowd_laugh": {
+"group": "People and tension",
+"db": -20.0,
+"len": 1.8,
+"use": "A crowd laughs. After the joke, not on it.",
+"find": "crowd laugh short"
+},
+"crowd_cheer": {
+"group": "People and tension",
+"db": -18.0,
+"len": 1.8,
+"use": "A crowd is happy.",
+"find": "crowd cheer short"
+},
+"crowd_gasp": {
+"group": "People and tension",
+"db": -19.0,
+"len": 1.0,
+"use": "A crowd is shocked.",
+"find": "crowd gasp"
+},
+"applause": {
+"group": "People and tension",
+"db": -20.0,
+"len": 2.0,
+"use": "A show ends or a point is made.",
+"find": "applause short"
+},
+"tension": {
+"group": "People and tension",
+"db": -22.0,
+"len": 3.0,
+"use": "Pressure grows under a slow camera push. Fade it before the hit.",
+"find": "tension build up"
+},
+"riser": {
+"group": "People and tension",
+"db": -20.0,
+"len": 3.0,
+"use": "Leads into one big cut. Its end must meet the cut.",
+"find": "cinematic riser"
+},
+"amb_birds_morning": {
+"group": "Backgrounds, as BED",
+"db": -40.0,
+"len": 0.0,
+"use": "Day, outside, calm.",
+"find": "birds morning ambience"
+},
+"amb_wind": {
+"group": "Backgrounds, as BED",
+"db": -42.0,
+"len": 0.0,
+"use": "Open field, height, loneliness.",
+"find": "wind ambience"
+},
+"amb_city": {
+"group": "Backgrounds, as BED",
+"db": -42.0,
+"len": 0.0,
+"use": "A street far away.",
+"find": "city ambience far"
+}
+}

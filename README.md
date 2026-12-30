@@ -1,6 +1,6 @@
 # My Agent Skills
 
-Bộ sưu tập **16 skill** tôi thường dùng cho lập trình, nghiên cứu, tự động hóa trình duyệt và sản xuất nội dung bằng AI — từ lấy dữ liệu sản phẩm đến tạo ảnh, giọng đọc, xử lý video và xuất nhật ký hội thoại.
+Bộ sưu tập các skill tôi thường dùng cho lập trình, nghiên cứu, tự động hóa trình duyệt và sản xuất nội dung bằng AI — từ lấy dữ liệu sản phẩm đến tạo ảnh, giọng đọc, xử lý video và xuất nhật ký hội thoại.
 
 Repository chứa hướng dẫn cùng script và tài liệu hỗ trợ. Cài qua [Skills CLI](https://github.com/vercel-labs/skills), sau đó sử dụng trong coding agent của bạn.
 
@@ -45,6 +45,14 @@ npx skills add phuongdev89/my-agent-skills --skill "*" --agent codex
 npx skills add phuongdev89/my-agent-skills --skill ffmpeg --agent codex -g
 ```
 
+### Cài đồng bộ cả bộ (kèm skill từ repo ngoài) qua `skills-lock.json`
+
+Repository có sẵn file [skills-lock.json](skills-lock.json) ghim danh sách skill của repo này cùng các skill bổ sung từ repo ngoài (`cloudai-x/threejs-skills`, `bradautomates/claude-video`, `AustinZ21/cinematic-skills`, `anthropics/skills`). Sau khi clone repo, chạy:
+
+```bash
+npx skills install
+```
+
 > `--all` có nghĩa là cài **tất cả skill cho tất cả agent**, không chỉ chọn toàn bộ skill. Nếu môi trường không hỗ trợ symlink, dùng `--copy`. Các tùy chọn do [Skills CLI](https://github.com/vercel-labs/skills#readme) cung cấp, không phải installer riêng trong repo.
 
 ## Danh mục skill
@@ -70,6 +78,9 @@ Bấm vào tên để đọc quy trình, điều kiện chạy và các tài ngu
 | [video-transcribe](skills/video-transcribe/SKILL.md) | Phiên âm và xuất SRT, VTT, TXT, JSON | Python; chọn Groq, Gemini hoặc faster-whisper |
 | [video-edit](skills/video-edit/SKILL.md) | Cắt, ghép, resize, overlay, đổi tốc độ video | FFmpeg/ffprobe |
 | [ffmpeg](skills/ffmpeg/SKILL.md) | Chuyển đổi, nén và xử lý video/audio | FFmpeg |
+| [cartoon-cast-studio](skills/cartoon-cast-studio/SKILL.md) | Tạo video hoạt hình 2D nhân vật hand-drawn từ code (Chrome canvas + FFmpeg) | Node 22+, Chrome/Edge, FFmpeg, Python |
+| [capsule-cinema](skills/capsule-cinema/SKILL.md) | Wrapper sản xuất video AI theo recipe `videomd/videomd`, cô lập `.scratch/` và gợi ý `capsule-prompt-crew` | Checkout từ `videomd/videomd` khi chạy |
+| [rea-video](skills/rea-video/SKILL.md) | Wrapper bóc tách ngược cấu trúc video tham chiếu từ `JuneYaooo/rea-video`, cô lập `.scratch/` | Python ≥ 3.10, FFmpeg; checkout từ `JuneYaooo/rea-video` |
 | [export-conversation](skills/export-conversation/SKILL.md) | Xuất toàn bộ hội thoại, lịch sử chạy lệnh, task và subagent ra MD/JSON | Python (thư viện chuẩn, zero dependency) |
 | [math-reviewer](.agents/skills/math-reviewer/SKILL.md) | Kiểm định độc lập lời giải toán, sư phạm và lộ đáp án guided trước khi phát hành | Project-local (`.agents/skills/`), kèm agent cho Codex/Claude/Zcode; xem bên dưới |
 

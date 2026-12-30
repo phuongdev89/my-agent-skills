@@ -1,0 +1,27 @@
+CARTOON CAST STUDIO, FREE EDITION CCS-FREE-1
+Terms of use
+
+This package is given away for free. If you paid for it, ask for your money back.
+
+YOU MAY
+- use it to make videos, images and social posts, for yourself or for a client, also videos that earn money
+- change the code and draw new characters for your own work
+- keep all the rights to the videos you make
+
+YOU MAY NOT
+- sell this package, or any part of it: characters, faces, painter, engine, rules
+- put it in a paid course, a paid bundle, a membership or a template shop
+- upload a copy, changed or not, as your own product. Share the link of the original post instead
+- remove the edition marks CCS-FREE-1 from the files
+- use the drawings to train an image or video model that you publish or sell
+
+A credit to the maker is welcome, not required.
+
+The package comes as it is, without any warranty.
+
+PARTS WITH THEIR OWN LICENCE (the terms above do not apply to them)
+- sfx/riser and sfx/tension: sounds by PlayOnLoop, CC BY 4.0, credit required, see sfx/CREDITS.txt
+- all other folders in sfx: recordings from Freesound, CC0 1.0 (public domain), see sfx/CREDITS.txt
+- fonts/BarlowCondensed-Black.ttf: Barlow, SIL Open Font License 1.1, see fonts/OFL.txt
+
+Chrome, Node, ffmpeg and Python are not included. They have their own licences.

@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "skills": {
+    "aidancing-image": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/aidancing-image/SKILL.md"
+    },
+    "api-image": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/api-image/SKILL.md"
+    },
+    "browser-skill": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/browser-skill/SKILL.md"
+    },
+    "capsule-cinema": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/capsule-cinema/SKILL.md"
+    },
+    "capsule-prompt-crew": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/capsule-prompt-crew/SKILL.md"
+    },
+    "cartoon-cast-studio": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/cartoon-cast-studio/SKILL.md"
+    },
+    "code-review": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/code-review/SKILL.md"
+    },
+    "crawl-shopping-product": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/crawl-shopping-product/SKILL.md"
+    },
+    "diagnosing-bugs": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/diagnosing-bugs/SKILL.md"
+    },
+    "export-conversation": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/export-conversation/SKILL.md"
+    },
+    "ffmpeg": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ffmpeg/SKILL.md"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md"
+    },
+    "gemini-tts": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-tts/SKILL.md"
+    },
+    "image-generate": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/image-generate/SKILL.md"
+    },
+    "image-to-json-prompt": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/image-to-json-prompt/SKILL.md"
+    },
+    "invoke-subagents": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/invoke-subagents/SKILL.md"
+    },
+    "kich-ban-chipsieunang": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-chipsieunang/SKILL.md"
+    },
+    "kich-ban-danh-nhan": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-danh-nhan/SKILL.md"
+    },
+    "kich-ban-giaosubut": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-giaosubut/SKILL.md"
+    },
+    "kich-ban-nguechngoac": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-nguechngoac/SKILL.md"
+    },
+    "kich-ban-selfimprove": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-selfimprove/SKILL.md"
+    },
+    "kich-ban-squire": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/kich-ban-squire/SKILL.md"
+    },
+    "lam-video-chipsieunang": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-chipsieunang/SKILL.md"
+    },
+    "lam-video-danh-nhan": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-danh-nhan/SKILL.md"
+    },
+    "lam-video-giaosubut": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-giaosubut/SKILL.md"
+    },
+    "lam-video-nguechngoac": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-nguechngoac/SKILL.md"
+    },
+    "lam-video-selfimprove": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-selfimprove/SKILL.md"
+    },
+    "lam-video-squire": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/lam-video-squire/SKILL.md"
+    },
+    "muse-chat": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/muse-chat/SKILL.md"
+    },
+    "muse-image": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/muse-image/SKILL.md"
+    },
+    "muse-video": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/muse-video/SKILL.md"
+    },
+    "pdf-image-to-docx": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/pdf-image-to-docx/SKILL.md"
+    },
+    "photorealistic-prompt": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/photorealistic-prompt/SKILL.md"
+    },
+    "rea-video": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/rea-video/SKILL.md"
+    },
+    "research": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/research/SKILL.md"
+    },
+    "seedance-prompt": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/seedance-prompt/SKILL.md"
+    },
+    "vbee-tts": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vbee-tts/SKILL.md"
+    },
+    "video-download": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/video-download/SKILL.md"
+    },
+    "video-edit": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/video-edit/SKILL.md"
+    },
+    "video-transcribe": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/video-transcribe/SKILL.md"
+    },
+    "vieneu-tts": {
+      "source": "phuongdev89/my-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vieneu-tts/SKILL.md"
+    },
+    "threejs-animation": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-asset-pipeline": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-audio": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-fundamentals": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-geometry": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-interaction": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-labels": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-lighting": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-loaders": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-materials": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-performance": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-physics": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-postprocessing": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-react-three-fiber": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-shaders": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-textures": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "threejs-webxr": {
+      "source": "cloudai-x/threejs-skills",
+      "sourceType": "github"
+    },
+    "watch": {
+      "source": "bradautomates/claude-video",
+      "sourceType": "github"
+    },
+    "shot-director": {
+      "source": "AustinZ21/cinematic-skills",
+      "sourceType": "github"
+    },
+    "still-to-film": {
+      "source": "AustinZ21/cinematic-skills",
+      "sourceType": "github"
+    },
+    "webapp-testing": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/webapp-testing/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,3373 @@
+{
+"baby": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#c8302a",
+"base": "#c8302a",
+"blush": true,
+"bodyw": 0.5,
+"bodyh": 1.25,
+"seed": 907
+},
+"baby_1": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#8a5a32",
+"base": "#8a5a32",
+"blush": true,
+"bodyw": 0.5537438432730877,
+"bodyh": 1.218447048926952,
+"seed": 1000,
+"freckles": true
+},
+"baby_2": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#7a3a6a",
+"base": "#7a3a6a",
+"blush": true,
+"bodyw": 0.4905352402588913,
+"bodyh": 1.3263525301016095,
+"seed": 1001,
+"freckles": true
+},
+"baby_3": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "pigtails",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#7a3a6a",
+"base": "#7a3a6a",
+"blush": true,
+"bodyw": 0.444476552393291,
+"bodyh": 1.3404175411915364,
+"seed": 1002,
+"freckles": false
+},
+"baby_4": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#3a4a7a",
+"base": "#3a4a7a",
+"blush": true,
+"bodyw": 0.49514345418357286,
+"bodyh": 1.385515310848021,
+"seed": 1003,
+"freckles": false
+},
+"baby_5": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#8a5a32",
+"base": "#8a5a32",
+"blush": true,
+"bodyw": 0.48469393381762654,
+"bodyh": 1.2523996071985075,
+"seed": 1004,
+"freckles": false
+},
+"baby_6": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#c8302a",
+"base": "#c8302a",
+"blush": true,
+"bodyw": 0.5228155895199863,
+"bodyh": 1.288300427506766,
+"seed": 1005,
+"freckles": false
+},
+"baby_7": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#e8a028",
+"base": "#e8a028",
+"blush": true,
+"bodyw": 0.4954189076001927,
+"bodyh": 1.379442937143407,
+"seed": 1006,
+"freckles": false
+},
+"baby_8": {
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#c8302a",
+"base": "#c8302a",
+"blush": true,
+"bodyw": 0.5412754382401986,
+"bodyh": 1.2394221143651556,
+"seed": 1007,
+"freckles": true
+},
+"bowler_official": {
+"plain": true,
+"hat": "bowler",
+"hat_col": "#1a1a1a",
+"hair": "#8a6a4a",
+"hairfn": "short_sides",
+"coat": "#f2eee4",
+"coat_kind": "jacket",
+"shirt": "#f6f2ea",
+"base": "#d8d0c0",
+"belly": true,
+"bodyw": 0.82,
+"bodyh": 2.05,
+"seed": 969
+},
+"boy_cap": {
+"hat": "cap",
+"hat_col": "#2a5aa8",
+"shirt": "#f2eee4",
+"stripes": "#2a5aa8",
+"belt": true,
+"base": "#5a6a8a",
+"hairfn": "short_sides",
+"hair": "#c8822a",
+"freckles": true,
+"bodyw": 0.54,
+"bodyh": 1.45,
+"seed": 708
+},
+"boy_emperor": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#f0c030",
+"robe_x": "#c8302a",
+"sash": "#c8302a",
+"base": "#b88a18",
+"blush": true,
+"bodyw": 0.54,
+"bodyh": 1.45,
+"seed": 971
+},
+"bronze_king": {
+"plain": true,
+"hat": "feather",
+"feathers": 7,
+"flen": 1.45,
+"hair": "#8e8a90",
+"hairfn": "short_sides",
+"shirt": "#a8402a",
+"robe_x": "#e8c070",
+"trim_pat": "#6a4418",
+"sash": "#f2b630",
+"hem_band": "#b8843a",
+"base": "#6a2a1a",
+"bodyw": 0.78,
+"bodyh": 2.52,
+"seed": 904
+},
+"bronze_prince": {
+"plain": true,
+"hat": "feather",
+"feathers": 5,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#a8402a",
+"robe_x": "#e8c070",
+"trim_pat": "#6a4418",
+"sash": "#f2b630",
+"hem_band": "#b8843a",
+"base": "#6a2a1a",
+"bodyw": 0.7,
+"bodyh": 2.46,
+"seed": 905
+},
+"bronze_soldier": {
+"hat": "feather",
+"feathers": 3,
+"flen": 1.0,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#3a4a7a",
+"kho_trim": "#b8843a",
+"base": "#3a4a7a",
+"bodyw": 0.64,
+"bodyh": 2.46,
+"seed": 915
+},
+"builder": {
+"hat": "hard",
+"hat_col": "#e8701c",
+"shirt": "#5a7aa4",
+"suspenders": "#5a3a22",
+"belt": true,
+"base": "#34465a",
+"hairfn": "short_sides",
+"hair": "#2a2024",
+"bodyw": 0.6,
+"bodyh": 2.4,
+"seed": 206
+},
+"cameraman": {
+"hat": "beanie",
+"hat_col": "#b0302a",
+"shirt": "#3a4a6a",
+"belt": true,
+"base": "#2a2a30",
+"hairfn": null,
+"hair": "#3a2a20",
+"stubble": true,
+"bodyw": 0.66,
+"bodyh": 2.34,
+"seed": 205
+},
+"cardinal": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#c8201a",
+"hair": "#8a8a90",
+"hairfn": "short_sides",
+"shirt": "#c8201a",
+"robe_x": "#f6f2ea",
+"sash": "#c8201a",
+"base": "#a8181a",
+"bodyw": 0.84,
+"bodyh": 2.05,
+"seed": 3019
+},
+"child_groom": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#c8302a",
+"robe_x": "#e8c070",
+"sash": "#f2b630",
+"base": "#8a1e1a",
+"blush": true,
+"bodyw": 0.5,
+"bodyh": 1.3,
+"seed": 945
+},
+"child_queen": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"shirt": "#e8b830",
+"robe_x": "#b8302a",
+"sash": "#b8302a",
+"base": "#b88a20",
+"blush": true,
+"bodyw": 0.5,
+"bodyh": 1.3,
+"seed": 944
+},
+"citadel_king": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"shirt": "#3a4a7a",
+"robe_x": "#b8843a",
+"trim_pat": "#f2d8a0",
+"sash": "#c8302a",
+"hem_band": "#b8843a",
+"base": "#22305a",
+"bodyw": 0.76,
+"bodyh": 2.52,
+"seed": 910
+},
+"clerk": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#1a1a1a",
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"shirt": "#4a5a4a",
+"robe_x": "#e8dcc0",
+"sash": "#8a2a1a",
+"base": "#2e3a2e",
+"bodyw": 0.6,
+"bodyh": 1.8,
+"seed": 1201
+},
+"copilot": {
+"hat": "flight",
+"hat_col": "#e4e2da",
+"hat_stripe": "#2a5aa8",
+"mask": true,
+"shirt": "#6e7656",
+"base": "#4e5440",
+"flightsuit": true,
+"hairfn": null,
+"hair": "#8a5a2a",
+"bodyw": 0.6,
+"bodyh": 2.4,
+"seed": 703
+},
+"court_emperor": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#f0c830",
+"robe_x": "#8a2a1a",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"base": "#c8a020",
+"bodyw": 0.76,
+"bodyh": 2.1,
+"seed": 1205
+},
+"court_soldier": {
+"plain": true,
+"hat": "guan",
+"pin": "#c8a050",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#8a5a2a",
+"armor": "#9a9aa2",
+"lacing": "#5a2a1a",
+"base": "#5a3a1a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 1206
+},
+"courtier": {
+"plain": true,
+"hat": "wig",
+"hair": "#c8a060",
+"hairfn": null,
+"coat": "#8a2a5a",
+"coat_kind": "jacket",
+"shirt": "#6a2046",
+"base": "#e8dcc0",
+"bodyw": 0.78,
+"bodyh": 2.05,
+"seed": 3033
+},
+"courtier_dark": {
+"plain": true,
+"hat": "wig",
+"hair": "#6a4a2a",
+"hairfn": null,
+"coat": "#3a7a5a",
+"coat_kind": "jacket",
+"shirt": "#2e6048",
+"base": "#e8dcc0",
+"bodyw": 0.8,
+"bodyh": 2.05,
+"seed": 3034
+},
+"cowboy_hat_man": {
+"hat": "cowboy",
+"hat_col": "#3c302a",
+"band": "#1e1814",
+"coat": "#5e6650",
+"coat_kind": "jacket",
+"shirt": "#d0c6b0",
+"vest": "#3a2a22",
+"base": "#2a2620",
+"hairfn": "short_sides",
+"stache": true,
+"stubble": true,
+"hair": "#2e2420",
+"bodyw": 0.6,
+"bodyh": 2.05,
+"seed": 7
+},
+"crowd_1": {
+"hat": null,
+"hat_col": "#c8a46a",
+"band": "#1a2a4a",
+"base": "#34465a",
+"bodyw": 0.8292436465068747,
+"bodyh": 2.569,
+"hair": "#5a3a2a",
+"hairfn": "shaggy",
+"seed": 300,
+"shirt": "#3a6a9a",
+"plaid": "#f2dcc0",
+"suspenders": "#3a2a1a",
+"belt": true,
+"moustache": null,
+"stubble": false,
+"freckles": false
+},
+"crowd_10": {
+"hat": "beanie",
+"hat_col": "#8a3a2a",
+"band": "#1a2a4a",
+"base": "#2a2a34",
+"bodyw": 0.6044381223763075,
+"bodyh": 2.584,
+"hair": "#5a3a2a",
+"hairfn": "short_sides",
+"seed": 309,
+"coat": "#6a4a32",
+"coat_kind": "jacket",
+"shirt": "#f2eee4",
+"moustache": null,
+"stubble": false,
+"freckles": false
+},
+"crowd_11": {
+"hat": null,
+"hat_col": "#5a6a3a",
+"band": "#1a2a4a",
+"base": "#34465a",
+"bodyw": 0.7206808420597298,
+"bodyh": 2.419,
+"hair": "#d8b878",
+"hairfn": "shaggy",
+"seed": 310,
+"coat": "#3a4a5a",
+"coat_kind": "jacket",
+"shirt": "#f2eee4",
+"moustache": null,
+"stubble": false,
+"freckles": false
+},
+"crowd_12": {
+"hat": "cowboy",
+"hat_col": "#4a4a4a",
+"band": "#1a2a4a",
+"base": "#2a2a34",
+"bodyw": 0.5673652016323647,
+"bodyh": 2.35,
+"hair": "#8a8a8a",
+"hairfn": "shaggy",
+"seed": 311,
+"coat": "#3a4a5a",
+"coat_kind": "jacket",
+"shirt": "#f2eee4",
+"moustache": null,
+"stubble": false,
+"freckles": false
+},
+"crowd_2": {
+"hat": "cap",
+"hat_col": "#4a4a4a",
+"band": "#2a1a1a",
+"base": "#3a3428",
+"bodyw": 0.6839008325531681,
+"bodyh": 2.379,
+"hair": "#d8b878",
+"hairfn": "short_sides",
+"seed": 301,
+"shirt": "#7a3a6a",
+"plaid": "#2a2a3a",
+"suspenders": "#3a2a1a",
+"belt": true,
+"moustache": null,
+"stubble": true,
+"freckles": false
+},
+"crowd_3": {
+"hat": "flat",
+"hat_col": "#5a6a3a",
+"band": "#2a1a1a",
+"base": "#34465a",
+"bodyw": 0.5743915962297339,
+"bodyh": 2.523,
+"hair": "#8a8a8a",
+"hairfn": "swept",
+"seed": 302,
+"shirt": "#b03a30",
+"plaid": null,
+"suspenders": null,
+"belt": true,
+"moustache": null,
+"stubble": true,
+"freckles": false
+},
+"crowd_4": {
+"hat": "beanie",
+"hat_col": "#8a3a2a",
+"band": "#2a1a1a",
+"base": "#3a3428",
+"bodyw": 0.6908916217812675,
+"bodyh": 2.619,
+"hair": "#2a2024",
+"hairfn": "swept",
+"seed": 303,
+"shirt": "#c8963a",
+"plaid": null,
+"suspenders": "#3a2a1a",
+"belt": false,
+"moustache": null,
+"stubble": true,
+"freckles": false
+},
+"crowd_5": {
+"hat": null,
+"hat_col": "#4a4a4a",
+"band": "#2a1a1a",
+"base": "#3a3428",
+"bodyw": 0.7996369731434054,
+"bodyh": 2.381,
+"hair": "#d8b878",
+"hairfn": "short_sides",
+"seed": 304,
+"shirt": "#c8963a",
+"plaid": null,
+"suspenders": null,
+"belt": false,
+"moustache": "droopy",
+"stubble": true,
+"freckles": false
+},
+"crowd_6": {
+"hat": "cowboy",
+"hat_col": "#4a4a4a",
+"band": "#1a2a4a",
+"base": "#34465a",
+"bodyw": 0.793984053017567,
+"bodyh": 2.37,
+"hair": "#c8642a",
+"hairfn": "short_sides",
+"seed": 305,
+"shirt": "#7a3a6a",
+"plaid": "#2a2a3a",
+"suspenders": "#3a2a1a",
+"belt": true,
+"moustache": "droopy",
+"stubble": false,
+"freckles": true
+},
+"crowd_7": {
+"hat": null,
+"hat_col": "#c8a46a",
+"band": "#1a2a4a",
+"base": "#34465a",
+"bodyw": 0.6936363585938418,
+"bodyh": 2.43,
+"hair": "#5a3a2a",
+"hairfn": "short_sides",
+"seed": 306,
+"shirt": "#c8963a",
+"plaid": null,
+"suspenders": null,
+"belt": false,
+"moustache": "droopy",
+"stubble": false,
+"freckles": true
+},
+"crowd_8": {
+"hat": "cap",
+"hat_col": "#3a4a6a",
+"band": "#2a1a1a",
+"base": "#34465a",
+"bodyw": 0.6747666870897528,
+"bodyh": 2.347,
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"seed": 307,
+"coat": "#5a5a4a",
+"coat_kind": "jacket",
+"shirt": "#f2eee4",
+"moustache": null,
+"stubble": true,
+"freckles": false
+},
+"crowd_9": {
+"hat": "flat",
+"hat_col": "#4a4a4a",
+"band": "#2a1a1a",
+"base": "#3a3428",
+"bodyw": 0.5654691793985356,
+"bodyh": 2.472,
+"hair": "#d8b878",
+"hairfn": "shaggy",
+"seed": 308,
+"shirt": "#3a6a9a",
+"plaid": "#f2dcc0",
+"suspenders": null,
+"belt": false,
+"moustache": null,
+"stubble": true,
+"freckles": false
+},
+"curly_man": {
+"hat": null,
+"coat": "#b08656",
+"coat_kind": "jacket",
+"shirt": "#e4d6bc",
+"base": "#4a3626",
+"hair": "#6a4026",
+"hairfn": "shaggy",
+"beardfn": true,
+"stache": true,
+"bodyw": 0.7,
+"bodyh": 2.1,
+"seed": 3
+},
+"desert_boy": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#e8dcc0",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#4a8a6a",
+"robe_x": "#f2ece0",
+"sash": "#8a5a2a",
+"base": "#2a5a44",
+"bodyw": 0.62,
+"bodyh": 1.7,
+"seed": 3016
+},
+"desert_man": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#f4f0e4",
+"jewel": "#2a8a5a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#2a6a4a",
+"robe_x": "#e8c070",
+"sash": "#f2b630",
+"base": "#1e4a34",
+"bodyw": 0.8,
+"bodyh": 2.05,
+"seed": 3011
+},
+"desert_trader": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#fbf8f0",
+"jewel": "#2a6ad8",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#e8c890",
+"robe_x": "#8a2a3a",
+"sash": "#f2b630",
+"base": "#e8c890",
+"bodyw": 0.82,
+"bodyh": 2.05,
+"seed": 3036
+},
+"doctor_old": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#1e1a1e",
+"hair": "#6a4a2a",
+"hairfn": "short_sides",
+"shirt": "#2a2a30",
+"robe_x": "#4a3a2a",
+"sash": "#1e1a1e",
+"base": "#1e1a22",
+"bodyw": 0.8,
+"bodyh": 2.05,
+"seed": 3014
+},
+"dragon_emperor": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#c8302a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#f0c830",
+"robe_x": "#2a4a8a",
+"trim_pat": "#8a5a10",
+"sash": "#2a4a8a",
+"base": "#c8a020",
+"bodyw": 0.8,
+"bodyh": 2.05,
+"seed": 968
+},
+"dragon_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#8a2a1a",
+"armor": "#c8a050",
+"lacing": "#4a1a10",
+"sash": "#f2b630",
+"base": "#5a1a10",
+"bodyw": 0.76,
+"bodyh": 2.1,
+"seed": 939
+},
+"elder": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#3a2a20",
+"hair": "#c8c4c8",
+"hairfn": "short_sides",
+"shirt": "#8a7a5a",
+"robe_x": "#e8dcc8",
+"sash": "#5a4a3a",
+"base": "#5a4a32",
+"bodyw": 0.7,
+"bodyh": 1.9,
+"seed": 949
+},
+"eunuch": {
+"plain": true,
+"hat": "guan",
+"pin": "#2a2a2a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#8a1e3a",
+"robe_x": "#e8c070",
+"sash": "#2a2a2a",
+"base": "#5a1226",
+"belly": true,
+"bodyw": 0.82,
+"bodyh": 1.95,
+"seed": 1215
+},
+"feather_general": {
+"hat": "feather",
+"feathers": 4,
+"flen": 1.2,
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"plain": true,
+"shirt": "#7a1e1a",
+"armor": "#c8a050",
+"lacing": "#7a1e1a",
+"sash": "#f2b630",
+"base": "#5a1210",
+"bodyw": 0.76,
+"bodyh": 2.12,
+"seed": 1208
+},
+"feather_man": {
+"hat": "feather",
+"feathers": 3,
+"flen": 0.9,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#8a5a32",
+"kho_trim": "#f2d8a0",
+"base": "#8a5a32",
+"bodyw": 0.66,
+"bodyh": 2.46,
+"seed": 906
+},
+"feather_soldier": {
+"hat": "feather",
+"feathers": 2,
+"flen": 0.9,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"plain": true,
+"shirt": "#6a3a2a",
+"armor": "#8a6a4a",
+"lacing": "#2a1a10",
+"base": "#4a2a1a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 1207
+},
+"fisher": {
+"hat": "nonla",
+"hat_col": "#e8d49a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#3a6ab8",
+"kho_trim": "#f2d24a",
+"base": "#3a6ab8",
+"blush": true,
+"bodyw": 0.7,
+"bodyh": 1.92,
+"seed": 917
+},
+"fisher_b": {
+"hat": "nonla",
+"hat_col": "#d8c088",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#4a9a6a",
+"kho_trim": "#f2ece0",
+"base": "#4a9a6a",
+"blush": true,
+"bodyw": 0.74,
+"bodyh": 1.98,
+"seed": 918
+},
+"flat_hat_soldier": {
+"hat": "flat",
+"hat_col": "#e8dcc0",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#8a1e2a",
+"kho_trim": "#e8c070",
+"base": "#6a1820",
+"bodyw": 0.64,
+"bodyh": 2.05,
+"seed": 1212
+},
+"foreign_prince": {
+"plain": true,
+"hat": "guan",
+"pin": "#7ac8a0",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a2a34",
+"robe_x": "#b8302a",
+"sash": "#e8c070",
+"base": "#18181e",
+"bodyw": 0.6,
+"bodyh": 2.46,
+"seed": 913
+},
+"gentleman": {
+"plain": true,
+"hat": "top",
+"hat_col": "#1a1a1e",
+"hair": "#8a6a4a",
+"hairfn": "short_sides",
+"coat": "#2a3a2a",
+"coat_kind": "jacket",
+"shirt": "#22301f",
+"base": "#c8b898",
+"bodyw": 0.8,
+"bodyh": 2.1,
+"seed": 3037
+},
+"gentleman_blond": {
+"plain": true,
+"hat": null,
+"hair": "#c8a060",
+"hairfn": "short_sides",
+"coat": "#6a2a2a",
+"coat_kind": "jacket",
+"shirt": "#562222",
+"base": "#d8d0c0",
+"bodyw": 0.84,
+"bodyh": 2.05,
+"seed": 3038
+},
+"girl_blond": {
+"hat": null,
+"shirt": "#5aa86a",
+"dots": "#f4f8e8",
+"collar": "#ffffff",
+"hem": "#3a8a4e",
+"base": "#3a8a4e",
+"hairfn": "pigtails",
+"hair": "#d8b060",
+"bodyw": 0.5,
+"bodyh": 1.42,
+"seed": 709
+},
+"girl_dark": {
+"hat": null,
+"shirt": "#d8483a",
+"dots": "#fbe8d8",
+"collar": "#ffffff",
+"hem": "#b8382c",
+"base": "#b8382c",
+"hairfn": "curls",
+"hair": "#3a2418",
+"bodyw": 0.54,
+"bodyh": 1.5,
+"seed": 707,
+"big_hair": true,
+"hair_back": [
+[
+-1.28,
+-0.35
+],
+[
+-1.3,
+0.35
+],
+[
+-1.16,
+0.78
+],
+[
+-0.8,
+0.9
+],
+[
+0.8,
+0.9
+],
+[
+1.16,
+0.78
+],
+[
+1.3,
+0.35
+],
+[
+1.28,
+-0.35
+],
+[
+0.85,
+-1.08
+],
+[
+-0.85,
+-1.08
+]
+]
+},
+"girl_red": {
+"hat": null,
+"shirt": "#f2c440",
+"dots": "#ffffff",
+"collar": "#ffffff",
+"hem": "#e0a828",
+"base": "#e0a828",
+"hairfn": "pigtails",
+"hair": "#a8642a",
+"freckles": true,
+"bodyw": 0.52,
+"bodyh": 1.45,
+"seed": 706
+},
+"gold_king": {
+"plain": true,
+"hat": "crown_burma",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#f4f0e4",
+"robe_x": "#8a1e2a",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"base": "#b88a20",
+"belly": true,
+"bodyw": 0.82,
+"bodyh": 2.0,
+"seed": 1213
+},
+"grand_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a2a34",
+"armor": "#c8a050",
+"lacing": "#b8302a",
+"sash": "#b8302a",
+"base": "#1a1a22",
+"bodyw": 0.76,
+"bodyh": 2.12,
+"seed": 951
+},
+"grandma_modern": {
+"hat": null,
+"shirt": "#7aa4d0",
+"dots": "#f4f2ea",
+"collar": "#fbf8f0",
+"apron": "#f6f4ee",
+"hem": "#5e88b8",
+"base": "#5e88b8",
+"hairfn": "curls",
+"hair": "#6a3a22",
+"bodyw": 0.64,
+"bodyh": 2.4,
+"seed": 705,
+"big_hair": true,
+"hair_back": [
+[
+-1.28,
+-0.35
+],
+[
+-1.3,
+0.35
+],
+[
+-1.16,
+0.78
+],
+[
+-0.8,
+0.9
+],
+[
+0.8,
+0.9
+],
+[
+1.16,
+0.78
+],
+[
+1.3,
+0.35
+],
+[
+1.28,
+-0.35
+],
+[
+0.85,
+-1.08
+],
+[
+-0.85,
+-1.08
+]
+]
+},
+"grandmother": {
+"plain": true,
+"hat": "hood",
+"hat_col": "#4a3a5a",
+"hair": "#c8c4c8",
+"hairfn": null,
+"shirt": "#5a4a6a",
+"robe_x": "#e8dcc8",
+"sash": "#3a2a4a",
+"base": "#3a2a4a",
+"bodyw": 0.7,
+"bodyh": 1.9,
+"seed": 3017
+},
+"greedy_governor": {
+"plain": true,
+"hat": "guan",
+"pin": "#e8c070",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#6a1a2a",
+"robe_x": "#e8c070",
+"sash": "#1a1418",
+"hem_band": "#e8c070",
+"base": "#4a1220",
+"belly": true,
+"bodyw": 0.86,
+"bodyh": 2.05,
+"seed": 933
+},
+"grey_man": {
+"hat": null,
+"coat": "#6a6e74",
+"coat_kind": "jacket",
+"shirt": "#f4f2ec",
+"tie": "#7a2a2a",
+"vest": "#55595e",
+"base": "#44484e",
+"hairfn": "short_sides",
+"hair": "#9a9a98",
+"glasses": true,
+"bodyw": 0.7,
+"bodyh": 2.46,
+"seed": 711
+},
+"grey_minister": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#c8c4c8",
+"hairfn": null,
+"shirt": "#5a2a5a",
+"robe_x": "#e8c070",
+"sash": "#f2b630",
+"base": "#3a1a3a",
+"bodyw": 0.74,
+"bodyh": 2.0,
+"seed": 952
+},
+"hard_hat_man": {
+"hat": "hard",
+"hat_col": "#ffd02a",
+"coat": "#b39a68",
+"coat_kind": "jacket",
+"shirt": "#f2eee4",
+"tie": "#2a4c8e",
+"base": "#3e3e46",
+"hairfn": "short_sides",
+"hair": "#5a3a22",
+"bodyw": 0.64,
+"bodyh": 2.46,
+"seed": 201
+},
+"heroine_gold": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#b8302a",
+"armor": "#c8a050",
+"lacing": "#b8302a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#7a1e1a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 931
+},
+"heroine_green": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#3a4a7a",
+"armor": "#a8a8b0",
+"lacing": "#3a4a7a",
+"robe_x": "#f2b630",
+"sash": "#b8302a",
+"base": "#22305a",
+"bodyw": 0.62,
+"bodyh": 2.0,
+"seed": 932
+},
+"hooded_monk": {
+"plain": true,
+"hat": "hood",
+"hat_col": "#2a2228",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#5a3a2a",
+"robe_x": "#c8a070",
+"sash": "#2a2228",
+"base": "#3a2a22",
+"bodyw": 0.76,
+"bodyh": 2.05,
+"seed": 3018
+},
+"ink_scholar": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#1a1a1a",
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"shirt": "#3a4a6a",
+"robe_x": "#e8e0d0",
+"sash": "#e8e0d0",
+"base": "#22304a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 955
+},
+"iron_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a3a5a",
+"armor": "#c8a050",
+"lacing": "#1e2a40",
+"sash": "#f2b630",
+"base": "#1e2a40",
+"bodyw": 0.76,
+"bodyh": 2.12,
+"seed": 1203
+},
+"iron_soldier": {
+"plain": true,
+"hat": "guan",
+"pin": "#5a5a5a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#2a3a5a",
+"armor": "#6a6a72",
+"lacing": "#c8a050",
+"base": "#1e2a40",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 1202
+},
+"island_prince": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#2a5a3a",
+"robe_x": "#e8c070",
+"trim_pat": "#8a5a10",
+"sash": "#f2b630",
+"base": "#1e3a26",
+"bodyw": 0.72,
+"bodyh": 2.08,
+"seed": 1211
+},
+"island_soldier": {
+"hat": "flat",
+"hat_col": "#8a2a1a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#6a3a1a",
+"kho_trim": "#e8c070",
+"base": "#5a3a1a",
+"bodyw": 0.64,
+"bodyh": 2.05,
+"seed": 1210
+},
+"jade_king": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#e8b830",
+"robe_x": "#3a6a4a",
+"trim_pat": "#8a5a10",
+"sash": "#3a6a4a",
+"base": "#a87a18",
+"bodyw": 0.76,
+"bodyh": 2.1,
+"seed": 947
+},
+"kepi_soldier": {
+"plain": true,
+"hat": "cap",
+"hat_col": "#2a3a6a",
+"hair": "#8a6a4a",
+"hairfn": "short_sides",
+"coat": "#2a3a6a",
+"coat_kind": "jacket",
+"shirt": "#e8e4dc",
+"base": "#b8302a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 970
+},
+"king": {
+"plain": true,
+"hat": "crown_eu",
+"hair": "#8a5a2a",
+"hairfn": "short_sides",
+"shirt": "#2a3a8a",
+"robe_x": "#f2b630",
+"sash": "#c8201a",
+"base": "#1e2a6a",
+"bodyw": 0.84,
+"bodyh": 2.1,
+"seed": 3021
+},
+"king_blond": {
+"plain": true,
+"hat": "crown_eu",
+"hair": "#c8a060",
+"hairfn": "short_sides",
+"shirt": "#8a1e1a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#6a1210",
+"bodyw": 0.84,
+"bodyh": 2.15,
+"seed": 3022
+},
+"knight": {
+"plain": true,
+"hat": null,
+"hair": "#8a5a2a",
+"hairfn": "short_sides",
+"shirt": "#f2ece0",
+"armor": "#9a9aa2",
+"lacing": "#c8302a",
+"sash": "#c8302a",
+"base": "#6a6a72",
+"bodyw": 0.88,
+"bodyh": 2.15,
+"seed": 3013
+},
+"knight_cross": {
+"plain": true,
+"hat": null,
+"hair": "#5a3a22",
+"hairfn": "short_sides",
+"shirt": "#f6f2ea",
+"armor": "#b0b0b8",
+"lacing": "#c8201a",
+"sash": "#c8201a",
+"base": "#e8e4dc",
+"bodyw": 0.86,
+"bodyh": 2.1,
+"seed": 3015
+},
+"lady": {
+"plain": true,
+"hat": "top",
+"hat_col": "#f2ece0",
+"hair": "#e8d8b0",
+"hairfn": "parted",
+"big_hair": true,
+"shirt": "#a8c8e8",
+"robe_x": "#fbf4ec",
+"sash": "#e88aa8",
+"hem_band": "#e88aa8",
+"base": "#7a98c0",
+"blush": true,
+"bodyw": 0.7,
+"bodyh": 2.0,
+"seed": 967
+},
+"lady_wig": {
+"plain": true,
+"hat": null,
+"hat_col": "#f2ece0",
+"hair": "#e8d8b0",
+"hairfn": "parted",
+"big_hair": true,
+"shirt": "#a8c8e8",
+"robe_x": "#fbf4ec",
+"sash": "#e88aa8",
+"hem_band": "#e88aa8",
+"base": "#7a98c0",
+"blush": true,
+"bodyw": 0.7,
+"bodyh": 2.0,
+"seed": 967
+},
+"lamellar_soldier": {
+"plain": true,
+"hat": "guan",
+"pin": "#8a8a8a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#8a3a2a",
+"armor": "#6a6a6e",
+"lacing": "#2a2a2a",
+"base": "#5a2a1e",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 943
+},
+"leaf_helmet_soldier": {
+"plain": true,
+"hat": "helmet",
+"hat_col": "#6a7a4a",
+"sticker": "#c8302a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#6a7a4a",
+"robe_x": "#5a6a3a",
+"sash": "#4a3a2a",
+"base": "#4a5a32",
+"bodyw": 0.64,
+"bodyh": 2.05,
+"seed": 972
+},
+"lord_blue": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#1e4a7a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#12304e",
+"bodyw": 0.8,
+"bodyh": 2.1,
+"seed": 958
+},
+"lord_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#3a2a5a",
+"armor": "#b8b8c0",
+"lacing": "#f2b630",
+"sash": "#f2b630",
+"base": "#241a3a",
+"bodyw": 0.74,
+"bodyh": 2.1,
+"seed": 942
+},
+"lord_red": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#8a1e1a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#5a1210",
+"bodyw": 0.8,
+"bodyh": 2.1,
+"seed": 957
+},
+"lord_young": {
+"plain": true,
+"hat": "guan",
+"pin": "#8a8a8a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#6a5a4a",
+"robe_x": "#a8987a",
+"sash": "#4a3a2a",
+"base": "#3a3026",
+"bodyw": 0.7,
+"bodyh": 2.05,
+"seed": 964
+},
+"lotus_king": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#f0c830",
+"robe_x": "#b8302a",
+"sash": "#b8302a",
+"base": "#c8a020",
+"blush": true,
+"bodyw": 0.64,
+"bodyh": 1.9,
+"seed": 956
+},
+"manager": {
+"plain": true,
+"hat": null,
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"coat": "#1c1a24",
+"coat_kind": "jacket",
+"shirt": "#24222c",
+"base": "#1c1a24",
+"bodyw": 0.72,
+"bodyh": 2.1,
+"seed": 3001
+},
+"matchmaker": {
+"plain": true,
+"hat": "nonla",
+"hat_col": "#e8d49a",
+"hair": "#8e8a90",
+"hairfn": "parted",
+"shirt": "#6a5a8a",
+"robe_x": "#e8dcc8",
+"sash": "#c8302a",
+"base": "#3a2e4a",
+"blush": true,
+"bodyw": 0.7,
+"bodyh": 1.85,
+"seed": 935
+},
+"missionary": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#1e1a1e",
+"hair": "#6a4a2a",
+"hairfn": "short_sides",
+"shirt": "#1e1a22",
+"robe_x": "#3a3440",
+"sash": "#1e1a22",
+"base": "#141218",
+"bodyw": 0.76,
+"bodyh": 2.05,
+"seed": 3029
+},
+"mountain_fairy": {
+"plain": true,
+"hat": "flower",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#f4eee4",
+"yem": "#d8324a",
+"sash": "#4a9a6a",
+"hem_band": "#e8a8c0",
+"base": "#e8dcd8",
+"blush": true,
+"bodyw": 0.62,
+"bodyh": 2.46,
+"seed": 903
+},
+"moustache_ruler": {
+"plain": true,
+"hat": null,
+"hair": "#4a2a1a",
+"hairfn": "short_sides",
+"coat": "#1e2a5a",
+"coat_kind": "jacket",
+"shirt": "#18224a",
+"base": "#c8201a",
+"bodyw": 0.84,
+"bodyh": 2.1,
+"seed": 3045
+},
+"north_king": {
+"plain": true,
+"hat": "crown_eu",
+"hair": "#d8b060",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#8a1e1a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#5a1210",
+"bodyw": 0.95,
+"bodyh": 2.4,
+"seed": 3010
+},
+"north_warrior": {
+"plain": true,
+"hat": null,
+"hair": "#e0c070",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#7a6a4a",
+"robe_x": "#4a6a8a",
+"sash": "#3a2a1a",
+"base": "#5a4a3a",
+"bodyw": 0.95,
+"bodyh": 2.45,
+"seed": 3007
+},
+"north_warrior_red": {
+"plain": true,
+"hat": null,
+"hair": "#b8742a",
+"hairfn": "short_sides",
+"shirt": "#5a6a7a",
+"robe_x": "#8a6a3a",
+"sash": "#3a2a1a",
+"base": "#4a4a3a",
+"bodyw": 0.92,
+"bodyh": 2.4,
+"seed": 3008
+},
+"officer_cap": {
+"hat": "service",
+"hat_col": "#4a5a7e",
+"coat": "#4a5a7e",
+"coat_kind": "jacket",
+"shirt": "#cfdcec",
+"tie": "#2a3450",
+"base": "#3a4866",
+"ribbons": [
+"#c8302a",
+"#f2d24a",
+"#2a5aa8",
+"#3a8a4e",
+"#f2f2f2",
+"#7a2a5a"
+],
+"hairfn": "short_sides",
+"hair": "#5a5a5a",
+"bodyw": 0.66,
+"bodyh": 2.46,
+"seed": 710
+},
+"officer_modern": {
+"hat": null,
+"coat": "#6e4a30",
+"coat_kind": "jacket",
+"shirt": "#f4efe4",
+"tie": "#a82a26",
+"vest": "#4a3222",
+"base": "#3a2a20",
+"hairfn": "short_sides",
+"hair": "#7a6a5a",
+"moustache": "droopy",
+"bodyw": 0.72,
+"bodyh": 2.46,
+"seed": 203
+},
+"old_warlord_king": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"cap_strings": true,
+"hair": "#3a3438",
+"hairfn": null,
+"shirt": "#2a1e22",
+"armor": "#8a2a26",
+"lacing": "#f2b630",
+"robe_x": "#1a1418",
+"base": "#2a1e22",
+"bodyw": 0.84,
+"bodyh": 2.52,
+"seed": 914
+},
+"palace_king": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#f0c030",
+"robe_x": "#c8302a",
+"trim_pat": "#8a5a10",
+"sash": "#c8302a",
+"base": "#b88a18",
+"bodyw": 0.78,
+"bodyh": 2.12,
+"seed": 965
+},
+"pigtail_general": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#3a2a20",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a4a8a",
+"robe_x": "#e8c070",
+"sash": "#f2b630",
+"base": "#1a2e5a",
+"belly": true,
+"bodyw": 0.86,
+"bodyh": 2.05,
+"seed": 961
+},
+"pigtail_soldier": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#8a2a1a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#e8dcc0",
+"armor": "#c83a2a",
+"lacing": "#3a2a1a",
+"base": "#8a7a5a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 962
+},
+"pilot": {
+"hat": "flight",
+"hat_col": "#e8e6de",
+"hat_stripe": "#c8302a",
+"visor_col": "#2a2e36",
+"shirt": "#6e7656",
+"base": "#4e5440",
+"flightsuit": true,
+"hairfn": null,
+"hair": "#2a2024",
+"moustache": "droopy",
+"bodyw": 0.66,
+"bodyh": 2.4,
+"seed": 702
+},
+"pilot_leather": {
+"hat": "flight",
+"hat_col": "#ecebe4",
+"mask": true,
+"shirt": "#6e7656",
+"base": "#4e5440",
+"flightsuit": true,
+"harness": "#3e4a6a",
+"hairfn": null,
+"hair": "#4a3424",
+"bodyw": 0.64,
+"bodyh": 2.46,
+"seed": 701
+},
+"pope": {
+"plain": true,
+"hat": "mitre",
+"hair": "#c8c4c8",
+"hairfn": "short_sides",
+"shirt": "#f6f2ea",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#e8e4dc",
+"bodyw": 0.84,
+"bodyh": 2.1,
+"seed": 3020
+},
+"princess": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#e8b0c0",
+"robe_x": "#fbf4ec",
+"sash": "#f2b630",
+"base": "#b87a8a",
+"blush": true,
+"bodyw": 0.6,
+"bodyh": 2.0,
+"seed": 963
+},
+"princess_cloak": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#f4f0ea",
+"feather_cloak": "#d8d4cc",
+"base": "#c8c4bc",
+"blush": true,
+"bodyw": 0.66,
+"bodyh": 2.4,
+"seed": 912
+},
+"princess_feather": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#e87a8a",
+"robe_x": "#fbf4ec",
+"sash": "#f2b630",
+"hem_band": "#c84a6a",
+"base": "#a83a5a",
+"blush": true,
+"bodyw": 0.6,
+"bodyh": 2.4,
+"seed": 911
+},
+"puppet_jester": {
+"hat": "tuft",
+"hair": "#1e1a1e",
+"shirt": "#f6e4d6",
+"bare": true,
+"belly": true,
+"kho": "#c8302a",
+"kho_trim": "#ffe28a",
+"kho_y": 0.78,
+"kho_h": 0.32,
+"kho_w": 0.34,
+"base": "#c8302a",
+"blush": true,
+"hairfn": null,
+"bodyw": 0.98,
+"bodyh": 2.1,
+"seed": 901
+},
+"queen_mother": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#e8c040",
+"robe_x": "#fbf4ec",
+"sash": "#b8302a",
+"hem_band": "#c84a2a",
+"base": "#b88a20",
+"blush": true,
+"bodyw": 0.6,
+"bodyh": 2.0,
+"seed": 940
+},
+"rebel_leader": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#2a2a2a",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#5a4a2a",
+"armor": "#8a7a5a",
+"lacing": "#3a2a1a",
+"sash": "#b8302a",
+"base": "#3a2e1a",
+"bodyw": 0.76,
+"bodyh": 2.1,
+"seed": 954
+},
+"red_cap_sailor": {
+"plain": true,
+"hat": "phrygian",
+"hat_col": "#b8402a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#d8b878",
+"robe_x": "#8a3a1a",
+"sash": "#3a2a1a",
+"base": "#6a4a2a",
+"bodyw": 0.86,
+"bodyh": 2.1,
+"seed": 3002
+},
+"red_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#b8302a",
+"armor": "#e8c050",
+"lacing": "#7a1a10",
+"sash": "#f2b630",
+"base": "#7a1a10",
+"bodyw": 0.78,
+"bodyh": 2.12,
+"seed": 959
+},
+"red_hair_cap": {
+"hat": "flat",
+"hat_col": "#a8865a",
+"band": "#5a3a22",
+"hat_tilt": -0.15,
+"shirt": "#5f86b4",
+"suspenders": "#5a3a22",
+"belt": true,
+"freckles": true,
+"hair": "#d0702c",
+"hairfn": "swept",
+"base": "#34465a",
+"bodyw": 0.54,
+"bodyh": 1.95,
+"headk": 0.96,
+"seed": 5
+},
+"red_scarf_soldier": {
+"hat": "nonla",
+"hat_col": "#d8c088",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"plain": true,
+"shirt": "#3a4a2a",
+"robe_x": "#c8302a",
+"sash": "#c8302a",
+"base": "#2a3420",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 960
+},
+"reporter": {
+"hat": null,
+"coat": "#8a6a44",
+"coat_kind": "jacket",
+"shirt": "#e8e2d2",
+"tie": "#d8a028",
+"tie_stripe": "#6a3a1a",
+"base": "#2e2a2a",
+"hairfn": "swept",
+"hair": "#2a2024",
+"bodyw": 0.6,
+"bodyh": 2.46,
+"seed": 204
+},
+"river_emperor": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#e8b830",
+"robe_x": "#1e2a40",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"base": "#b88a20",
+"belly": true,
+"bodyw": 0.84,
+"bodyh": 2.0,
+"seed": 1204
+},
+"river_general": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a5a4a",
+"armor": "#8a8a8e",
+"lacing": "#f2b630",
+"sash": "#b8302a",
+"base": "#1e3a32",
+"bodyw": 0.74,
+"bodyh": 2.1,
+"seed": 937
+},
+"robe_elder": {
+"plain": true,
+"hat": "khanvan",
+"hat_col": "#1a1a1e",
+"hair": "#d8d4d8",
+"hairfn": null,
+"shirt": "#2a4a8a",
+"robe_x": "#e8c070",
+"sash": "#e8c070",
+"base": "#1e3a6a",
+"bodyw": 0.7,
+"bodyh": 2.05,
+"seed": 3042
+},
+"robe_envoy": {
+"plain": true,
+"hat": "khanvan",
+"hat_col": "#1a1a1e",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a5a4a",
+"robe_x": "#e8c070",
+"sash": "#e8c070",
+"base": "#1e4434",
+"bodyw": 0.74,
+"bodyh": 2.05,
+"seed": 3044
+},
+"robe_envoy_b": {
+"plain": true,
+"hat": "khanvan",
+"hat_col": "#1a1a1e",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#6a1e2a",
+"robe_x": "#e8c070",
+"sash": "#e8c070",
+"base": "#4a1420",
+"bodyw": 0.72,
+"bodyh": 2.05,
+"seed": 3043
+},
+"roman_emperor": {
+"plain": true,
+"hat": "crown_eu",
+"hair": "#5a3a22",
+"hairfn": "short_sides",
+"shirt": "#f2ece0",
+"robe_x": "#6a1a5a",
+"sash": "#f2b630",
+"base": "#6a1a5a",
+"bodyw": 0.8,
+"bodyh": 2.05,
+"seed": 3004
+},
+"sailor": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#1e1a1e",
+"hair": "#4a2a1a",
+"hairfn": "short_sides",
+"coat": "#a8302a",
+"coat_kind": "jacket",
+"shirt": "#8a2420",
+"base": "#e8c070",
+"bodyw": 0.86,
+"bodyh": 2.1,
+"seed": 3024
+},
+"sailor_b": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#2a3a6a",
+"hair": "#8a5a2a",
+"hairfn": "short_sides",
+"coat": "#2a5a3a",
+"coat_kind": "jacket",
+"shirt": "#24442e",
+"base": "#c8a050",
+"bodyw": 0.9,
+"bodyh": 2.1,
+"seed": 3025
+},
+"samurai": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#1e1a1e",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a2a34",
+"armor": "#b8302a",
+"lacing": "#e8c070",
+"sash": "#e8c070",
+"base": "#1e1a22",
+"bodyw": 0.7,
+"bodyh": 2.05,
+"seed": 1209
+},
+"scooter_man": {
+"plain": true,
+"hat": "helmet",
+"hat_col": "#e8c030",
+"sticker": "#2a6ad8",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#e8e4dc",
+"tee": "#3a8ad8",
+"base": "#2a2a34",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 973
+},
+"scooter_man_b": {
+"plain": true,
+"hat": "helmet",
+"hat_col": "#2a6ad8",
+"sticker": "#f2d24a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#e8e4dc",
+"tee": "#d8324a",
+"base": "#3a4a6a",
+"bodyw": 0.64,
+"bodyh": 2.46,
+"seed": 908
+},
+"scooter_man_c": {
+"hat": "helmet",
+"hat_col": "#e8e4dc",
+"sticker": "#d8324a",
+"hair": "#1e1a1e",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"coat": "#e88a3a",
+"coat_kind": "jacket",
+"shirt": "#f6f2ea",
+"base": "#2a2a34",
+"bodyw": 0.6,
+"bodyh": 2.4,
+"seed": 909
+},
+"scroll_official": {
+"plain": true,
+"hat": "guan",
+"pin": "#7ac8a0",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a3a5a",
+"robe_x": "#e8e0d0",
+"sash": "#c8302a",
+"base": "#1a2440",
+"bodyw": 0.72,
+"bodyh": 2.05,
+"seed": 936
+},
+"sea_dragon_lord": {
+"hat": "dragon",
+"hair": "#1a1a24",
+"hairfn": "short_sides",
+"plain": true,
+"shirt": "#2e8a7a",
+"scales": "#a8e8d0",
+"robe_x": "#f2b630",
+"trim_pat": "#a8670e",
+"sash": "#c8302a",
+"base": "#1e5a52",
+"bodyw": 0.82,
+"bodyh": 2.58,
+"seed": 902
+},
+"servant": {
+"plain": true,
+"hat": null,
+"hair": "#e8cc80",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#c8b898",
+"robe_x": "#8a3a2a",
+"sash": "#5a3a1a",
+"base": "#8a6a4a",
+"bodyw": 0.66,
+"bodyh": 1.95,
+"seed": 3009
+},
+"siam_envoy": {
+"plain": true,
+"hat": "lomphok",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#c8302a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#8a1e1a",
+"bodyw": 0.78,
+"bodyh": 2.05,
+"seed": 3030
+},
+"siam_envoy_b": {
+"plain": true,
+"hat": "lomphok",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a5a8a",
+"robe_x": "#f2b630",
+"sash": "#f2b630",
+"base": "#1e3a6a",
+"bodyw": 0.76,
+"bodyh": 2.05,
+"seed": 3031
+},
+"siam_king": {
+"plain": true,
+"hat": "lomphok",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#1e1a22",
+"robe_x": "#c8302a",
+"sash": "#c8302a",
+"base": "#2a1a1a",
+"bodyw": 0.88,
+"bodyh": 2.1,
+"seed": 3035
+},
+"silk_emperor": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#f0c830",
+"robe_x": "#2a2a34",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"base": "#c8a020",
+"bodyw": 0.7,
+"bodyh": 2.0,
+"seed": 1214
+},
+"silk_soldier": {
+"plain": true,
+"hat": "guan",
+"pin": "#c8302a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#b8302a",
+"armor": "#8a8a8e",
+"lacing": "#2a2a2a",
+"base": "#7a1e1a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 953
+},
+"south_soldier": {
+"plain": true,
+"hat": "guan",
+"pin": "#8a8a8a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#3a3a3a",
+"armor": "#5a5a5e",
+"lacing": "#a8302a",
+"base": "#2a2a2e",
+"bodyw": 0.66,
+"bodyh": 2.46,
+"seed": 916
+},
+"star_cap_soldier": {
+"plain": true,
+"hat": "cap",
+"hat_col": "#8a7a4a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"coat": "#9a8a5a",
+"coat_kind": "jacket",
+"shirt": "#8a7a4a",
+"base": "#6a5a3a",
+"bodyw": 0.64,
+"bodyh": 2.05,
+"seed": 974
+},
+"steppe_khan": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#7a4a2a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#2a4a7a",
+"robe_x": "#e8c070",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"base": "#c8a020",
+"belly": true,
+"bodyw": 0.9,
+"bodyh": 2.05,
+"seed": 1217
+},
+"steppe_prince": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#c8a040",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#5a2a6a",
+"robe_x": "#e8c070",
+"sash": "#f2b630",
+"base": "#3a1a4a",
+"belly": true,
+"bodyw": 0.84,
+"bodyh": 2.05,
+"seed": 1216
+},
+"steppe_warrior": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#7a5a3a",
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#5a7a8a",
+"robe_x": "#c8a070",
+"sash": "#3a2a1a",
+"base": "#3a4a52",
+"belly": true,
+"bodyw": 0.84,
+"bodyh": 2.05,
+"seed": 948
+},
+"stern_minister": {
+"plain": true,
+"hat": "guan",
+"pin": "#3a3a3a",
+"hair": "#2a2024",
+"hairfn": null,
+"shirt": "#2a2a34",
+"robe_x": "#8a2a26",
+"sash": "#8a2a26",
+"base": "#1a1a22",
+"bodyw": 0.72,
+"bodyh": 2.1,
+"seed": 946
+},
+"straw_hat_man": {
+"hat": "straw",
+"hat_col": "#dcc078",
+"band": "#5a3a22",
+"shirt": "#a8382c",
+"plaid": "#2a2420",
+"suspenders": "#3a2a1a",
+"belt": true,
+"base": "#3a3a46",
+"hairfn": "short_sides",
+"hair": "#3a2a20",
+"stubble": true,
+"bodyw": 0.7,
+"bodyh": 2.46,
+"seed": 704
+},
+"student": {
+"plain": true,
+"hat": "beanie",
+"hat_col": "#1e1a1e",
+"hair": "#6a4a2a",
+"hairfn": "short_sides",
+"shirt": "#2a2a30",
+"robe_x": "#5a4a3a",
+"sash": "#1e1a1e",
+"base": "#1e1a22",
+"bodyw": 0.7,
+"bodyh": 2.0,
+"seed": 3023
+},
+"tattoo_warrior": {
+"hat": "feather",
+"feathers": 2,
+"flen": 0.8,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#f6e4d6",
+"bare": true,
+"kho": "#3a4a7a",
+"kho_trim": "#f2d8a0",
+"base": "#3a4a7a",
+"bodyw": 0.66,
+"bodyh": 2.05,
+"seed": 950
+},
+"temple_king": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#d8a828",
+"robe_x": "#b8302a",
+"trim_pat": "#8a5a10",
+"sash": "#b8302a",
+"hem_band": "#b8302a",
+"base": "#a87a18",
+"bodyw": 0.76,
+"bodyh": 2.1,
+"seed": 941
+},
+"thin_villager": {
+"plain": true,
+"hat": null,
+"hair": "#1e1a1e",
+"hairfn": "short_sides",
+"shirt": "#7a6a52",
+"robe_x": "#5e5040",
+"sash": "#4a3e30",
+"base": "#4e4232",
+"bodyw": 0.5,
+"bodyh": 1.95,
+"seed": 975
+},
+"toga_merchant": {
+"plain": true,
+"hat": null,
+"hair": "#5a3a22",
+"hairfn": "short_sides",
+"shirt": "#f2ece0",
+"robe_x": "#c8302a",
+"sash": "#c8302a",
+"base": "#d8d0c0",
+"bodyw": 0.74,
+"bodyh": 2.05,
+"seed": 3003
+},
+"top_hat_man": {
+"plain": true,
+"hat": "top",
+"hat_col": "#2a2a2e",
+"hair": "#6a4a2a",
+"hairfn": "short_sides",
+"coat": "#3a3a4a",
+"coat_kind": "jacket",
+"shirt": "#2e2e3c",
+"base": "#4a4a5a",
+"bodyw": 0.84,
+"bodyh": 2.1,
+"seed": 3041
+},
+"topknot_clerk": {
+"plain": true,
+"hat": "chonmage",
+"hair": "#2a2024",
+"hairfn": null,
+"shirt": "#5a5a52",
+"robe_x": "#8a6a4a",
+"sash": "#3a2a1a",
+"base": "#3a3a34",
+"bodyw": 0.82,
+"bodyh": 2.0,
+"seed": 3027
+},
+"topknot_envoy": {
+"plain": true,
+"hat": "chonmage",
+"hair": "#3a3438",
+"hairfn": null,
+"shirt": "#3a2a4a",
+"robe_x": "#c8b890",
+"sash": "#1e1a22",
+"base": "#2a1e34",
+"bodyw": 0.76,
+"bodyh": 2.0,
+"seed": 3040
+},
+"topknot_lord": {
+"plain": true,
+"hat": "chonmage",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#f2ece0",
+"robe_x": "#2a3a6a",
+"sash": "#c8302a",
+"base": "#2a3a6a",
+"bodyw": 0.66,
+"bodyh": 1.9,
+"seed": 3026
+},
+"topknot_scholar": {
+"plain": true,
+"hat": "chonmage",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#2a2a34",
+"robe_x": "#6a6a74",
+"sash": "#1e1a22",
+"base": "#4a4a54",
+"bodyw": 0.7,
+"bodyh": 2.0,
+"seed": 3039
+},
+"topknot_villager": {
+"plain": true,
+"hat": "chonmage",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#6a7a8a",
+"robe_x": "#e8dcc0",
+"sash": "#3a2a1a",
+"base": "#4a5a6a",
+"bodyw": 0.76,
+"bodyh": 2.0,
+"seed": 3028
+},
+"traveller": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#f2ece0",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#3a5a4a",
+"robe_x": "#e8dcc0",
+"sash": "#8a5a2a",
+"base": "#2a4a3a",
+"bodyw": 0.74,
+"bodyh": 2.05,
+"seed": 3005
+},
+"turban_man": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#3a3a48",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#6a5a8a",
+"robe_x": "#e8dcc8",
+"sash": "#3a3a48",
+"base": "#4a3a6a",
+"bodyw": 0.76,
+"bodyh": 2.0,
+"seed": 3012
+},
+"veteran": {
+"hat": "cap",
+"hat_col": "#5c6440",
+"coat": "#646c48",
+"coat_kind": "jacket",
+"shirt": "#c8c2a4",
+"base": "#3a3a2c",
+"hairfn": "short_sides",
+"hair": "#a8a8a2",
+"stubble": true,
+"bodyw": 0.66,
+"bodyh": 2.4,
+"seed": 202
+},
+"vizier": {
+"plain": true,
+"hat": "turban",
+"hat_col": "#1e1e24",
+"jewel": "#c8201a",
+"hair": "#1e1a1e",
+"hairfn": null,
+"shirt": "#e8c040",
+"robe_x": "#3a2a6a",
+"sash": "#f2b630",
+"base": "#3a2a6a",
+"bodyw": 0.84,
+"bodyh": 2.05,
+"seed": 3006
+},
+"warlord": {
+"plain": true,
+"hat": "crown_aulac",
+"hair": "#2a2024",
+"hairfn": "short_sides",
+"shirt": "#7a4a2a",
+"robe_x": "#e8c070",
+"sash": "#3a2a1a",
+"base": "#4a2a1a",
+"bodyw": 0.8,
+"bodyh": 2.0,
+"seed": 938
+},
+"wide_hat_scholar": {
+"plain": true,
+"hat": "flat",
+"hat_col": "#1a1a1a",
+"hair": "#1a1418",
+"hairfn": "short_sides",
+"shirt": "#e8e4dc",
+"robe_x": "#3a5a8a",
+"sash": "#3a5a8a",
+"base": "#c8c4bc",
+"bodyw": 0.64,
+"bodyh": 2.05,
+"seed": 1218
+},
+"wig_king": {
+"plain": true,
+"hat": "wig",
+"hair": "#3a2414",
+"hairfn": null,
+"coat": "#2a3a8a",
+"coat_kind": "jacket",
+"shirt": "#22306e",
+"base": "#e8c070",
+"bodyw": 0.84,
+"bodyh": 2.1,
+"seed": 3032
+},
+"yellow_heroine": {
+"plain": true,
+"hat": "bun",
+"hair": "#1c1620",
+"hairfn": "parted",
+"big_hair": true,
+"hair_back": [
+[
+-1.1,
+-0.45
+],
+[
+-0.8,
+-0.95
+],
+[
+0.0,
+-1.12
+],
+[
+0.8,
+-0.95
+],
+[
+1.1,
+-0.45
+],
+[
+1.22,
+0.4
+],
+[
+1.3,
+1.4
+],
+[
+1.2,
+2.35
+],
+[
+0.82,
+2.4
+],
+[
+0.86,
+1.2
+],
+[
+0.8,
+0.6
+],
+[
+-0.8,
+0.6
+],
+[
+-0.86,
+1.2
+],
+[
+-0.82,
+2.4
+],
+[
+-1.2,
+2.35
+],
+[
+-1.3,
+1.4
+],
+[
+-1.22,
+0.4
+]
+],
+"shirt": "#e8b830",
+"armor": "#c8a050",
+"lacing": "#8a5a1a",
+"robe_x": "#b8302a",
+"sash": "#b8302a",
+"base": "#a8781a",
+"bodyw": 0.66,
+"bodyh": 2.1,
+"seed": 934
+},
+"young_prince": {
+"plain": true,
+"hat": "guan",
+"pin": "#ffe28a",
+"hair": "#1a1418",
+"hairfn": null,
+"shirt": "#e8b830",
+"robe_x": "#b8302a",
+"sash": "#b8302a",
+"base": "#b88a20",
+"blush": true,
+"bodyw": 0.5,
+"bodyh": 1.3,
+"seed": 966
+}
+}
